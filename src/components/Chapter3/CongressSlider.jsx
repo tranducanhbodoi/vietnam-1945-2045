@@ -16,48 +16,48 @@ const FONT_GOOGLE_SANS = "'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', 
 const CONGRESS_SLIDES = [
   {
     id: 1,
-    title: 'Đại Hội XIV: Bước Ngoặt Kỷ Nguyên Mới',
-    category: 'Sự Kiện Chính Trị Trọng Đại Của Dân Tộc',
+    title: 'Đại hội XIV: Bước ngoặt kỷ nguyên mới',
+    category: 'Sự kiện chính trị trọng đại của dân tộc',
     desc: 'Dưới chân tượng đài Bác Hồ kính yêu, Đại hội đại biểu toàn quốc lần thứ XIV của Đảng Cộng sản Việt Nam triệu tập ý chí, trí tuệ và khát vọng của toàn Đảng, toàn quân và toàn dân.',
     image: '/images/dai-hoi/dai-hoi-1.jpg',
     tag: 'Đại hội XIV'
   },
   {
     id: 2,
-    title: 'Đoàn Chủ Tịch Và Toàn Thể Đại Biểu',
-    category: 'Hội Tụ Trí Tuệ & Khát Vọng Non Sông',
+    title: 'Đoàn Chủ tịch và toàn thể đại biểu',
+    category: 'Hội tụ trí tuệ & khát vọng non sông',
     desc: 'Đoàn Chủ tịch và hơn một nghìn đại biểu ưu tú đại diện cho hàng triệu đảng viên trên khắp mọi miền Tổ quốc và kiều bào ở nước ngoài hội tụ trong niềm tin son sắt.',
     image: '/images/dai-hoi/dai-hoi-2.jpg',
     tag: 'Ý Đảng lòng dân'
   },
   {
     id: 3,
-    title: 'Lãnh Đạo Đảng, Nhà Nước Biểu Quyết Quyết Sách Lịch Sử',
-    category: 'Quyết Tâm Đổi Mới Toàn Diện',
+    title: 'Lãnh đạo Đảng, Nhà nước biểu quyết quyết sách lịch sử',
+    category: 'Quyết tâm đổi mới toàn diện',
     desc: 'Tổng Bí thư Tô Lâm, Thủ tướng Chính phủ Phạm Minh Chính cùng các đồng chí lãnh đạo giơ cao thẻ Đảng viên, biểu quyết thông qua những quyết sách chiến lược đưa đất nước bước vào kỷ nguyên vươn mình.',
     image: '/images/dai-hoi/dai-hoi-4.jpg',
     tag: 'Biểu quyết lịch sử'
   },
   {
     id: 4,
-    title: 'Tất Cả Vì Nước Việt Nam Hùng Cường, Văn Minh',
-    category: 'Khẩu Hiệu Hành Động & Ý Chí Toàn Dân',
+    title: 'Tất cả vì nước Việt Nam hùng cường, văn minh',
+    category: 'Khẩu hiệu hành động & ý chí toàn dân',
     desc: 'Toàn thể đại biểu hội trường nhất tề biểu quyết dưới ngọn cờ Tổ quốc và búa liềm, quyết tâm đưa Việt Nam trở thành quốc gia phát triển, thu nhập cao vào năm 2045 và tầm nhìn 2130.',
     image: '/images/dai-hoi/dai-hoi-6.jpg',
     tag: 'Vì Tổ quốc phồn vinh'
   },
   {
     id: 5,
-    title: 'Toàn Cảnh Đại Hội XIV Rực Rỡ Sắc Đỏ',
-    category: 'Không Gian Trọng Thể & Hào Khí Dân Tộc',
+    title: 'Toàn cảnh Đại hội XIV rực rỡ sắc đỏ',
+    category: 'Không gian trọng thể & hào khí dân tộc',
     desc: 'Trung tâm Hội nghị Quốc gia rực rỡ sắc đỏ cờ Đảng và cờ Tổ quốc, lan tỏa thông điệp về một Nhà nước kiến tạo phát triển, cởi trói thể chế và phục vụ Nhân dân.',
     image: '/images/dai-hoi/dai-hoi-5.webp',
     tag: 'Toàn cảnh Đại hội'
   },
   {
     id: 6,
-    title: 'Khát Vọng Trường Tồn - Sức Sống Thế Kỷ',
-    category: 'Tầm Nhìn 100 Năm & Năm 2130',
+    title: 'Khát vọng trường tồn - sức sống thế kỷ',
+    category: 'Tầm nhìn 100 năm & năm 2130',
     desc: 'Tinh thần Nghị quyết Hội nghị Trung ương 3 khóa XIV soi đường cho hành trình trường tồn, biến nội lực dân tộc và sức mạnh thời đại thành động lực phát triển bất tận.',
     image: '/images/dai-hoi/dai-hoi-3.webp',
     tag: 'Tầm nhìn 2130'
@@ -184,7 +184,7 @@ export default function CongressSlider() {
               className="text-xs font-bold uppercase tracking-widest text-[#810100]"
               style={{ fontFamily: FONT_GOOGLE_SANS }}
             >
-              Đại Hội Đại Biểu Toàn Quốc Lần Thứ XIV
+              Đại hội đại biểu toàn quốc lần thứ XIV
             </span>
           </div>
           <h3

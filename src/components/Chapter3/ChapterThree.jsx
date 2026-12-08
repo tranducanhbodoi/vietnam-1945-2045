@@ -11,6 +11,9 @@ import {
 } from 'lucide-react';
 import A50Slider from './A50Slider';
 import CongressSlider from './CongressSlider';
+import NewEraHumanInfographic from './NewEraHumanInfographic';
+import ThreePillarsFlowchart from './ThreePillarsFlowchart';
+import GreenGrowthComparison from './GreenGrowthComparison';
 
 // Standardized font constants matching user requirements with full Vietnamese support
 const FONT_ACME = "'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif";
@@ -225,7 +228,7 @@ export default function ChapterThree() {
               className="text-3xl sm:text-4xl md:text-5xl font-normal text-[#1B1717] uppercase tracking-tight mt-3 sm:mt-4 leading-tight"
               style={{ fontFamily: FONT_ANTON }}
             >
-              Hai Mốc Son Lịch Sử 100 Năm
+              Hai mốc son lịch sử 100 năm
             </h3>
             <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-4 rounded-full" />
           </div>
@@ -263,7 +266,7 @@ export default function ChapterThree() {
                   className="px-3 py-1.5 rounded-full bg-[#810100]/10 text-[#810100] text-xs font-bold uppercase tracking-wider border border-[#810100]/25"
                   style={{ fontFamily: FONT_GOOGLE_SANS }}
                 >
-                  100 Năm Thành Lập Đảng
+                  100 năm thành lập Đảng
                 </span>
               </div>
 
@@ -271,7 +274,7 @@ export default function ChapterThree() {
                 className="text-xl sm:text-2xl font-bold text-[#1B1717] mb-3"
                 style={{ fontFamily: FONT_GOOGLE_SANS }}
               >
-                Nước Đang Phát Triển Có Công Nghiệp Hiện Đại
+                Nước đang phát triển có công nghiệp hiện đại
               </h4>
 
               <p
@@ -310,7 +313,7 @@ export default function ChapterThree() {
                   className="px-3 py-1.5 rounded-full bg-[#630000]/10 text-[#630000] text-xs font-bold uppercase tracking-wider border border-[#630000]/25"
                   style={{ fontFamily: FONT_GOOGLE_SANS }}
                 >
-                  100 Năm Nước Độc Lập
+                  100 năm nước độc lập
                 </span>
               </div>
 
@@ -318,7 +321,7 @@ export default function ChapterThree() {
                 className="text-xl sm:text-2xl font-bold text-[#1B1717] mb-3"
                 style={{ fontFamily: FONT_GOOGLE_SANS }}
               >
-                Quốc Gia Phát Triển, Thu Nhập Cao
+                Quốc gia phát triển, thu nhập cao
               </h4>
 
               <p
@@ -337,6 +340,28 @@ export default function ChapterThree() {
             </motion.div>
           </div>
 
+          {/* 1.1. Phát triển bao trùm, thu hẹp khoảng cách, bảo đảm không ai bị bỏ lại phía sau */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.75 }}
+            className="max-w-4xl mx-auto mb-12 sm:mb-16"
+          >
+            <h4
+              className="text-xl sm:text-2xl font-bold text-[#810100] mb-4 leading-snug"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Phát triển bao trùm, thu hẹp khoảng cách, bảo đảm không ai bị bỏ lại phía sau
+            </h4>
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Tăng trưởng kinh tế chỉ thực sự có ý nghĩa khi những thành quả phát triển được lan tỏa đến mọi tầng lớp Nhân dân. Một quốc gia không thể đạt được sự phát triển toàn diện nếu vẫn còn những khu vực, nhóm dân cư gặp khó khăn trong tiếp cận các cơ hội và dịch vụ thiết yếu. Vì vậy, bên cạnh mục tiêu tăng trưởng nhanh, yêu cầu đặt ra là phải thu hẹp khoảng cách phát triển giữa các vùng miền, bảo đảm công bằng trong tiếp cận giáo dục, y tế, hạ tầng và các chính sách an sinh xã hội. Đặc biệt, người dân ở vùng sâu, vùng xa, vùng đồng bào dân tộc thiểu số và những nhóm dễ bị tổn thương cần được quan tâm bằng các chính sách phù hợp với điều kiện thực tế. Khi mỗi người dân đều có cơ hội tham gia vào quá trình phát triển và được thụ hưởng thành quả tương xứng, sức mạnh đại đoàn kết toàn dân tộc sẽ tiếp tục được củng cố, trở thành nền tảng cho sự phát triển bền vững của đất nước.
+            </p>
+          </motion.div>
+
           {/* Luận điểm tư tưởng Hồ Chí Minh & TS. Chu Đức Tính */}
           <div className="max-w-4xl mx-auto space-y-6">
             <motion.div
@@ -351,7 +376,7 @@ export default function ChapterThree() {
                 style={{ fontFamily: FONT_GOOGLE_SANS }}
               >
                 <Users className="w-5 h-5 text-[#810100]" />
-                <span>Con Người Vừa Là Mục Tiêu, Vừa Là Động Lực Của Sự Phát Triển</span>
+                <span>Con người vừa là mục tiêu, vừa là động lực của sự phát triển</span>
               </h4>
               <p
                 className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify mb-4"
@@ -388,54 +413,148 @@ export default function ChapterThree() {
             <div className="absolute -top-12 -right-12 w-48 h-48 bg-[#810100]/30 rounded-full blur-2xl pointer-events-none" />
             <div className="absolute -bottom-12 -left-12 w-48 h-48 bg-[#630000]/40 rounded-full blur-2xl pointer-events-none" />
 
-            <div className="relative z-10">
-              <div className="flex items-center justify-between flex-wrap gap-2 mb-4">
-                <span
-                  className="text-[#EDEBDD] font-bold text-xs uppercase tracking-[0.2em] flex items-center gap-2"
-                  style={{ fontFamily: FONT_ANTON }}
-                >
-                  <span className="w-6 h-0.5 bg-[#810100] inline-block" />
-                  KHƠI DẬY NỘI LỰC MỌI TẦNG LỚP
-                </span>
-                <span
-                  className="text-[11px] font-mono text-[#EDEBDD]/80 border border-[#EDEBDD]/30 px-2.5 py-0.5 rounded-full"
-                  style={{ fontFamily: FONT_GOOGLE_SANS }}
-                >
-                  TS. CHU ĐỨC TÍNH
-                </span>
+            <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
+              {/* Left: Chân dung TS. Chu Đức Tính (nguồn QĐND) */}
+              <div className="md:col-span-4 flex flex-col items-center">
+                <div className="relative w-44 h-44 sm:w-52 sm:h-52 md:w-full md:h-auto md:aspect-square rounded-2xl overflow-hidden border-2 border-[#EDEBDD]/35 shadow-2xl bg-[#1B1717]">
+                  <img
+                    src="/images/ts-chu-duc-tinh.jpg"
+                    alt="TS. Chu Đức Tính - Nguyên Giám đốc Bảo tàng Hồ Chí Minh"
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+                </div>
               </div>
 
-              {/* Quote text */}
-              <blockquote
-                className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed sm:leading-relaxed text-[#EDEBDD] italic mb-6"
-                style={{ fontFamily: FONT_GOOGLE_SANS }}
-              >
-                “Đội ngũ cán bộ phải dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung. Cộng đồng doanh nhân cần mạnh dạn đổi mới, tiên phong đầu tư để tạo ra những giá trị mới. Thế hệ trẻ nuôi dưỡng khát vọng, dám thử sức, dám cống hiến và đi đầu trong những lĩnh vực mới.”
-              </blockquote>
-
-              {/* Author signature */}
-              <div className="pt-4 flex items-center justify-between flex-wrap gap-4">
-
-                <div>
-                  <h4
-                    className="text-lg sm:text-xl font-normal text-[#EDEBDD] tracking-wide"
+              {/* Right: Quote & Author Info */}
+              <div className="md:col-span-8">
+                <div className="flex items-center justify-between flex-wrap gap-2 mb-4">
+                  <span
+                    className="text-[#EDEBDD] font-bold text-xs uppercase tracking-[0.2em] flex items-center gap-2"
                     style={{ fontFamily: FONT_ANTON }}
                   >
-                    TS. CHU ĐỨC TÍNH
-                  </h4>
-                  <p
-                    className="text-xs sm:text-sm text-[#EDEBDD]/70 font-light"
+                    <span className="w-6 h-0.5 bg-[#810100] inline-block" />
+                    KHƠI DẬY NỘI LỰC MỌI TẦNG LỚP
+                  </span>
+                  <span
+                    className="text-[11px] font-mono text-[#EDEBDD]/80 border border-[#EDEBDD]/30 px-2.5 py-0.5 rounded-full"
                     style={{ fontFamily: FONT_GOOGLE_SANS }}
                   >
-                    Nguyên Giám đốc Bảo tàng Hồ Chí Minh
-                  </p>
+                    TS. CHU ĐỨC TÍNH
+                  </span>
                 </div>
-                <div className="flex items-center gap-2 text-[#EDEBDD] text-xs">
-                  <Zap className="w-4 h-4 text-[#810100] animate-pulse" />
-                  <span style={{ fontFamily: FONT_GOOGLE_SANS }}>Tinh thần hành động & cống hiến</span>
+
+                {/* Quote text */}
+                <blockquote
+                  className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed sm:leading-relaxed text-[#EDEBDD] italic mb-6 text-justify"
+                  style={{ fontFamily: FONT_GOOGLE_SANS }}
+                >
+                  “Đội ngũ cán bộ phải dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung. Cộng đồng doanh nhân cần mạnh dạn đổi mới, tiên phong đầu tư để tạo ra những giá trị mới. Thế hệ trẻ nuôi dưỡng khát vọng, dám thử sức, dám cống hiến và đi đầu trong những lĩnh vực mới.”
+                </blockquote>
+
+                {/* Author signature */}
+                <div className="pt-4 border-t border-[#EDEBDD]/15 flex items-center justify-between flex-wrap gap-4">
+                  <div>
+                    <h4
+                      className="text-lg sm:text-xl font-normal text-[#EDEBDD] tracking-wide"
+                      style={{ fontFamily: FONT_ANTON }}
+                    >
+                      TS. CHU ĐỨC TÍNH
+                    </h4>
+                    <p
+                      className="text-xs sm:text-sm text-[#EDEBDD]/70 font-light"
+                      style={{ fontFamily: FONT_GOOGLE_SANS }}
+                    >
+                      Nguyên Giám đốc Bảo tàng Hồ Chí Minh
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2 text-[#EDEBDD] text-xs">
+                    <Zap className="w-4 h-4 text-[#FFD700] animate-pulse" />
+                    <span style={{ fontFamily: FONT_GOOGLE_SANS }}>Tinh thần hành động & cống hiến</span>
+                  </div>
                 </div>
               </div>
             </div>
+          </motion.div>
+        </div>
+
+        {/* =================================================================
+            6.5. BỔ SUNG CÁC ĐOẠN 1.2, 1.3, 1.4 & INTERACTIVE 2.1 (GIÁO DỤC, KHCN, Y TẾ)
+           ================================================================= */}
+        <div className="max-w-5xl mx-auto mb-16 sm:mb-20 space-y-12 sm:space-y-16">
+          {/* 1.2. Đột phá phát triển giáo dục và đào tạo, xây dựng con người Việt Nam thời đại mới */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.75 }}
+            className="max-w-4xl mx-auto"
+          >
+            <h4
+              className="text-xl sm:text-2xl font-bold text-[#810100] mb-4 leading-snug"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Đột phá phát triển giáo dục và đào tạo, xây dựng con người Việt Nam thời đại mới
+            </h4>
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Muốn phát huy tối đa tiềm năng con người, giáo dục và đào tạo cần được xác định là một trong những nền tảng quan trọng của chiến lược phát triển quốc gia. Trước những biến đổi nhanh chóng của khoa học, công nghệ và thị trường lao động, yêu cầu đối với nguồn nhân lực không còn dừng lại ở kiến thức chuyên môn mà ngày càng nhấn mạnh năng lực tư duy độc lập, sáng tạo và khả năng thích ứng. Điều này đặt ra yêu cầu đổi mới giáo dục theo hướng gắn kiến thức với thực tiễn, chú trọng phát triển phẩm chất, năng lực và khuyến khích tinh thần học tập suốt đời. Cùng với đó, cần bảo đảm cơ hội tiếp cận giáo dục công bằng giữa các vùng miền, tạo điều kiện để mỗi cá nhân phát huy năng lực và đóng góp cho xã hội. Bởi đầu tư cho giáo dục không chỉ mở ra cơ hội phát triển cho mỗi người mà còn trực tiếp nâng cao chất lượng nguồn nhân lực, tạo sức bật cho đất nước trong giai đoạn mới.
+            </p>
+          </motion.div>
+
+          {/* Interactive 2.1: Infographic tương tác — Con người Việt Nam trong kỷ nguyên mới */}
+          <NewEraHumanInfographic />
+
+          {/* 1.3. Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số: động lực mới cho phát triển đất nước */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.75 }}
+            className="max-w-4xl mx-auto space-y-4"
+          >
+            <h4
+              className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số: động lực mới cho phát triển đất nước
+            </h4>
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Trong bối cảnh cạnh tranh toàn cầu ngày càng dựa nhiều vào tri thức và công nghệ, năng lực đổi mới sáng tạo đang trở thành yếu tố quan trọng quyết định sức cạnh tranh của mỗi quốc gia. Những lĩnh vực như trí tuệ nhân tạo, công nghệ bán dẫn, dữ liệu lớn và tự động hóa không chỉ mở ra những ngành kinh tế mới mà còn tác động sâu rộng đến phương thức sản xuất, quản lý và đời sống xã hội. Thực tiễn đó đòi hỏi Việt Nam phải từng bước nâng cao năng lực nghiên cứu, ứng dụng và làm chủ công nghệ, thay vì chỉ dừng lại ở việc tiếp nhận các thành tựu có sẵn.
+            </p>
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Tuy nhiên, công nghệ không thể phát huy hết giá trị nếu thiếu nguồn nhân lực có trình độ và môi trường khuyến khích sáng tạo. Do đó, việc tăng cường liên kết giữa Nhà nước, doanh nghiệp, cơ sở nghiên cứu và đội ngũ trí thức có ý nghĩa quan trọng trong việc đưa các kết quả nghiên cứu vào thực tiễn, tạo ra sản phẩm và giá trị kinh tế cụ thể. Đây cũng là cơ sở để nâng cao năng suất lao động, củng cố năng lực tự chủ và tạo động lực tăng trưởng mới cho nền kinh tế.
+            </p>
+          </motion.div>
+
+          {/* 1.4. Bảo vệ, chăm sóc sức khỏe Nhân dân: Thước đo chất lượng phát triển */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.75 }}
+            className="max-w-4xl mx-auto"
+          >
+            <h4
+              className="text-xl sm:text-2xl font-bold text-[#810100] mb-4 leading-snug"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Bảo vệ, chăm sóc sức khỏe Nhân dân: Thước đo chất lượng phát triển
+            </h4>
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Sức khỏe và chất lượng cuộc sống của người dân là những tiêu chí quan trọng phản ánh hiệu quả của quá trình phát triển. Bởi vậy, tăng trưởng kinh tế cần song hành với việc nâng cao năng lực của hệ thống y tế, bảo đảm người dân được chăm sóc sức khỏe một cách kịp thời và toàn diện. Trọng tâm không chỉ là nâng cao chất lượng khám, chữa bệnh mà còn phải chuyển mạnh sang chủ động phòng bệnh, chăm sóc sức khỏe ban đầu và quản lý sức khỏe lâu dài. Trong đó, y tế cơ sở và y tế dự phòng giữ vai trò quan trọng trong việc đưa dịch vụ chăm sóc sức khỏe đến gần hơn với người dân, đồng thời giảm áp lực cho các bệnh viện tuyến trên. Việc ứng dụng công nghệ số trong quản lý dữ liệu, khám chữa bệnh và kết nối các cơ sở y tế cũng mở ra thêm cơ hội nâng cao chất lượng phục vụ. Bảo vệ sức khỏe Nhân dân vì thế không chỉ là nhiệm vụ an sinh xã hội mà còn là điều kiện để xây dựng nguồn nhân lực có chất lượng, đáp ứng yêu cầu phát triển đất nước.
+            </p>
           </motion.div>
         </div>
 
@@ -457,6 +576,60 @@ export default function ChapterThree() {
             >
               Ở chiều ngược lại, Nhà nước giữ vai trò <strong>kiến tạo phát triển</strong>, tạo điều kiện tối đa cho các lực lượng xã hội bứt phá thông qua việc cởi trói thể chế. TS. Chu Đức Tính cho rằng thể chế phải thực sự trở thành <em>“đòn bẩy”</em> mở đường cho người dân và doanh nghiệp tự do sáng tạo. Khi rào cản thể chế được tháo gỡ, doanh nghiệp yên tâm đầu tư dài hạn, sức mạnh của từng cá nhân sẽ hợp lực thành sức mạnh tổng hợp của cả nền kinh tế.
             </p>
+
+            {/* 1.5. Xây dựng Nhà nước kiến tạo, liêm chính và phục vụ Nhân dân */}
+            <div className="pt-4 space-y-4">
+              <h4
+                className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Xây dựng Nhà nước kiến tạo, liêm chính và phục vụ Nhân dân
+              </h4>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Vai trò kiến tạo của Nhà nước không chỉ thể hiện ở việc xây dựng cơ chế, chính sách mà còn được đo bằng hiệu quả thực thi và chất lượng phục vụ người dân, doanh nghiệp. Trong bối cảnh đất nước đặt ra những mục tiêu phát triển mới, bộ máy quản lý cần tiếp tục đổi mới theo hướng tinh gọn, hiệu lực, hiệu quả; chuyển từ tư duy quản lý đơn thuần sang chủ động đồng hành, tháo gỡ khó khăn và tạo điều kiện cho các chủ thể phát triển. Những yêu cầu như đơn giản hóa thủ tục hành chính, nâng cao chất lượng dịch vụ công, bảo đảm công khai, minh bạch cần được triển khai thực chất, gắn với trách nhiệm của từng cơ quan, đơn vị.
+              </p>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Cùng với đó, công tác kiểm soát quyền lực, phòng, chống tham nhũng, lãng phí và nâng cao trách nhiệm giải trình phải được chú trọng. Khi quyền và lợi ích hợp pháp của người dân được bảo đảm, những kiến nghị từ thực tiễn được lắng nghe và giải quyết kịp thời, niềm tin của Nhân dân đối với Đảng và Nhà nước sẽ tiếp tục được củng cố. Đây cũng là điều kiện quan trọng để phát huy vai trò chủ thể của Nhân dân trong sự nghiệp xây dựng và phát triển đất nước.
+              </p>
+            </div>
+
+            {/* Interactive 2.2: Sơ đồ tương tác — Ba chủ thể cùng kiến tạo tương lai đất nước */}
+            <div className="-mx-0 sm:-mx-6 lg:-mx-12">
+              <ThreePillarsFlowchart />
+            </div>
+
+            {/* 1.6. Phát triển xanh, bền vững, bảo đảm môi trường sống cho các thế hệ tương lai */}
+            <div className="pt-4 space-y-4">
+              <h4
+                className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Phát triển xanh, bền vững, bảo đảm môi trường sống cho các thế hệ tương lai
+              </h4>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Cùng với mục tiêu tăng trưởng kinh tế, yêu cầu bảo vệ môi trường và sử dụng hiệu quả tài nguyên ngày càng trở nên cấp thiết trong tiến trình phát triển đất nước. Những hệ lụy từ ô nhiễm môi trường, suy giảm tài nguyên và biến đổi khí hậu cho thấy mô hình tăng trưởng không thể chỉ tập trung vào lợi ích kinh tế trước mắt mà cần tính đến tác động lâu dài đối với xã hội và các thế hệ tương lai.
+              </p>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Trước thực tế đó, chuyển đổi sang mô hình tăng trưởng xanh, phát triển kinh tế tuần hoàn, sử dụng tiết kiệm tài nguyên và thúc đẩy năng lượng sạch là những định hướng cần được đẩy mạnh. Đồng thời, nâng cao năng lực phòng ngừa, ứng phó với thiên tai và thích ứng với biến đổi khí hậu cũng là yêu cầu quan trọng. Phát triển bền vững, xét đến cùng, không chỉ nằm ở những chỉ số tăng trưởng mà còn thể hiện qua chất lượng môi trường sống và khả năng bảo đảm các điều kiện phát triển lâu dài cho người dân.
+              </p>
+            </div>
+
+            {/* Interactive 2.3: Biểu đồ so sánh tương tác Before–After (Truyền thống vs. Tăng trưởng xanh) */}
+            <div className="-mx-0 sm:-mx-6 lg:-mx-12">
+              <GreenGrowthComparison />
+            </div>
 
             {/* Bài học xương máu */}
             <div className="p-6 sm:p-8 bg-white rounded-2xl border-l-4 border-[#810100] shadow-md border-r border-y border-[#810100]/15">

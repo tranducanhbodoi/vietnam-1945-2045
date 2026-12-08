@@ -38,7 +38,7 @@ body {
   font-family: var(--font-body);
   background-color: #EDEBDD;
   color: #1B1717;
-  overflow-x: hidden;
+  overflow-x: clip;
   line-height: 1.75;
 }
 
@@ -79,6 +79,45 @@ p {
   text-align: right !important;
 }
 
+.reuters-text-left {
+  text-align: left !important;
+}
+
+.reuters-text-right {
+  text-align: left !important;
+}
+
+@media (min-width: 768px) {
+  .reuters-text-right {
+    text-align: right !important;
+  }
+}
+
+.font-lora {
+  font-family: 'Lora', 'Merriweather', Georgia, serif !important;
+}
+
+/* eMagazine Editorial Drop Cap */
+.editorial-dropcap::first-letter {
+  font-family: var(--font-anton);
+  float: left;
+  font-size: 3.4rem;
+  line-height: 0.85;
+  padding-top: 0.25rem;
+  padding-right: 0.6rem;
+  padding-bottom: 0.1rem;
+  color: #810100;
+  font-weight: 700;
+}
+
+/* Subtle warm archival paper sheen */
+.editorial-paper-bg {
+  background-color: #FAF9F5;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgba(129, 1, 0, 0.045) 0%, transparent 70%),
+    radial-gradient(circle at 15% 25%, rgba(237, 235, 221, 0.55) 0%, transparent 45%);
+}
+
 /* 16:9 Video & Banner Container */
 .aspect-16-9 {
   aspect-ratio: 16 / 9;
@@ -92,12 +131,181 @@ p {
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
   background: #1B1717;
 }
 ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #F5B82E 0%, #C81E1E 45%, #810100 100%);
+  border-radius: 8px;
+  border: 2px solid #1B1717;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #FFD966 0%, #E11D2E 50%, #9E1413 100%);
+}
+
+/* =========================================================================
+   PREMIUM EDITORIAL THEME LAYER
+   Bật bằng class .theme-premium trên thẻ gốc (App.jsx).
+   Gỡ class này là trang quay về giao diện cũ ngay lập tức.
+   ========================================================================= */
+
+/* 1. Nền giấy ngà ấm có ánh đỏ son & vàng nhẹ thay cho màu kem phẳng */
+.theme-premium {
+  background-color: #EFEBDD !important;
+  background-image:
+    radial-gradient(ellipse 120% 60% at 50% -10%, rgba(245, 184, 46, 0.10) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 50% at 100% 40%, rgba(129, 1, 0, 0.05) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 50% at 0% 75%, rgba(129, 1, 0, 0.045) 0%, transparent 65%);
+  background-attachment: fixed;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+  text-rendering: optimizeLegibility;
+}
+
+/* 2. Lớp vân giấy in (film grain) phủ nhẹ toàn trang – tạo cảm giác tạp chí in thật */
+.theme-premium::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0.055;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11 0 0 0 0 0.07 0 0 0 0 0.05 0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* 3. Typography: ngắt dòng cân đối cho tiêu đề, đoạn văn không bị chữ mồ côi */
+.theme-premium h1,
+.theme-premium h2,
+.theme-premium h3,
+.theme-premium h4,
+.theme-premium h5 {
+  text-wrap: balance;
+}
+.theme-premium p {
+  text-wrap: pretty;
+}
+
+/* 4. Tiêu đề chương lớn (font-anton đỏ son): đổ bóng vàng – đỏ tạo chiều sâu */
+.theme-premium h3.font-anton.text-\[\#810100\] {
+  text-shadow:
+    0 1px 0 rgba(245, 184, 46, 0.55),
+    0 2px 0 rgba(99, 0, 0, 0.18),
+    0 14px 32px rgba(129, 1, 0, 0.22);
+}
+
+/* 5. Tiêu đề mục (h4 đỏ son trong nội dung): thêm vạch nhấn vàng – đỏ phía trước */
+.theme-premium h4.font-bold.text-\[\#810100\] {
+  position: relative;
+  padding-left: 1rem;
+}
+.theme-premium h4.font-bold.text-\[\#810100\]::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.18em;
+  bottom: 0.18em;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #F5B82E 0%, #C81E1E 55%, #810100 100%);
+}
+
+/* 6. Chữ in đậm trong đoạn văn: hiệu ứng bút dạ quang vàng kiểu báo in */
+.theme-premium p strong {
+  font-weight: 700;
+  background-image: linear-gradient(
+    180deg,
+    transparent 62%,
+    rgba(245, 184, 46, 0.38) 62%,
+    rgba(245, 184, 46, 0.38) 92%,
+    transparent 92%
+  );
+  padding: 0 0.08em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* 7. Chữ nghiêng: tông đỏ son trầm để nổi bật trích dẫn ngắn */
+.theme-premium p em {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-color: rgba(200, 30, 30, 0.35);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+}
+
+/* 8. Blockquote: dấu ngoặc kép trang trí lớn mờ phía sau */
+.theme-premium blockquote {
+  position: relative;
+}
+.theme-premium blockquote::before {
+  content: '\201C';
+  position: absolute;
+  top: -0.55em;
+  left: -0.12em;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 5.5em;
+  line-height: 1;
+  font-style: normal;
+  color: #F5B82E;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+/* 9. Thẻ nội dung trắng: bóng đổ ấm hơn + nhấc nhẹ khi rê chuột */
+.theme-premium .bg-white.rounded-2xl,
+.theme-premium .bg-white.rounded-3xl {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 18px 40px -22px rgba(99, 0, 0, 0.28),
+    0 4px 12px -6px rgba(27, 23, 23, 0.10);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+.theme-premium .bg-white.rounded-2xl:hover,
+.theme-premium .bg-white.rounded-3xl:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 26px 50px -22px rgba(99, 0, 0, 0.36),
+    0 6px 16px -6px rgba(27, 23, 23, 0.14);
+}
+
+/* 10. Nút bấm & liên kết: chuyển động mượt, vòng focus vàng dễ nhận biết */
+.theme-premium button,
+.theme-premium a {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 0.22s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.theme-premium button:focus-visible,
+.theme-premium a:focus-visible {
+  outline: 2px solid #F5B82E;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* 11. Ảnh trong khung bo góc: phóng nhẹ khi rê chuột (chỉ ảnh tĩnh trong card) */
+.theme-premium .group:hover img.object-cover {
+  transform: scale(1.035);
+}
+.theme-premium .group img.object-cover {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 12. Bôi đen chữ: nền đỏ son chữ vàng nhạt */
+.theme-premium ::selection {
   background: #810100;
-  border-radius: 3px;
+  color: #FFE9A8;
+}
+
+/* 13. Giảm chuyển động cho người dùng bật chế độ hạn chế animation */
+@media (prefers-reduced-motion: reduce) {
+  .theme-premium *,
+  .theme-premium *::before,
+  .theme-premium *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

@@ -16,58 +16,60 @@ const FONT_GOOGLE_SANS = "'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', 
 const A50_SLIDES = [
   {
     id: 1,
-    title: 'Cái Bắt Tay Thắm Tình Quân Dân',
-    category: 'Khoảnh Khắc Xúc Động • VTV',
+    title: 'Cái bắt tay thắm tình quân dân',
+    category: 'Khoảnh khắc xúc động • VTV',
     desc: 'Nụ cười rạng rỡ của nữ chiến sĩ Cảnh sát Giao thông và cái đập tay nồng ấm với người dân hai bên đường diễu binh - biểu tượng son sắt cho sự gắn bó máu thịt giữa lực lượng vũ trang và Nhân dân.',
     image: '/images/a50-a80/a50-1.jpg',
     tag: 'Tình quân dân'
   },
   {
     id: 2,
-    title: 'Khối Cờ Giải Phóng Tiến Bước Oai Hùng',
-    category: 'Kỷ Niệm 50 Năm Thống Nhất Non Sông',
+    title: 'Khối cờ Giải phóng tiến bước oai hùng',
+    category: 'Kỷ niệm 50 năm thống nhất non sông',
     desc: 'Lá cờ Mặt trận Dân tộc Giải phóng miền Nam tung bay kiêu hãnh trong vòng tay chào đón của đồng bào cả nước, gợi nhắc ngày vui thống nhất trọn vẹn non sông 30/4/1975.',
     image: '/images/a50-a80/a50-2.jpg',
     tag: 'Non sông liền một dải'
   },
   {
     id: 3,
-    title: 'Đêm Tổng Duyệt Lực Lượng Vũ Trang',
-    category: 'Kỷ Luật Thép & Khí Thế Sục Sôi',
+    title: 'Đêm tổng duyệt lực lượng vũ trang',
+    category: 'Kỷ luật thép & khí thế sục sôi',
     desc: 'Từng hàng quân bồng súng rầm rập bước đều trong ánh đèn đêm của đại lộ, minh chứng cho sức mạnh chính quy, tinh nhuệ và kỷ luật tuyệt đối của Quân đội Nhân dân Việt Nam.',
     image: '/images/a50-a80/a50-3.jpg',
     tag: 'Chính quy, tinh nhuệ'
   },
   {
     id: 4,
-    title: 'Rực Rỡ Ánh Mắt Tuổi Trẻ Dưới Cờ Đỏ Sao Vàng',
-    category: 'Khát Vọng Kỷ Nguyên Mới',
+    title: 'Rực rỡ ánh mắt tuổi trẻ dưới cờ đỏ sao vàng',
+    category: 'Khát vọng kỷ nguyên mới',
     desc: 'Những gương mặt trẻ rạng ngời niềm tự hào dân tộc, tay giương cao cờ đỏ sao vàng, khẳng định thế hệ trẻ hôm nay sẵn sàng gánh vác sứ mệnh đưa Việt Nam vươn mình ra thế giới.',
     image: '/images/a50-a80/a50-4.jpg',
     tag: 'Khát vọng thanh niên'
   },
   {
     id: 5,
-    title: 'Trái Tim Gửi Trọn Tình Yêu Tổ Quốc',
-    category: 'Ngày Hội Non Sông A50 - A80',
+    title: 'Trái tim gửi trọn tình yêu Tổ quốc',
+    category: 'Ngày hội non sông A50 - A80',
     desc: 'Khoảnh khắc xúc động khi các thiếu nữ tạo hình trái tim hướng về đoàn diễu binh, lan tỏa năng lượng tích cực và lòng yêu nước thiêng liêng đến triệu triệu trái tim đồng bào.',
     image: '/images/a50-a80/a50-5.jpg',
     tag: 'Triệu trái tim hướng về'
   },
   {
     id: 6,
-    title: 'Tôi Yêu Việt Nam - Lòng Dân Là Gốc',
-    category: 'Đại Đoàn Kết Toàn Dân',
+    title: 'Tôi yêu Việt Nam - lòng dân là gốc',
+    category: 'Đại đoàn kết toàn dân • Dân Trí',
     desc: 'Mọi thế hệ, từ người già đến lớp trẻ, cùng mang trên mình sắc đỏ Tổ quốc, hòa chung nhịp đập tự hào dân tộc, thể hiện sức mạnh nội sinh vô địch làm nên mọi kỳ tích.',
-    image: '/images/a50-a80/a50-6.jpg',
+    // Nguồn mới: https://dantri.com.vn/thoi-su/ha-noi-chi-hon-850-ty-dong-de-tang-moi-nguoi-dan-100000-dong-dip-29-20250830180210443.htm
+    image: '/images/a50-a80/a50-6-dantri.jpg',
     tag: 'Đại đoàn kết'
   },
   {
     id: 7,
-    title: 'Biển Người Hân Hoan Chào Mừng Kỷ Nguyên Mới',
-    category: 'Đại Lễ A50 - A80 Toàn Quốc',
+    title: 'Biển người hân hoan chào mừng kỷ nguyên mới',
+    category: 'Đại lễ A50 - A80 toàn quốc • Thanh Niên',
     desc: 'Biển người và rực rỡ cờ hoa thắp sáng những tuyến phố trung tâm, hội tụ niềm tin vững chắc của Nhân dân vào con đường phát triển phồn vinh và hùng cường của đất nước.',
-    image: '/images/a50-a80/a50-7.jpg',
+    // Nguồn mới: https://thanhnien.vn/nhung-hinh-anh-truoc-buoi-so-duyet-dieu-binh-tren-duong-le-duan-185250425172713283.htm
+    image: '/images/a50-a80/a50-7-thanhnien.jpg',
     tag: 'Hào khí dân tộc'
   }
 ];

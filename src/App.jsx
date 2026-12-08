@@ -9,7 +9,7 @@ import Footer from './components/Footer';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#EDEBDD] text-[#1B1717] font-sans selection:bg-[#810100] selection:text-[#EDEBDD]">
+    <div className="theme-premium min-h-screen bg-[#EDEBDD] text-[#1B1717] font-sans selection:bg-[#810100] selection:text-[#EDEBDD]">
       {/* Sticky Top Navigation Bar */}
       <StickyNavbar />
 

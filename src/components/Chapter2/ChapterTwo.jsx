@@ -23,12 +23,14 @@ import PeopleLifeSlider from './PeopleLifeSlider';
 import TradeDiplomacySlider from './TradeDiplomacySlider';
 import WorldBankGDPChart from './WorldBankGDPChart';
 import EconomicStructurePieChart from './EconomicStructurePieChart';
+import QualityShiftSection from './QualityShiftSection';
+import NewEraDawnSection from './NewEraDawnSection';
 
 export default function ChapterTwo() {
   const [showInfographicModal, setShowInfographicModal] = useState(false);
 
   return (
-    <section id="chuong-2" className="bg-[#FAF9F5] text-neutral-800 py-16 sm:py-24">
+    <section id="chuong-2" className="bg-[#FAF9F5] text-neutral-800 pt-16 sm:pt-24 pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* =================================================================
@@ -106,6 +108,9 @@ export default function ChapterTwo() {
           <div className="mb-14">
             <EconomicStructurePieChart />
           </div>
+
+          {/* PHẦN BỔ SUNG 1: Thúc đẩy chuyển dịch đi đôi với nâng cao chất lượng */}
+          <QualityShiftSection />
 
           {/* Infrastructure narrative text */}
           <div className="mt-10 p-6 sm:p-8 bg-[#EDEBDD]/60 rounded-3xl border border-[#810100]/15">
@@ -479,6 +484,11 @@ export default function ChapterTwo() {
         </div>
 
       </div>
+
+      {/* =================================================================
+          PHẦN BỔ SUNG 2 (CUỐI CHƯƠNG II): BÌNH MINH KỶ NGUYÊN VƯƠN MÌNH (2026)
+         ================================================================= */}
+      <NewEraDawnSection />
 
       {/* Lightbox Modal for Infographic Fullscreen View */}
       <AnimatePresence>
