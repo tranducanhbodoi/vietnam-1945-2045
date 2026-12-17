@@ -44,7 +44,7 @@ export default function Footer() {
               >
                 CHUYÊN TRANG ĐẶC BIỆT EMAGAZINE
               </span>
-              <span className="text-[#EDEBDD]/40 hidden sm:inline">•</span>
+              <span className="text-[#EDEBDD]/40 hidden sm:inline">|</span>
               <span className="text-xs text-[#EDEBDD]/70 font-mono">
                 1945 - 2045 - 2130
               </span>
@@ -200,7 +200,7 @@ export default function Footer() {
               <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
               <span>Dữ liệu chính thống</span>
             </span>
-            <span className="opacity-40">•</span>
+            <span className="opacity-30">|</span>
             <span className="flex items-center gap-1.5">
               <Heart className="w-3.5 h-3.5 text-[#810100] fill-[#810100]" />
               <span>Phục vụ Nhân dân</span>

@@ -50,28 +50,28 @@ const SPRING_CONFIG = {
 const VIETNAM_2026_PHOTOS = [
   {
     id: 1,
-    tag: '01 • Đầu năm 2026',
+    tag: '01 / Đầu năm 2026',
     src: 'https://imagevietnam.vnanet.vn//MediaUpload/Org/2026/01/01/3-chao-nam-moi-2026-le-dong1-9-25-5.jpg',
     fallback: '/images/infrastructure/infra-1.webp',
     alt: 'Chào năm mới 2026 tại Việt Nam'
   },
   {
     id: 2,
-    tag: '02 • Dấu ấn 2026',
+    tag: '02 / Dấu ấn 2026',
     src: 'https://cdn.nhandan.vn/images/wi24YNuO8qpK0JHxG1r9h67kU-IRFexlD21RPwrr1yL9Ffs01n3m3HNDuXZWIpd2/ms-sk.jpg.avif',
     fallback: '/images/dai-hoi/dai-hoi-1.jpg',
     alt: 'Sự kiện trọng đại Việt Nam năm 2026'
   },
   {
     id: 3,
-    tag: '03 • Ngoại giao 2026',
+    tag: '03 / Ngoại giao 2026',
     src: 'https://imgnvsk.vnanet.vn/MediaUpload/Content/2026/08/01/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-ngoai-giao-lan-thu-33-89270441-18-10-5.jpg',
     fallback: '/images/diplomacy/diplomacy-1.jpg',
     alt: 'Hội nghị Ngoại giao lần thứ 33 năm 2026'
   },
   {
     id: 4,
-    tag: '04 • Kinh tế 2026',
+    tag: '04 / Kinh tế 2026',
     src: 'https://cafefcdn.com/203337114487263232/2026/7/23/vietnam-economy-h1-2026-1784780188358-17847801898761941507409.jpg',
     fallback: '/images/infrastructure/infra-3.jpg',
     alt: 'Bức tranh kinh tế Việt Nam năm 2026'
@@ -138,11 +138,7 @@ function DawnZoom2026Block() {
             Bình minh Kỷ nguyên vươn mình (2026) - sứ mệnh lịch sử và tầm vóc mới của Đảng
           </h3>
 
-          <div className="flex items-center justify-center gap-2 mt-5">
-            <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-            <span className="w-2 h-2 rotate-45 bg-[#810100]" />
-            <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-          </div>
+          <div className="w-16 h-[2px] bg-[#810100]/45 mx-auto mt-5" />
         </motion.div>
       </div>
 
@@ -265,9 +261,8 @@ function ParallaxGovernanceBlock() {
                   whileInView={{ opacity: 1, y: 0, scale: 1 }}
                   viewport={{ once: false, amount: 0.25 }}
                   transition={{ duration: 0.45, delay: idx * 0.06 }}
-                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#810100] text-[#EDEBDD] font-anton text-sm sm:text-[15px] tracking-wide shadow-sm"
+                  className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#810100] text-[#EDEBDD] font-anton text-sm sm:text-[15px] tracking-wide shadow-sm"
                 >
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FFD700]" />
                   {val}
                 </motion.span>
               ))}
@@ -463,11 +458,7 @@ function ImmersivePeopleWillBlock() {
           style={{ opacity: finaleOpacity, y: finaleY, scale: finaleScale }}
           className="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center px-5 text-center will-change-transform"
         >
-          <div className="flex items-center justify-center gap-3 mb-5">
-            <span className="h-px w-12 sm:w-20 bg-gradient-to-r from-transparent to-amber-300/80" />
-            <span className="w-2.5 h-2.5 rotate-45 bg-amber-300" />
-            <span className="h-px w-12 sm:w-20 bg-gradient-to-l from-transparent to-amber-300/80" />
-          </div>
+          <div className="w-24 sm:w-36 h-px bg-gradient-to-r from-transparent via-amber-300/80 to-transparent mx-auto mb-5" />
           <p className="font-anton text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[1.38] py-4 px-2 tracking-[0.08em] uppercase text-center bg-gradient-to-r from-[#FFF2BA] via-[#F7C948] to-[#FF6B4A] bg-clip-text text-transparent drop-shadow-[0_10px_34px_rgba(0,0,0,0.95)]">
             “Ý Đảng - Lòng Dân”
           </p>
@@ -523,11 +514,11 @@ function PhotoTransitionAndCinematicFinale() {
 
               <div className="flex items-center gap-3 text-xs font-anton tracking-widest uppercase">
                 <span className={!isModernPhase ? 'text-[#810100]' : 'text-neutral-400'}>
-                  1986 • Tư liệu cũ
+                  1986: Tư liệu cũ
                 </span>
                 <span className="w-6 h-px bg-[#810100]/30" />
                 <span className={isModernPhase ? 'text-[#810100]' : 'text-neutral-400'}>
-                  2026 • Hiện đại
+                  2026: Hiện đại
                 </span>
               </div>
             </div>
@@ -670,7 +661,7 @@ function PhotoTransitionAndCinematicFinale() {
             transition={{ duration: 0.9, delay: 0.5 }}
             className="mt-5 text-xs sm:text-sm tracking-[0.28em] uppercase text-amber-200/75 font-medium text-center"
           >
-            Việt Nam • Kỷ nguyên vươn mình của dân tộc
+            Việt Nam: Kỷ nguyên vươn mình của dân tộc
           </motion.p>
         </div>
       </section>

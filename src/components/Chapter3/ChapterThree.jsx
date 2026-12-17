@@ -1,11 +1,9 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { motion } from 'framer-motion';
 import {
   Quote,
-  Sparkles,
   Users,
   CheckCircle2,
-  Zap,
   Target,
   Flag
 } from 'lucide-react';
@@ -14,6 +12,8 @@ import CongressSlider from './CongressSlider';
 import NewEraHumanInfographic from './NewEraHumanInfographic';
 import ThreePillarsFlowchart from './ThreePillarsFlowchart';
 import GreenGrowthComparison from './GreenGrowthComparison';
+
+const MetroJourneySection = lazy(() => import('./Metro3D/MetroJourneySection'));
 
 // Standardized font constants matching user requirements with full Vietnamese support
 const FONT_ACME = "'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif";
@@ -37,10 +37,9 @@ export default function ChapterThree() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#810100]/10 border border-[#810100]/30 text-[#810100] text-xs sm:text-sm font-bold tracking-widest uppercase mb-5"
+          className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#810100]/10 border border-[#810100]/30 text-[#810100] text-xs sm:text-sm font-bold tracking-widest uppercase mb-5"
         >
-          <Sparkles className="w-4 h-4 text-[#810100]" />
-          <span style={{ fontFamily: FONT_GOOGLE_SANS }}>CHƯƠNG III • TẦM NHÌN TRĂM NĂM</span>
+          <span style={{ fontFamily: FONT_GOOGLE_SANS }}>CHƯƠNG III: TẦM NHÌN TRĂM NĂM</span>
         </motion.div>
 
         {/* Dòng 1: 'Acme', kích thước 2xl/3xl, màu đỏ thẫm/nâu sang trọng (#630000) */}
@@ -119,13 +118,12 @@ export default function ChapterThree() {
                 </div>
 
                 {/* Subtitle tag */}
-                <div className="flex items-center gap-2 mb-3 sm:mb-4 pt-1">
-                  <span className="w-2 h-2 rounded-full bg-[#810100] animate-ping flex-shrink-0" />
+                <div className="flex items-center mb-3 sm:mb-4 pt-1">
                   <span
                     className="text-[11px] sm:text-xs md:text-sm font-bold tracking-wider text-[#EDEBDD] uppercase whitespace-nowrap"
                     style={{ fontFamily: FONT_GOOGLE_SANS, whiteSpace: 'nowrap', letterSpacing: '0.05em' }}
                   >
-                    BÀI HỌC SÂU SẮC • Ý NGHĨA ĐẶC BIỆT QUAN TRỌNG
+                    BÀI HỌC SÂU SẮC, Ý NGHĨA ĐẶC BIỆT QUAN TRỌNG
                   </span>
                 </div>
 
@@ -331,8 +329,7 @@ export default function ChapterThree() {
                 Trở thành nước <strong>phát triển, thu nhập cao</strong> theo định hướng XHCN. Khẳng định vững chắc vị thế quốc gia hùng cường, văn minh, hạnh phúc trên trường quốc tế.
               </p>
 
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#630000] bg-[#EDEBDD]/60 p-3 rounded-xl border border-[#630000]/20">
-                <Sparkles className="w-4 h-4 text-[#810100] flex-shrink-0" />
+              <div className="flex items-center text-xs font-semibold text-[#630000] bg-[#EDEBDD]/60 p-3 rounded-xl border border-[#630000]/20">
                 <span style={{ fontFamily: FONT_GOOGLE_SANS }}>
                   Hiện thực hóa trọn vẹn khát vọng vươn mình của dân tộc
                 </span>
@@ -468,9 +465,8 @@ export default function ChapterThree() {
                       Nguyên Giám đốc Bảo tàng Hồ Chí Minh
                     </p>
                   </div>
-                  <div className="flex items-center gap-2 text-[#EDEBDD] text-xs">
-                    <Zap className="w-4 h-4 text-[#FFD700] animate-pulse" />
-                    <span style={{ fontFamily: FONT_GOOGLE_SANS }}>Tinh thần hành động & cống hiến</span>
+                  <div className="flex items-center text-[#EDEBDD] text-xs font-medium">
+                    <span style={{ fontFamily: FONT_GOOGLE_SANS }}>Tinh thần hành động &amp; cống hiến</span>
                   </div>
                 </div>
               </div>
@@ -535,6 +531,42 @@ export default function ChapterThree() {
             </p>
           </motion.div>
 
+          {/* Đoạn dẫn sang Mô hình 3D Metro Journey Đà Nẵng (MRT2 & LRT2) */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.75 }}
+            className="max-w-4xl mx-auto"
+          >
+            <p
+              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            >
+              Mọi đột phá về khoa học công nghệ hay hạ tầng hiện đại đều hướng tới đích đến sau cùng là nâng cao chất lượng sống và mở rộng cơ hội phát triển cho người dân. Từ tầm nhìn đó, mạng lưới đường sắt đô thị Đà Nẵng (MRT2 &amp; LRT2) với 9 điểm trung chuyển chiến lược đang mở ra không gian kết nối xanh, nhanh và bền vững cho toàn vùng. Dưới đây là mô hình trực quan 3D tái hiện cấu trúc mạng lưới và các điểm trung chuyển chiến lược của dự án.
+            </p>
+          </motion.div>
+        </div>
+
+        {/* =================================================================
+            6.6. MÔ HÌNH 3D SPATIAL STORYTELLING: METRO JOURNEY ĐÀ NẴNG (MRT2 & LRT2)
+           ================================================================= */}
+        <div className="max-w-7xl mx-auto mb-16 sm:mb-20">
+          <Suspense
+            fallback={
+              <div className="my-10 h-[680px] rounded-3xl bg-[#1B1717] border-2 border-[#810100]/45 flex flex-col items-center justify-center text-[#EDEBDD]/85 gap-3">
+                <div className="w-9 h-9 rounded-full border-2 border-[#D4AF37]/30 border-t-[#D4AF37] animate-spin" />
+                <span className="text-xs uppercase tracking-[0.2em] text-[#D4AF37]">
+                  Đang tải sa bàn kiến trúc Metro Journey Đà Nẵng (MRT2 &amp; LRT2)...
+                </span>
+              </div>
+            }
+          >
+            <MetroJourneySection />
+          </Suspense>
+        </div>
+
+        <div className="max-w-5xl mx-auto mb-16 sm:mb-20 space-y-12 sm:space-y-16">
           {/* 1.4. Bảo vệ, chăm sóc sức khỏe Nhân dân: Thước đo chất lượng phát triển */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}

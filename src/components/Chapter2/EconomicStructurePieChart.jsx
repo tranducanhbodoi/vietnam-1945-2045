@@ -6,7 +6,6 @@ import {
   TrendingUp, 
   Receipt, 
   ArrowRight, 
-  Sparkles, 
   SlidersHorizontal, 
   PieChart as PieChartIcon, 
   Calendar,
@@ -332,7 +331,7 @@ function DonutChart({
           className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-30 px-3.5 py-1.5 rounded-full bg-neutral-900/95 text-white shadow-xl border border-neutral-700/80 pointer-events-none flex items-center gap-2 whitespace-nowrap animate-in fade-in zoom-in-95 duration-150 backdrop-blur-sm"
         >
           <span 
-            className="w-2.5 h-2.5 rounded-full shrink-0 shadow-sm" 
+            className="w-2.5 h-2.5 rounded-[2px] shrink-0 shadow-sm" 
             style={{ backgroundColor: activeSector.color }} 
           />
           <span className="text-xs font-bold text-white">
@@ -366,8 +365,7 @@ function DonutChart({
             >
               {activeData.percentage.toFixed(2).replace('.', ',')}%
             </span>
-            <div className="flex items-center justify-center gap-1.5 mt-1 px-1">
-              <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: activeSector.color }} />
+            <div className="flex items-center justify-center mt-1 px-1">
               <span className="text-[11px] sm:text-xs font-bold text-neutral-800 leading-tight text-center whitespace-normal">
                 {activeSector.shortName}
               </span>
@@ -550,7 +548,6 @@ export default function EconomicStructurePieChart() {
 
                 {/* 40-Year Transformation Insight Callout */}
                 <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/90 flex items-start gap-3">
-                  <Sparkles className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-neutral-800 leading-relaxed">
                     <strong className="text-[#810100]">Biến động gần 40 năm: </strong>
                     {activeSector.trendSummary}
@@ -806,7 +803,7 @@ export default function EconomicStructurePieChart() {
                         }`}
                       >
                         <td className="py-2.5 flex items-center gap-2">
-                          <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: s.color }} />
+                          <span className="w-2.5 h-2.5 rounded-[2px] shrink-0" style={{ backgroundColor: s.color }} />
                           <span className="text-neutral-900">{s.name}</span>
                         </td>
                         <td className="py-2.5 text-center font-anton text-base" style={{ color: s.color }}>

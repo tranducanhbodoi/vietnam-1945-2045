@@ -49,9 +49,8 @@ export default function CoverSection() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#F7F4EB] text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4 sm:mb-6"
+              className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#F7F4EB] text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4 sm:mb-6"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#EDEBDD]" />
               Emagazine Đặc Biệt
             </motion.div>
 

@@ -197,8 +197,7 @@ export default function CongressSlider() {
 
         {/* Counter and controls */}
         <div className="flex items-center gap-3">
-          <div className="px-3.5 py-1.5 rounded-full bg-[#1B1717] text-[#EDEBDD] text-xs font-mono font-bold tracking-wider shadow-sm flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#810100] animate-pulse" />
+          <div className="px-3.5 py-1.5 rounded-full bg-[#1B1717] text-[#EDEBDD] text-xs font-mono font-bold tracking-wider shadow-sm flex items-center">
             <span>
               {String(currentIndex + 1).padStart(2, '0')} / {String(CONGRESS_SLIDES.length).padStart(2, '0')}
             </span>

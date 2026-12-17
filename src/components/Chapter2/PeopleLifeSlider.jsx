@@ -6,8 +6,7 @@ import {
   Play,
   Pause,
   Camera,
-  HeartHandshake,
-  Sparkles
+  HeartHandshake
 } from 'lucide-react';
 
 const PEOPLE_LIFE_SLIDES = [

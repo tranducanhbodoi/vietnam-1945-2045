@@ -6,7 +6,6 @@ import {
   Lightbulb,
   ShieldCheck,
   RefreshCw,
-  Sparkles,
   ChevronLeft,
   ChevronRight,
   MousePointerClick
@@ -130,9 +129,8 @@ export default function NewEraHumanInfographic() {
         <div className="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-[500px] h-40 bg-amber-400/10 blur-3xl rounded-full" />
 
         <div className="relative z-10">
-          <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-[11px] font-bold tracking-[0.2em] uppercase mb-3.5">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>Interactive Infographic • Giáo dục và đào tạo</span>
+          <div className="inline-flex items-center px-4 py-1 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-[11px] font-bold tracking-[0.2em] uppercase mb-3.5">
+            <span>Giáo dục và đào tạo</span>
           </div>
 
           <h4 className="font-anton text-2xl sm:text-3xl md:text-4xl text-[#FAF9F5] uppercase tracking-wide leading-tight">
@@ -305,10 +303,7 @@ export default function NewEraHumanInfographic() {
               }}
               className="absolute -translate-x-1/2 -translate-y-1/2 z-10 w-[142px] h-[142px] sm:w-[162px] sm:h-[162px] rounded-full bg-gradient-to-br from-[#9E1413] via-[#750303] to-[#2E0404] border-2 border-amber-300/60 flex flex-col items-center justify-center p-4 text-center transition-shadow duration-500"
             >
-              <div className="w-6 h-6 rounded-full bg-amber-300/15 border border-amber-300/50 flex items-center justify-center mb-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              </div>
-              <span className="font-anton text-[12px] sm:text-[14px] leading-snug tracking-wider uppercase text-[#FFF8E1]">
+              <span className="font-anton text-[13px] sm:text-[15px] leading-snug tracking-wider uppercase text-[#FFF8E1]">
                 CON NGƯỜI VIỆT NAM THỜI ĐẠI MỚI
               </span>
             </div>

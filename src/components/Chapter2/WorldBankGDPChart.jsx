@@ -269,7 +269,7 @@ export default function WorldBankGDPChart() {
             {/* Top Toolbar: Subtitle & LABEL Checkbox (like Original World Bank Widget) */}
             <div className="flex items-center justify-between px-5 pt-3.5 pb-1 text-xs">
               <div className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#E53E3E]" />
+                <span className="w-4 h-0.5 bg-[#E53E3E] inline-block" />
                 <span className="font-semibold text-neutral-700">GDP Hiện Hành (Tỷ USD)</span>
               </div>
 
@@ -555,7 +555,7 @@ export default function WorldBankGDPChart() {
           </div>
 
           <p className="text-[11px] text-neutral-500 text-center mt-3">
-            Nguồn dữ liệu: <strong>Ngân hàng Thế giới (World Bank Data)</strong> • Mã chỉ số: NY.GDP.MKTP.CD • Kéo 2 nút tròn để phóng to khoảng năm mong muốn.
+            Nguồn dữ liệu: <strong>Ngân hàng Thế giới (World Bank Data)</strong> | Mã chỉ số: NY.GDP.MKTP.CD | Kéo 2 nút tròn để phóng to khoảng năm mong muốn.
           </p>
 
           {/* 4 Key Milestone Summary Cards */}

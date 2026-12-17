@@ -11,7 +11,8 @@ import {
   ChevronLeft,
   ChevronRight,
   ExternalLink,
-  ImageOff
+  ImageOff,
+  Play
 } from 'lucide-react';
 
 // =========================================================================
@@ -614,6 +615,28 @@ function ZigzagVideoBlock({ item, index }) {
 // MAIN COMPONENT: CHAPTER ONE (#chuong-1)
 // =========================================================================
 export default function ChapterOne() {
+  const [isMainVideoOpen, setIsMainVideoOpen] = useState(false);
+  const mainVideoWrapRef = useRef(null);
+
+  useEffect(() => {
+    if (!isMainVideoOpen) return undefined;
+    const target = mainVideoWrapRef.current;
+    if (!target || typeof IntersectionObserver === 'undefined') return undefined;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (document.fullscreenElement || document.webkitFullscreenElement) return;
+        if (!entry.isIntersecting) {
+          setIsMainVideoOpen(false);
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [isMainVideoOpen]);
+
   return (
     <section
       id="chuong-1"
@@ -650,12 +673,8 @@ export default function ChapterOne() {
             Nguồn lực quyết định mọi thắng lợi lịch sử
           </h3>
 
-          {/* Ornamental Divider */}
-          <div className="flex items-center justify-center gap-2.5 mt-6">
-            <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-            <span className="w-2 h-2 rotate-45 bg-[#810100]" />
-            <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-          </div>
+          {/* Clean Editorial Divider */}
+          <div className="w-16 h-[2px] bg-[#810100]/45 mx-auto mt-6" />
         </motion.div>
 
         {/* VIDEOGRAPHIC SECTION (16:9 responsive, archival gallery bezel) */}
@@ -666,19 +685,45 @@ export default function ChapterOne() {
           transition={{ duration: 0.9 }}
           className="mb-16 sm:mb-24 max-w-5xl mx-auto"
         >
-          <div className="p-2 sm:p-3 bg-white rounded-2xl sm:rounded-3xl shadow-[0_24px_65px_-18px_rgba(27,23,23,0.22)] ring-1 ring-[#810100]/15">
-            <div className="relative w-full aspect-video rounded-xl sm:rounded-2xl overflow-hidden bg-neutral-900">
-              <iframe
-                className="w-full h-full border-0"
-                src="https://www.youtube.com/embed/vLb72bW_mHU?autoplay=0&rel=0&playsinline=1&modestbranding=1"
-                title="Sức mạnh lòng dân - Nguồn lực quyết định mọi thắng lợi lịch sử"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
+          <div
+            ref={mainVideoWrapRef}
+            className="p-2 sm:p-3 bg-white rounded-2xl sm:rounded-3xl shadow-[0_24px_65px_-18px_rgba(27,23,23,0.22)] ring-1 ring-[#810100]/15"
+          >
+            <div className="relative w-full aspect-video rounded-xl sm:rounded-2xl overflow-hidden bg-[#1B1717]">
+              {!isMainVideoOpen ? (
+                <button
+                  type="button"
+                  onClick={() => setIsMainVideoOpen(true)}
+                  aria-label="Phát video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước"
+                  className="group relative w-full h-full block cursor-pointer focus:outline-none"
+                >
+                  <img
+                    src="/image/video-1216-poster.jpg"
+                    alt="Video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  />
+                  {/* Subtle hover scrim only */}
+                  <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors duration-300" />
+
+                  {/* Clean Centered Play Button */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#810100]/92 group-hover:bg-[#9E0B0A] border-2 border-[#EDEBDD]/90 shadow-[0_12px_32px_rgba(0,0,0,0.45)] flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+                      <Play className="w-7 h-7 sm:w-8 sm:h-8 text-[#EDEBDD] fill-[#EDEBDD] ml-1" />
+                    </span>
+                  </div>
+                </button>
+              ) : (
+                <iframe
+                  className="w-full h-full border-0"
+                  src="https://drive.google.com/file/d/1Lg1dw3wsQx3TLCugPPnlbtqHnMGKOy7z/preview?autoplay=1"
+                  title="Sức mạnh lòng dân - Nguồn lực quyết định mọi thắng lợi lịch sử"
+                  allow="autoplay; fullscreen"
+                  allowFullScreen
+                />
+              )}
             </div>
           </div>
-          <p className="text-center text-xs sm:text-sm text-neutral-500 mt-4 italic flex items-center justify-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#810100]/70 inline-block" />
+          <p className="text-center text-xs sm:text-sm text-neutral-500 mt-4 italic">
             Video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước của dân tộc Việt Nam.
           </p>
         </motion.div>
@@ -864,33 +909,25 @@ export default function ChapterOne() {
           transition={{ duration: 0.85 }}
           className="mb-20 sm:mb-28"
         >
-          {/* Top Ornamental Diamond Divider */}
-          <div className="flex items-center justify-center gap-3 mb-10">
-            <span className="h-px w-14 sm:w-20 bg-gradient-to-r from-transparent to-[#810100]/45" />
-            <span className="w-2 h-2 rotate-45 bg-[#810100]/75" />
-            <span className="h-px w-14 sm:w-20 bg-gradient-to-l from-transparent to-[#810100]/45" />
-          </div>
+          {/* Top Clean Divider */}
+          <div className="w-24 sm:w-32 h-px bg-gradient-to-r from-transparent via-[#810100]/45 to-transparent mx-auto mb-10" />
 
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <p className="font-lora text-center text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
+          <div className="max-w-3xl mx-auto space-y-6">
+            <p className="font-lora text-justify text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
               Bước vào giai đoạn phát triển mới, việc củng cố niềm tin của nhân dân đối với Đảng và Nhà nước tiếp tục là điều kiện quan trọng để phát huy sức mạnh đại đoàn kết toàn dân tộc. Niềm tin ấy không thể chỉ được khơi dậy bằng những lời kêu gọi, mà phải được vun đắp từ năng lực lãnh đạo, hiệu quả quản lý và những chuyển biến thực chất trong đời sống. Đội ngũ cán bộ, đảng viên, đặc biệt là người đứng đầu, cần giữ vững bản lĩnh, nêu cao tinh thần trách nhiệm, đặt lợi ích quốc gia, dân tộc và quyền lợi chính đáng của nhân dân lên trên hết. Tinh thần nêu gương mà Chủ tịch Hồ Chí Minh từng đề cao cần được thể hiện bằng hành động cụ thể, bằng sự tận tâm và trách nhiệm trong thực thi nhiệm vụ.
             </p>
 
-            <p className="font-lora text-center text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
+            <p className="font-lora text-justify text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
               Thước đo của niềm tin ấy nằm ở chính cách Đảng và Nhà nước gắn bó với nhân dân trong thực tiễn: biết lắng nghe tâm tư, nguyện vọng, tôn trọng quyền làm chủ, bảo vệ những quyền và lợi ích hợp pháp, chính đáng của người dân; đồng thời bảo đảm các chủ trương, chính sách được thực thi công khai, minh bạch và hiệu quả. Một bộ máy công quyền liêm chính, gần dân, hiểu dân và có trách nhiệm trước dân chính là nền tảng để củng cố sự đồng thuận xã hội. Bởi đại đoàn kết không chỉ được duy trì bằng sự tương đồng về mục tiêu, mà còn được bồi đắp khi mỗi người dân cảm nhận được vai trò, tiếng nói và quyền lợi của mình trong sự phát triển chung của đất nước.
             </p>
 
-            <p className="font-lora text-center text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
+            <p className="font-lora text-justify text-base sm:text-lg md:text-[19px] text-neutral-800 leading-[1.85] font-normal">
               Từ những thắng lợi trong lịch sử đến yêu cầu phát triển đất nước hôm nay, lòng dân vẫn luôn là cội nguồn sức mạnh và là điểm tựa cho sự nghiệp cách mạng. Phát huy sức mạnh ấy cũng chính là yêu cầu xuyên suốt trong việc kế thừa tư tưởng Hồ Chí Minh, củng cố mối quan hệ gắn bó giữa Đảng, Nhà nước và nhân dân, đồng thời cụ thể hóa những định hướng phát triển đất nước trong giai đoạn mới.
             </p>
           </div>
 
-          {/* Bottom Ornamental Diamond Divider */}
-          <div className="flex items-center justify-center gap-3 mt-10">
-            <span className="h-px w-14 sm:w-20 bg-gradient-to-r from-transparent to-[#810100]/45" />
-            <span className="w-2 h-2 rotate-45 bg-[#810100]/75" />
-            <span className="h-px w-14 sm:w-20 bg-gradient-to-l from-transparent to-[#810100]/45" />
-          </div>
+          {/* Bottom Clean Divider */}
+          <div className="w-24 sm:w-32 h-px bg-gradient-to-r from-transparent via-[#810100]/45 to-transparent mx-auto mt-10" />
         </motion.div>
 
         {/* -----------------------------------------------------------------
@@ -928,8 +965,7 @@ export default function ChapterOne() {
                 className="pointer-events-none absolute -bottom-6 -right-4 w-36 h-36 text-[#810100]/[0.05]"
               />
 
-              <span className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-[0.18em] uppercase mb-5 w-fit self-start shadow-sm">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#EDEBDD]" />
+              <span className="inline-flex items-center px-4 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-[0.18em] uppercase mb-5 w-fit self-start shadow-sm">
                 Lời dặn của Bác
               </span>
 

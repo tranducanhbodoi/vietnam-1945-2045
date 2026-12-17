@@ -362,7 +362,7 @@ export default function VietnamMap() {
                 {tooltipPos.text}
               </div>
               <div className="text-[11px] text-neutral-300">
-                {tooltipPos.subText !== tooltipPos.text && `${tooltipPos.subText} • `}
+                {tooltipPos.subText !== tooltipPos.text && `${tooltipPos.subText} | `}
                 {tooltipPos.type}
               </div>
             </div>

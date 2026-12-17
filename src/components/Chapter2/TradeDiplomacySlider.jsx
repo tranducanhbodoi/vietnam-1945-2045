@@ -7,8 +7,7 @@ import {
   Pause,
   Camera,
   Globe2,
-  Handshake,
-  Sparkles
+  Handshake
 } from 'lucide-react';
 
 const DIPLOMACY_SLIDES = [

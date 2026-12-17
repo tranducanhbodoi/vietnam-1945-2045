@@ -9,8 +9,7 @@ import {
   MousePointerClick,
   Network,
   ChevronLeft,
-  ChevronRight,
-  Sparkles
+  ChevronRight
 } from 'lucide-react';
 
 // =========================================================================
@@ -170,7 +169,7 @@ const EDGE_PATHS = {
     innerPath: 'M 284 128 L 392 316',
     innerReverse: 'M 392 316 L 284 128',
     pillPos: { left: '75.5%', top: '44%' },
-    pairLabel: 'Nhà nước • Doanh nghiệp'
+    pairLabel: 'Nhà nước & Doanh nghiệp'
   },
   bottom: {
     oneWayId: 'dn-to-nd',
@@ -180,7 +179,7 @@ const EDGE_PATHS = {
     innerPath: 'M 348 370 L 172 370',
     innerReverse: 'M 172 370 L 348 370',
     pillPos: { left: '50%', top: '87.5%' },
-    pairLabel: 'Doanh nghiệp • Nhân dân'
+    pairLabel: 'Doanh nghiệp & Nhân dân'
   },
   left: {
     oneWayId: 'nd-to-nn',
@@ -190,7 +189,7 @@ const EDGE_PATHS = {
     innerPath: 'M 128 316 L 236 128',
     innerReverse: 'M 236 128 L 128 316',
     pillPos: { left: '24.5%', top: '44%' },
-    pairLabel: 'Nhân dân • Nhà nước'
+    pairLabel: 'Nhân dân & Nhà nước'
   }
 };
 
@@ -247,7 +246,7 @@ export default function ThreePillarsFlowchart() {
         <div className="relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-[11px] font-bold tracking-[0.2em] uppercase mb-3.5">
             <Network className="w-3.5 h-3.5 text-amber-300" />
-            <span>Interactive Flowchart • Nhà nước kiến tạo, phục vụ Nhân dân</span>
+            <span>Nhà nước kiến tạo, phục vụ Nhân dân</span>
           </div>
 
           <h4 className="font-anton text-2xl sm:text-3xl md:text-4xl text-[#FAF9F5] uppercase tracking-wide leading-tight">
@@ -484,10 +483,7 @@ export default function ThreePillarsFlowchart() {
               }}
               className="absolute -translate-x-1/2 -translate-y-1/2 z-10 w-[124px] h-[124px] sm:w-[140px] sm:h-[140px] rounded-full bg-gradient-to-br from-[#9E1413] via-[#750303] to-[#2E0404] border-2 border-amber-300/60 flex flex-col items-center justify-center p-3 text-center transition-shadow duration-500 pointer-events-none"
             >
-              <div className="w-5 h-5 rounded-full bg-amber-300/15 border border-amber-300/50 flex items-center justify-center mb-1">
-                <Sparkles className="w-3 h-3 text-amber-300" />
-              </div>
-              <span className="font-anton text-[11px] sm:text-[13px] tracking-wider uppercase text-[#FFF8E1] leading-snug block">
+              <span className="font-anton text-[12px] sm:text-[14px] tracking-wider uppercase text-[#FFF8E1] leading-snug block">
                 CHUNG SỨC KIẾN TẠO PHÁT TRIỂN
               </span>
             </div>
@@ -635,7 +631,7 @@ export default function ThreePillarsFlowchart() {
                       <span
                         className={`inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-[0.16em] border mb-1.5 ${activeItem.tagBg}`}
                       >
-                        {`Chủ thể • ${activeItem.role}`}
+                        {`Chủ thể: ${activeItem.role}`}
                       </span>
                     )}
                     <h5 className="font-anton text-xl sm:text-2xl text-[#FAF9F5] tracking-wide leading-tight">

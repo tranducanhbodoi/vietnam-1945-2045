@@ -111,11 +111,7 @@ export default function QualityShiftSection() {
           Thúc đẩy chuyển dịch đi đôi với nâng cao chất lượng
         </h4>
 
-        <div className="flex items-center justify-center gap-2 mt-4">
-          <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-          <span className="w-2 h-2 rotate-45 bg-[#810100]" />
-          <span className="w-8 h-[2px] bg-[#810100]/40 rounded-full" />
-        </div>
+        <div className="w-16 h-[2px] bg-[#810100]/45 mx-auto mt-4" />
       </motion.div>
 
       {/* 3 Mục (Text Trái - Ảnh Phải, trượt từ 2 bên vào giữa khi scroll) */}

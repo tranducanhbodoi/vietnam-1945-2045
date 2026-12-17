@@ -6,7 +6,6 @@ import {
   Globe2,
   HeartHandshake,
   GraduationCap,
-  Sparkles,
   ShieldCheck,
   Quote,
   Camera,
@@ -32,7 +31,7 @@ export default function ChapterTwo() {
   return (
     <section id="chuong-2" className="bg-[#FAF9F5] text-neutral-800 pt-16 sm:pt-24 pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* =================================================================
             1. TIÊU ĐỀ CHƯƠNG II & ĐOẠN DẪN ĐẦU CHƯƠNG
            ================================================================= */}
@@ -44,8 +43,8 @@ export default function ChapterTwo() {
           className="mb-14 sm:mb-20 text-center max-w-4xl mx-auto"
         >
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#810100]/10 border border-[#810100]/20 text-[#810100] text-xs font-bold tracking-widest uppercase mb-4">
-            CHƯƠNG II • KỶ NGUYÊN BỨT PHÁ
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#810100]/10 border border-[#810100]/20 text-[#810100] text-xs font-bold tracking-widest uppercase mb-4">
+            CHƯƠNG II: KỶ NGUYÊN BỨT PHÁ
           </div>
 
           <h2 className="font-acme text-xl sm:text-3xl md:text-4xl text-[#630000] tracking-wide mb-2 font-normal">
@@ -135,7 +134,7 @@ export default function ChapterTwo() {
             <span className="text-xs font-bold text-[#810100] uppercase tracking-widest block mb-1">
               Đột phá thể chế & Hành chính
             </span>
-            <h4 
+            <h4
               className="font-anton text-[#1B1717] uppercase tracking-wide mt-2 leading-tight mx-auto text-center w-full"
               style={{
                 fontSize: 'clamp(16px, 2.3vw, 34px)',
@@ -145,10 +144,10 @@ export default function ChapterTwo() {
             >
               Tái Cấu Trúc Bộ Máy Gọn Nhẹ: 34 Tỉnh, Thành Phố Vận Hành 2 Cấp
             </h4>
-            <p 
-              className="text-sm sm:text-base text-neutral-600 max-w-2xl mx-auto mt-3 text-center !text-center" 
-              style={{ 
-                textAlign: 'center', 
+            <p
+              className="text-sm sm:text-base text-neutral-600 max-w-2xl mx-auto mt-3 text-center !text-center"
+              style={{
+                textAlign: 'center',
                 textJustify: 'none',
                 textWrap: 'balance',
                 marginLeft: 'auto',
@@ -161,10 +160,10 @@ export default function ChapterTwo() {
 
           {/* 2-Column Scrollytelling Layout */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start relative">
-            
+
             {/* Left Column: Narrative Content & Welfare Cards */}
             <div className="lg:col-span-5 space-y-6 text-base text-neutral-700 leading-relaxed">
-              
+
               {/* Card 1: Bước ngoặt thể chế mang tính lịch sử */}
               <motion.div
                 initial={{ opacity: 0, x: -20 }}
@@ -194,7 +193,7 @@ export default function ChapterTwo() {
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="p-2 rounded-xl bg-[#810100]/10 text-[#810100]">
-                    <Sparkles className="w-5 h-5" />
+                    <ShieldCheck className="w-5 h-5" />
                   </div>
                   <h5 className="font-anton text-lg text-[#810100] uppercase">
                     “Địa phương quyết, địa phương làm”
@@ -318,7 +317,7 @@ export default function ChapterTwo() {
           >
             <div className="absolute top-0 right-0 w-96 h-96 bg-red-600/10 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-            
+
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-white text-xs font-semibold uppercase tracking-wider mb-5">
                 <Cpu className="w-3.5 h-3.5 text-red-400" />
@@ -438,12 +437,12 @@ export default function ChapterTwo() {
            ================================================================= */}
         <div className="max-w-6xl mx-auto">
           <div className="bg-[#EDEBDD] rounded-3xl p-8 sm:p-12 md:p-14 border-2 border-[#810100]/25 shadow-2xl relative overflow-hidden">
-            
+
             {/* Background seal effect */}
             <div className="absolute -right-16 -bottom-16 w-80 h-80 rounded-full bg-[#810100]/5 pointer-events-none" />
 
             <div className="max-w-4xl mx-auto space-y-8">
-              
+
               {/* Concluding Narrative Paragraph */}
               <p className="text-base sm:text-lg md:text-xl text-neutral-800 leading-relaxed font-normal">
                 Lịch sử đã chứng minh, dưới sự lãnh đạo đúng đắn của Đảng, khi khơi dậy được tinh thần tự lực, tự cường, niềm tự hào dân tộc và kết hợp sức mạnh nội sinh với xu thế thời đại, Việt Nam hoàn toàn có thể chinh phục mọi kỳ tích mới. Hiện nay, khi lòng dân hòa quyện cùng ý Đảng trong mục tiêu kiến tạo một Việt Nam phồn vinh, đúng như Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định:
@@ -459,7 +458,7 @@ export default function ChapterTwo() {
               >
                 <Quote className="w-14 h-14 text-[#EDEBDD]/20 mb-4" />
 
-                <blockquote 
+                <blockquote
                   className="font-sans text-xl sm:text-2xl md:text-[28px] lg:text-[32px] font-bold leading-snug sm:leading-relaxed tracking-normal mb-8 text-[#FAF9F5] text-justify"
                   style={{ textAlign: 'justify', textJustify: 'inter-word' }}
                 >

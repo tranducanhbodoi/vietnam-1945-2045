@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import {
   ChevronLeft,
   ChevronRight,
-  Sparkles,
   CheckCircle2,
   XCircle,
   Puzzle,
@@ -287,8 +286,7 @@ export default function QuizSection() {
             SECTION HEADER
            =================================================================== */}
         <div className="text-center mb-10 md:mb-12">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-bold uppercase tracking-widest shadow mb-4">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-bold uppercase tracking-widest shadow mb-4">
             <span style={{ fontFamily: FONT_ANTON }}>GÓC TƯƠNG TÁC ĐỘC GIẢ</span>
           </div>
           <h2
@@ -430,7 +428,7 @@ export default function QuizSection() {
                     style={{ fontFamily: FONT_ANTON }}
                   >
                     <span>Bắt đầu ngay</span>
-                    <Sparkles className="w-5 h-5 text-amber-300 animate-spin" style={{ animationDuration: '4s' }} />
+                    <ChevronRight className="w-5 h-5 text-amber-300" />
                   </motion.button>
                 </motion.div>
               )}
@@ -618,7 +616,7 @@ export default function QuizSection() {
                     <div className="mb-6 text-center sm:text-left">
                       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#810100]/10 text-[#810100] text-xs font-bold uppercase tracking-widest mb-2">
                         <Puzzle className="w-3.5 h-3.5" />
-                        <span style={{ fontFamily: FONT_ANTON }}>CÂU 5 • TRÒ CHƠI GHÉP NỐI</span>
+                        <span style={{ fontFamily: FONT_ANTON }}>CÂU 5: TRÒ CHƠI GHÉP NỐI</span>
                       </div>
                       <h3
                         className="text-2xl sm:text-3xl font-normal text-[#810100] uppercase tracking-wide"

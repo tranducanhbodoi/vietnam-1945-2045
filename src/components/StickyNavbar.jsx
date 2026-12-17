@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, useScroll, useSpring, useMotionValueEvent, AnimatePresence } from 'framer-motion';
-import { ArrowUp, Sparkles } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'chuong-1', label: 'Chương I', shortLabel: 'C.I', subtitle: 'Sức mạnh lòng dân' },
@@ -102,9 +102,9 @@ export default function StickyNavbar() {
 
           {/* Masthead Text */}
           <div className="flex flex-col">
-            <span className="hidden md:flex items-center gap-1.5 text-[9.5px] font-bold tracking-[0.22em] text-[#810100]/80 uppercase leading-none mb-0.5">
+            <span className="hidden md:flex items-center gap-2 text-[9.5px] font-bold tracking-[0.22em] text-[#810100]/80 uppercase leading-none mb-0.5">
               <span>Emagazine Đặc Biệt</span>
-              <span className="w-1 h-1 rounded-full bg-[#C88A1E]" />
+              <span className="text-[#C88A1E]/70">|</span>
               <span>1945 – 2045</span>
             </span>
             <span className="font-anton tracking-wider text-xs sm:text-sm md:text-[15px] text-[#1B1717] group-hover:text-[#810100] transition-colors uppercase leading-tight hidden sm:inline">
@@ -143,13 +143,6 @@ export default function StickyNavbar() {
                   />
                 )}
                 <span className="relative z-10 inline-flex items-center gap-1.5">
-                  {item.isQuiz && (
-                    <Sparkles
-                      className={`w-3 h-3 hidden sm:inline ${
-                        isActive ? 'text-[#FFD700]' : 'text-[#810100]/75'
-                      }`}
-                    />
-                  )}
                   <span className="hidden sm:inline">{item.label}</span>
                   <span className="sm:hidden">{item.shortLabel}</span>
                 </span>
@@ -161,11 +154,10 @@ export default function StickyNavbar() {
         {/* FAR RIGHT (Desktop): Reading Progress Pill + Quick Top Button */}
         <div className="hidden lg:flex items-center gap-2 shrink-0">
           <div
-            className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDEBDD]/80 border border-[#810100]/15 text-[11px] font-semibold text-neutral-700"
+            className="flex items-center justify-center px-3 py-1 rounded-full bg-[#EDEBDD]/80 border border-[#810100]/15 text-[11px] font-semibold text-neutral-700"
             title="Tiến độ đọc bài"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#810100]" />
-            <span className="font-anton tracking-wider text-[#810100] min-w-[30px] text-right">
+            <span className="font-anton tracking-wider text-[#810100] min-w-[30px] text-center">
               {readPercent}%
             </span>
           </div>

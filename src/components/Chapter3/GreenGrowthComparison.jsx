@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Leaf,
-  Zap,
+  Sun,
   Factory,
   Recycle,
   Globe2,
@@ -75,7 +75,7 @@ const CRITERIA = [
   {
     id: 'nang-luong',
     label: 'Năng lượng',
-    icon: Zap,
+    icon: Sun,
     traditional: 'Phụ thuộc nhiều vào nguồn năng lượng hóa thạch.',
     green: 'Tăng cường sử dụng năng lượng tái tạo và năng lượng sạch.'
   },
@@ -130,7 +130,7 @@ export default function GreenGrowthComparison() {
       <div className="px-6 sm:px-10 pt-8 sm:pt-10 pb-6 text-center border-b border-[#810100]/12 bg-gradient-to-b from-[#EDEBDD]/75 to-transparent">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-800/10 border border-emerald-700/25 text-emerald-800 text-[11px] font-bold tracking-[0.18em] uppercase mb-3">
           <Leaf className="w-3.5 h-3.5" />
-          <span>Interactive Before – After • Phát triển xanh và bảo vệ môi trường</span>
+          <span>Phát triển xanh và bảo vệ môi trường</span>
         </div>
 
         <h4 className="font-anton text-xl sm:text-2xl md:text-3xl text-[#810100] uppercase tracking-wide leading-snug max-w-4xl mx-auto">
@@ -216,7 +216,7 @@ export default function GreenGrowthComparison() {
 
             <div className="mt-4">
               <p className="font-anton text-base sm:text-lg tracking-wide text-amber-300 mb-1.5 text-left">
-                Khai thác – Sản xuất – Tiêu dùng – Thải bỏ
+                Khai thác → Sản xuất → Tiêu dùng → Thải bỏ
               </p>
               <p className="text-sm text-stone-200/90 leading-relaxed text-justify">
                 Tăng trưởng dựa nhiều vào khai thác tài nguyên, tiêu thụ năng lượng và mở rộng sản xuất.
@@ -315,7 +315,7 @@ export default function GreenGrowthComparison() {
 
             <div className="mt-4">
               <p className="font-anton text-base sm:text-lg tracking-wide text-emerald-200 mb-1.5 text-left">
-                Tiết kiệm – Tái sử dụng – Tái chế – Tái tạo
+                Tiết kiệm → Tái sử dụng → Tái chế → Tái tạo
               </p>
               <p className="text-sm text-emerald-50/95 leading-relaxed text-justify">
                 Chú trọng sử dụng hiệu quả tài nguyên, giảm chất thải và thúc đẩy năng lượng sạch.
@@ -324,7 +324,7 @@ export default function GreenGrowthComparison() {
           </div>
         </div>
         <p className="text-center text-xs text-neutral-500 italic mt-2.5">
-          (Nhấn vào từng bước 01–04 hoặc nút mũi tên ở giữa để đối chiếu trực tiếp từng mắt xích chuyển đổi)
+          (Nhấn vào từng bước từ 01 đến 04 hoặc nút mũi tên ở giữa để đối chiếu trực tiếp từng mắt xích chuyển đổi)
         </p>
       </div>
 

@@ -17,7 +17,7 @@ const A50_SLIDES = [
   {
     id: 1,
     title: 'Cái bắt tay thắm tình quân dân',
-    category: 'Khoảnh khắc xúc động • VTV',
+    category: 'Khoảnh khắc xúc động (VTV)',
     desc: 'Nụ cười rạng rỡ của nữ chiến sĩ Cảnh sát Giao thông và cái đập tay nồng ấm với người dân hai bên đường diễu binh - biểu tượng son sắt cho sự gắn bó máu thịt giữa lực lượng vũ trang và Nhân dân.',
     image: '/images/a50-a80/a50-1.jpg',
     tag: 'Tình quân dân'
@@ -57,7 +57,7 @@ const A50_SLIDES = [
   {
     id: 6,
     title: 'Tôi yêu Việt Nam - lòng dân là gốc',
-    category: 'Đại đoàn kết toàn dân • Dân Trí',
+    category: 'Đại đoàn kết toàn dân (Dân Trí)',
     desc: 'Mọi thế hệ, từ người già đến lớp trẻ, cùng mang trên mình sắc đỏ Tổ quốc, hòa chung nhịp đập tự hào dân tộc, thể hiện sức mạnh nội sinh vô địch làm nên mọi kỳ tích.',
     // Nguồn mới: https://dantri.com.vn/thoi-su/ha-noi-chi-hon-850-ty-dong-de-tang-moi-nguoi-dan-100000-dong-dip-29-20250830180210443.htm
     image: '/images/a50-a80/a50-6-dantri.jpg',
@@ -66,7 +66,7 @@ const A50_SLIDES = [
   {
     id: 7,
     title: 'Biển người hân hoan chào mừng kỷ nguyên mới',
-    category: 'Đại lễ A50 - A80 toàn quốc • Thanh Niên',
+    category: 'Đại lễ A50, A80 toàn quốc (Thanh Niên)',
     desc: 'Biển người và rực rỡ cờ hoa thắp sáng những tuyến phố trung tâm, hội tụ niềm tin vững chắc của Nhân dân vào con đường phát triển phồn vinh và hùng cường của đất nước.',
     // Nguồn mới: https://thanhnien.vn/nhung-hinh-anh-truoc-buoi-so-duyet-dieu-binh-tren-duong-le-duan-185250425172713283.htm
     image: '/images/a50-a80/a50-7-thanhnien.jpg',
@@ -207,8 +207,7 @@ export default function A50Slider() {
 
         {/* Counter and controls */}
         <div className="flex items-center gap-3">
-          <div className="px-3.5 py-1.5 rounded-full bg-[#1B1717] text-[#EDEBDD] text-xs font-mono font-bold tracking-wider shadow-sm flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#810100] animate-pulse" />
+          <div className="px-3.5 py-1.5 rounded-full bg-[#1B1717] text-[#EDEBDD] text-xs font-mono font-bold tracking-wider shadow-sm flex items-center">
             <span>
               {String(currentIndex + 1).padStart(2, '0')} / {String(A50_SLIDES.length).padStart(2, '0')}
             </span>

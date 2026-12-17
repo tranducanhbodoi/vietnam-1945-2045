@@ -7,8 +7,7 @@ import {
   Pause,
   Maximize2,
   Camera,
-  Layers,
-  Sparkles
+  Layers
 } from 'lucide-react';
 
 const INFRASTRUCTURE_SLIDES = [
