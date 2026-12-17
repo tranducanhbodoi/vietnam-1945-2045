@@ -42,7 +42,7 @@ const TIMELINE_DATA = [
   },
   {
     id: 3,
-    date: 'Tháng 3–5/1954',
+    date: 'Tháng 3-5/1954',
     title: 'Chiến thắng lịch sử Điện Biên Phủ',
     shareLink: 'https://share.google/QwHnZTrFcaoLpNafh',
     image:
@@ -669,7 +669,7 @@ export default function ChapterOne() {
             Sức mạnh lòng dân:
           </h2>
 
-          <h3 className="font-anton text-3xl sm:text-5xl md:text-6xl lg:text-[68px] text-[#810100] tracking-wide uppercase leading-[1.12] font-normal drop-shadow-[0_2px_10px_rgba(129,1,0,0.08)]">
+          <h3 className="font-anton text-3xl sm:text-5xl md:text-6xl lg:text-[68px] text-[#810100] tracking-wide uppercase leading-[1.3] sm:leading-[1.24] font-normal drop-shadow-[0_2px_10px_rgba(129,1,0,0.08)]">
             Nguồn lực quyết định mọi thắng lợi lịch sử
           </h3>
 
@@ -694,12 +694,12 @@ export default function ChapterOne() {
                 <button
                   type="button"
                   onClick={() => setIsMainVideoOpen(true)}
-                  aria-label="Phát video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước"
+                  aria-label="Phát video minh họa: Hành trình lịch sử 30 năm từ 1945 đến 1975"
                   className="group relative w-full h-full block cursor-pointer focus:outline-none"
                 >
                   <img
                     src="/image/video-1216-poster.jpg"
-                    alt="Video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước"
+                    alt="Video minh họa: Hành trình lịch sử 30 năm từ 1945 đến 1975"
                     className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                   />
                   {/* Subtle hover scrim only */}
@@ -724,7 +724,7 @@ export default function ChapterOne() {
             </div>
           </div>
           <p className="text-center text-xs sm:text-sm text-neutral-500 mt-4 italic">
-            Video tư liệu: Hành trình lịch sử 80 năm dựng nước và giữ nước của dân tộc Việt Nam.
+            Video minh họa: Hành trình lịch sử 30 năm từ 1945 đến 1975.
           </p>
         </motion.div>
 
@@ -804,13 +804,7 @@ export default function ChapterOne() {
 
             {/* Right: Quote Block */}
             <div className="md:col-span-7 p-8 sm:p-10 md:p-12 flex flex-col justify-center relative overflow-hidden">
-              {/* Faint decorative quote watermark */}
-              <Quote
-                aria-hidden="true"
-                className="pointer-events-none absolute -top-4 -right-4 w-32 h-32 text-[#810100]/[0.05] rotate-12"
-              />
-
-              <Quote className="w-10 h-10 text-[#810100]/30 mb-4 relative z-10" />
+              <Quote className="w-9 h-9 text-[#810100]/35 mb-4 relative z-10 -scale-x-100" />
 
               <motion.blockquote
                 initial={{ opacity: 0, x: 25 }}
@@ -962,7 +956,7 @@ export default function ChapterOne() {
             <div className="md:col-span-7 relative p-8 sm:p-10 md:p-14 flex flex-col justify-center items-start overflow-hidden bg-[radial-gradient(ellipse_at_top_right,rgba(129,1,0,0.05),transparent_65%)]">
               <Quote
                 aria-hidden="true"
-                className="pointer-events-none absolute -bottom-6 -right-4 w-36 h-36 text-[#810100]/[0.05]"
+                className="pointer-events-none absolute bottom-6 right-7 w-14 h-14 sm:w-16 sm:h-16 text-[#810100]/[0.09]"
               />
 
               <span className="inline-flex items-center px-4 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-[0.18em] uppercase mb-5 w-fit self-start shadow-sm">

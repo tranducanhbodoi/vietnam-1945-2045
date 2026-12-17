@@ -16,7 +16,7 @@ import {
   getRouteSampler
 } from './metroData';
 
-// Gốc tọa độ Mercator đặt tại trung tâm hành lang Đà Nẵng – Hội An
+// Gốc tọa độ Mercator đặt tại trung tâm hành lang Đà Nẵng - Hội An
 const ORIGIN_LNG_LAT = [108.255, 16.0];
 const RAIL_ALT_MRT = 18.0; // Cầu cạn MRT2 cao 18m nổi bật rõ nét
 const RAIL_ALT_LRT = 15.6;
@@ -1049,7 +1049,7 @@ function createHoiAnHeritageMesh(sharedMats) {
     group.add(roof);
   });
 
-  // Dải đèn lồng đỏ – vàng phát sáng giăng ngang tuyến phố đi bộ Hội An
+  // Dải đèn lồng đỏ - vàng phát sáng giăng ngang tuyến phố đi bộ Hội An
   const lanternGeo = new THREE.SphereGeometry(1.5, 10, 10);
   for (let i = -3; i <= 3; i++) {
     const lantern = new THREE.Mesh(
@@ -1218,7 +1218,7 @@ function addTodArchitecturalMassingAndParks(
     let attempts = 0;
     while (added < spec.count && attempts < spec.count * 18) {
       attempts++;
-      // Rải gọn đúng trong bán kính 120m–250m quanh nhà ga
+      // Rải gọn đúng trong bán kính 120m-250m quanh nhà ga
       const angle = rand() * Math.PI * 2;
       const distM = 122 + rand() * 126;
       const lng = stLng + (Math.cos(angle) * distM) / mPerDegLng;
@@ -1553,7 +1553,7 @@ function addTodArchitecturalMassingAndParks(
 }
 
 // =========================================================================
-// FACTORY: MAPLIBRE GL CUSTOM 3D LAYER — STUDIO PBR EDITION
+// FACTORY: MAPLIBRE GL CUSTOM 3D LAYER - STUDIO PBR EDITION
 // =========================================================================
 
 export function createMetroThreeCustomLayer(runtimeRef) {

@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 
 // =========================================================================
-// INTERACTIVE 3: BEFORE – AFTER (LINEAR vs. CIRCULAR GREEN GROWTH)
+// INTERACTIVE 3: BEFORE - AFTER (LINEAR vs. CIRCULAR GREEN GROWTH)
 // Giữ nguyên văn 100% tiêu đề, thông điệp, hai nửa mô hình, 5 tiêu chí & lời kết
 // =========================================================================
 const LINEAR_STEPS = [
@@ -133,12 +133,14 @@ export default function GreenGrowthComparison() {
           <span>Phát triển xanh và bảo vệ môi trường</span>
         </div>
 
-        <h4 className="font-anton text-xl sm:text-2xl md:text-3xl text-[#810100] uppercase tracking-wide leading-snug max-w-4xl mx-auto">
-          CHUYỂN ĐỔI MÔ HÌNH TĂNG TRƯỞNG: TỪ KHAI THÁC ĐẾN PHÁT TRIỂN BỀN VỮNG
+        <h4 className="font-anton text-xl sm:text-2xl md:text-3xl text-[#810100] uppercase tracking-wide leading-[1.24] max-w-4xl mx-auto">
+          CHUYỂN ĐỔI MÔ HÌNH TĂNG TRƯỞNG:
+          <br className="hidden sm:block" /> TỪ KHAI THÁC ĐẾN PHÁT TRIỂN BỀN VỮNG
         </h4>
 
-        <p className="mt-3 max-w-3xl mx-auto text-sm sm:text-base text-neutral-700 leading-relaxed text-center">
-          Phát triển kinh tế không chỉ hướng đến gia tăng sản lượng mà còn phải gắn với sử dụng hiệu quả tài nguyên, bảo vệ môi trường và bảo đảm chất lượng sống lâu dài.
+        <p className="mt-3 max-w-4xl mx-auto text-sm sm:text-base text-neutral-700 leading-relaxed text-center">
+          Phát triển kinh tế không chỉ hướng đến gia tăng sản lượng mà còn phải gắn với sử dụng hiệu quả
+          <br className="hidden sm:block" /> tài nguyên, bảo vệ môi trường và bảo đảm chất lượng sống lâu dài.
         </p>
       </div>
 

@@ -387,12 +387,21 @@ export default function VietnamMap() {
             <div>
               {/* Badge & ID */}
               <div className="flex items-center justify-between gap-2 mb-2.5">
-                <span className={`px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider leading-normal inline-flex items-center ${
+                <span className={`px-3 py-1 rounded-2xl text-[11px] font-bold uppercase tracking-wider leading-snug inline-block text-left ${
                   currentUnit.isMerged 
                     ? 'bg-amber-100 text-amber-900 border border-amber-300' 
                     : 'bg-[#810100]/10 text-[#810100]'
                 }`}>
-                  {currentUnit.type}
+                  {currentUnit.type.includes('(') ? (
+                    <>
+                      <span>{currentUnit.type.split('(')[0].trim()}</span>
+                      <span className="block whitespace-nowrap">
+                        ({currentUnit.type.split('(')[1]}
+                      </span>
+                    </>
+                  ) : (
+                    currentUnit.type
+                  )}
                 </span>
                 <span className="text-[11px] text-neutral-400 font-semibold shrink-0">
                   Mã số: #{currentUnit.id < 10 ? `0${currentUnit.id}` : currentUnit.id}
@@ -466,10 +475,13 @@ export default function VietnamMap() {
             <div>
               {/* Header with 34/34 Badge */}
               <div className="flex items-center justify-between gap-3 mb-2.5">
-                <p className="font-anton text-xs sm:text-[13px] text-[#1B1717] uppercase tracking-wide flex items-center gap-1.5 whitespace-nowrap shrink min-w-0">
+                <div className="font-anton text-xs sm:text-[13px] text-[#1B1717] uppercase tracking-wide flex items-center gap-1.5 leading-snug min-w-0 text-left">
                   <Building className="w-3.5 h-3.5 text-[#810100] shrink-0" />
-                  <span>Danh mục 34 Đơn vị VGP</span>
-                </p>
+                  <span className="text-left">
+                    Danh mục{' '}
+                    <span className="whitespace-nowrap">34 Đơn vị VGP</span>
+                  </span>
+                </div>
                 <span className="px-2.5 py-0.5 rounded-full bg-[#810100] text-white text-[11px] font-bold whitespace-nowrap shrink-0 ml-auto">
                   {filteredUnits.length} / 34
                 </span>

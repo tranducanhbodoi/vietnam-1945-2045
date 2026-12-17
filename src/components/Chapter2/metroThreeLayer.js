@@ -517,7 +517,7 @@ export function createMetroThreeCustomLayer(cities, getState) {
 
     updateOrigin(targetCity.center);
 
-    // Chiếu sáng kiến trúc tương phản cao để các cạnh 3D tách sáng–tối rõ nét
+    // Chiếu sáng kiến trúc tương phản cao để các cạnh 3D tách sáng-tối rõ nét
     if (hemiLight && dirLight && rimLight) {
       hemiLight.color.setHex(isDark ? 0xd8e8ff : 0xffffff);
       hemiLight.groundColor.setHex(isDark ? 0x221520 : 0x6b5d50);

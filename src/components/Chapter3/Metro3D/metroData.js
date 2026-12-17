@@ -51,7 +51,7 @@ export const STATION_NODES = {
     ],
     highlightLandmarks: [
       { name: 'Bán đảo Sơn Trà', coord: [108.2445, 16.0905] },
-      { name: 'Biển Mân Thái – Sơn Trà', coord: [108.2492, 16.0818] },
+      { name: 'Biển Mân Thái - Sơn Trà', coord: [108.2492, 16.0818] },
       { name: 'Trục Ngô Quyền (Phía Đông)', coord: [108.2308, 16.0745] }
     ],
     bullets: [
@@ -74,10 +74,10 @@ export const STATION_NODES = {
     camCenter: [108.2322, 16.0614],
     camZoom: 14.9,
     camPitch: 55,
-    camBearing: -86,
+    camBearing: -58,
     highlightRoads: [
       {
-        name: 'Đại lộ Võ Văn Kiệt – Cầu Rồng',
+        name: 'Đại lộ Võ Văn Kiệt - Cầu Rồng',
         coords: [
           [108.2225, 16.0609],
           [108.2275, 16.0611],
@@ -148,7 +148,7 @@ export const STATION_NODES = {
       }
     ],
     highlightLandmarks: [
-      { name: 'Bãi biển Mỹ Khê – Ngũ Hành Sơn', coord: [108.2522, 16.0418] },
+      { name: 'Bãi biển Mỹ Khê - Ngũ Hành Sơn', coord: [108.2522, 16.0418] },
       { name: 'Nút chuyển tuyến MRT2 × LRT2', coord: [108.24290, 16.0400] },
       { name: 'Hướng Sân bay qua Cầu Trần Thị Lý', coord: [108.2330, 16.0496] }
     ],
@@ -187,7 +187,7 @@ export const STATION_NODES = {
         ]
       },
       {
-        name: 'Trục Cầu Tiên Sơn – Ven sông Hàn',
+        name: 'Trục Cầu Tiên Sơn - Ven sông Hàn',
         coords: [
           [108.2330, 16.0368],
           [108.2392, 16.0342],
@@ -227,7 +227,7 @@ export const STATION_NODES = {
     coord: [108.25404, 16.01575],
     camZoom: 14.95,
     camPitch: 55,
-    camBearing: 28,
+    camBearing: -24,
     highlightRoads: [
       {
         name: 'Đường Minh Mạng (Cầu Minh Mạng → Biển)',
@@ -274,7 +274,7 @@ export const STATION_NODES = {
     camBearing: -22,
     highlightRoads: [
       {
-        name: 'Đại lộ Nam Kỳ Khởi Nghĩa (Kết nối QL1 – Biển)',
+        name: 'Đại lộ Nam Kỳ Khởi Nghĩa (Kết nối QL1 - Biển)',
         coords: [
           [108.24608, 15.97783],
           [108.25477, 15.97799],
@@ -294,7 +294,7 @@ export const STATION_NODES = {
     highlightLandmarks: [
       { name: 'Khu đô thị phía Nam Đà Nẵng', coord: [108.2470, 15.9825] },
       { name: 'Khu Đô thị Đại học Đà Nẵng', coord: [108.2515, 15.9720] },
-      { name: 'Sông Cổ Cò – Ven biển Non Nước', coord: [108.2680, 15.9810] }
+      { name: 'Sông Cổ Cò - Ven biển Non Nước', coord: [108.2680, 15.9810] }
     ],
     bullets: [
       'Là điểm trung chuyển phục vụ khu vực Nam Kỳ Khởi Nghĩa và các khu đô thị lân cận thuộc phía Nam Đà Nẵng.',
@@ -305,8 +305,8 @@ export const STATION_NODES = {
     id: 'dien-ban-ql1',
     num: 7,
     code: 'ĐB',
-    name: 'Đường quy hoạch nối Quốc lộ 1 – biển (Điện Bàn)',
-    shortName: 'Điện Bàn (QL1 – Biển)',
+    name: 'Đường quy hoạch nối Quốc lộ 1 - biển (Điện Bàn)',
+    shortName: 'Điện Bàn (QL1 - Biển)',
     line: 'MRT2',
     tier: 2,
     tierLabel: 'Trung chuyển Cấp 2 | Kết nối liên vùng',
@@ -314,10 +314,10 @@ export const STATION_NODES = {
     coord: [108.26540, 15.91715],
     camZoom: 14.8,
     camPitch: 54,
-    camBearing: 24,
+    camBearing: -20,
     highlightRoads: [
       {
-        name: 'Đường quy hoạch nối QL1 – Biển Điện Bàn',
+        name: 'Đường quy hoạch nối QL1 - Biển Điện Bàn',
         coords: [
           [108.2510, 15.9125],
           [108.2585, 15.9150],
@@ -327,7 +327,7 @@ export const STATION_NODES = {
         ]
       },
       {
-        name: 'Trục ĐT607 (Đà Nẵng – Hội An)',
+        name: 'Trục ĐT607 (Đà Nẵng - Hội An)',
         coords: [
           [108.25663, 15.92861],
           [108.26540, 15.91715],
@@ -337,7 +337,7 @@ export const STATION_NODES = {
     ],
     highlightLandmarks: [
       { name: 'Hướng kết nối Quốc lộ 1A', coord: [108.2525, 15.9130] },
-      { name: 'Khu ven biển Điện Dương – Điện Bàn', coord: [108.2950, 15.9285] },
+      { name: 'Khu ven biển Điện Dương - Điện Bàn', coord: [108.2950, 15.9285] },
       { name: 'Hành lang đô thị mới ĐT607', coord: [108.2720, 15.9110] }
     ],
     bullets: [
@@ -369,7 +369,7 @@ export const STATION_NODES = {
         ]
       },
       {
-        name: 'Đường Lý Thường Kiệt – Phố cổ Hội An',
+        name: 'Đường Lý Thường Kiệt - Phố cổ Hội An',
         coords: [
           [108.32670, 15.87990],
           [108.3285, 15.8772],
@@ -404,11 +404,11 @@ export const STATION_NODES = {
     line: 'LRT2',
     tier: 1,
     tierLabel: 'Trung chuyển Cấp 1 | Điểm đầu LRT2',
-    corridor: 'Cảng hàng không quốc tế Đà Nẵng, Tuyến LRT2 (>7 km)',
+    corridor: 'Cảng hàng không quốc tế Đà Nẵng, Tuyến LRT2',
     coord: [108.20200, 16.05537],
     camZoom: 14.85,
     camPitch: 55,
-    camBearing: 62,
+    camBearing: -15,
     highlightRoads: [
       {
         name: 'Đường Duy Tân (Trục LRT2 ra Cầu Trần Thị Lý)',
@@ -444,7 +444,7 @@ export const STATION_NODES = {
 export const ALL_STATIONS = Object.values(STATION_NODES);
 
 // Tọa độ công trình biểu tượng 3D & Depot
-export const DRAGON_BRIDGE_COORD = [108.2275, 16.0611]; // Cầu Rồng (Sông Hàn, hướng Đông-Tây nối Bạch Đằng – Võ Văn Kiệt)
+export const DRAGON_BRIDGE_COORD = [108.2275, 16.0611]; // Cầu Rồng (Sông Hàn, hướng Đông-Tây nối Bạch Đằng - Võ Văn Kiệt)
 export const TRAN_THI_LY_BRIDGE_COORD = [108.2292, 16.0499]; // Cầu Trần Thị Lý (Tháp dây văng cánh buồm nghiêng 12° trên tuyến LRT2)
 export const DEPOT_HOI_AN_COORD = [108.3228, 15.8878];  // Khu Depot đặt gần Hội An
 
@@ -461,7 +461,7 @@ export const MRT2_WAYPOINTS = [
   [108.23887, 16.04637], // Ngũ Hành Sơn
   [108.24165, 16.04054], // Ngũ Hành Sơn
   [108.24290, 16.03825], // 3. Giao Hồ Xuân Hương × Ngũ Hành Sơn (đúng tâm ngã tư giao cắt MRT2 & LRT2)
-  [108.24485, 16.03440], // Ngũ Hành Sơn – Lê Văn Hiến
+  [108.24485, 16.03440], // Ngũ Hành Sơn - Lê Văn Hiến
   [108.24683, 16.03060], // 4. Khu dân cư Nam cầu Tiên Sơn (trục Lê Văn Hiến)
   [108.25050, 16.02310], // Lê Văn Hiến
   [108.25404, 16.01575], // 5. Giao Minh Mạng × Lê Văn Hiến (đúng tâm ngã tư)
@@ -473,7 +473,7 @@ export const MRT2_WAYPOINTS = [
   [108.25465, 15.95605], // Trần Hưng Đạo (ĐT607)
   [108.25451, 15.93340], // Trần Thủ Độ (ĐT607)
   [108.25663, 15.92861], // ĐT607 (Điện Bàn)
-  [108.26540, 15.91715], // 7. Đường quy hoạch nối QL1 – biển (Điện Bàn, trục ĐT607)
+  [108.26540, 15.91715], // 7. Đường quy hoạch nối QL1 - biển (Điện Bàn, trục ĐT607)
   [108.27339, 15.90700], // ĐT607 hướng Hội An
   [108.28360, 15.90403], // ĐT607
   [108.29621, 15.90035], // Nguyễn Tất Thành (cửa ngõ Hội An)
@@ -487,16 +487,16 @@ export const LRT2_WAYPOINTS = [
   [108.20200, 16.05537], // 9. Sân bay quốc tế Đà Nẵng (trước sảnh Nhà ga hành khách)
   [108.20468, 16.05060], // Đường Duy Tân
   [108.21283, 16.04823], // Duy Tân
-  [108.22052, 16.04925], // Nút giao 2/9 – Đầu cầu phía Tây
+  [108.22052, 16.04925], // Nút giao 2/9 - Đầu cầu phía Tây
   [108.22858, 16.05003], // Vượt Sông Hàn qua Cầu Trần Thị Lý
   [108.23449, 16.05089], // Bờ Đông Cầu Trần Thị Lý
-  [108.23699, 16.05258], // Kết nối trục Ngô Quyền – Ngũ Hành Sơn
+  [108.23699, 16.05258], // Kết nối trục Ngô Quyền - Ngũ Hành Sơn
   [108.23887, 16.04637], // Trục Ngũ Hành Sơn
   [108.24165, 16.04054], // Trục Ngũ Hành Sơn
   [108.24290, 16.03825]  // 10. Điểm giao cắt Hồ Xuân Hương × Ngũ Hành Sơn (đúng tâm ngã tư)
 ];
 
-// Nhánh nối LRT2 ra sát Bãi biển Mỹ Khê (hoàn thiện hành lang Sân bay – Mỹ Khê >7 km)
+// Nhánh nối LRT2 ra sát Bãi biển Mỹ Khê (hoàn thiện hành lang Sân bay - Mỹ Khê >7 km)
 export const LRT2_BEACH_SPUR = [
   [108.24290, 16.03825],
   [108.24854, 16.04073],
@@ -519,12 +519,12 @@ export const CHU_LAI_EXTENSION = [
 export const JOURNEY_ROUTES = {
   mrt2: {
     id: 'mrt2',
-    label: 'MRT2 Cam (>17 km)',
+    label: 'MRT2',
     shortTitle: 'Vương Thừa Vũ → Hội An',
-    badge: 'Lộ trình 1: Tuyến MRT2 (Màu Cam, >17 km)',
+    badge: 'Lộ trình 1: Tuyến MRT2',
     description:
-      'Xuất phát từ Ngã ba Vương Thừa Vũ, chạy dọc trục Ngô Quyền – Ngũ Hành Sơn – Lê Văn Hiến – Trần Đại Nghĩa – ĐT607 qua 8 điểm TOD đến Hội An (Depot).',
-    lengthLabel: '>17 km',
+      'Xuất phát từ Ngã ba Vương Thừa Vũ, chạy dọc trục Ngô Quyền - Ngũ Hành Sơn - Lê Văn Hiến - Trần Đại Nghĩa - ĐT607 qua 8 điểm TOD đến Hội An (Depot).',
+    lengthLabel: 'MRT2',
     accentColor: COLORS.mrtOrange,
     stops: [
       { stationId: 'vuong-thua-vu', segment: 'mrt2' },
@@ -539,12 +539,12 @@ export const JOURNEY_ROUTES = {
   },
   lrt2_mrt2: {
     id: 'lrt2_mrt2',
-    label: 'LRT2 → MRT2 (Tím >7 km)',
+    label: 'LRT2 → MRT2',
     shortTitle: 'Sân bay → Hồ Xuân Hương → Hội An',
-    badge: 'Lộ trình 2: LRT2 (Tím >7 km) nhập MRT2 (Cam)',
+    badge: 'Lộ trình 2: Tuyến LRT2 nhập MRT2',
     description:
-      'Xuất phát từ Sân bay quốc tế Đà Nẵng theo đường màu Tím qua cầu Trần Thị Lý, nhập vào MRT2 tại Hồ Xuân Hương rồi đi về Hội An (Depot).',
-    lengthLabel: '>7 km + 13 km',
+      'Xuất phát từ Sân bay quốc tế Đà Nẵng qua cầu Trần Thị Lý, nhập vào MRT2 tại Hồ Xuân Hương rồi đi về Hội An (Depot).',
+    lengthLabel: 'LRT2 → MRT2',
     accentColor: COLORS.lrtPurple,
     stops: [
       { stationId: 'san-bay-da-nang', segment: 'lrt2' },
@@ -558,7 +558,7 @@ export const JOURNEY_ROUTES = {
   }
 };
 
-// Góc nhìn toàn cảnh bao trọn Đà Nẵng – Hội An
+// Góc nhìn toàn cảnh bao trọn Đà Nẵng - Hội An
 export const OVERVIEW_CAMERA = {
   center: [108.262, 15.982],
   zoom: 12.0,

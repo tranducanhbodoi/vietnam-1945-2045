@@ -144,7 +144,7 @@ function buildSatelliteStyle() {
 function getArchitecturalBuildingColor(styleMode) {
   const heightExpr = ['coalesce', ['get', 'render_height'], 8];
   if (styleMode === 'day') {
-    // Ngày 3D: thấp (0–15m) trắng ngà #EFECE4, trung tầng (15–40m) xám đá #D6D3CB, cao ốc (>40m) kính xanh ghi #B8C4CC
+    // Ngày 3D: thấp (0-15m) trắng ngà #EFECE4, trung tầng (15-40m) xám đá #D6D3CB, cao ốc (>40m) kính xanh ghi #B8C4CC
     return [
       'interpolate',
       ['linear'],
@@ -440,7 +440,7 @@ function applyEditorialMapStyling(map, styleMode) {
     });
   }
 
-  // Ánh sáng khối 3D cho tòa nhà OSM (đồng bộ góc nắng xiên với Three.js để khối nhà có sáng – tối sắc nét)
+  // Ánh sáng khối 3D cho tòa nhà OSM (đồng bộ góc nắng xiên với Three.js để khối nhà có sáng - tối sắc nét)
   if (typeof map.setLight === 'function') {
     try {
       map.setLight({
@@ -454,7 +454,7 @@ function applyEditorialMapStyling(map, styleMode) {
     }
   }
 
-  // Bầu trời & sương mù chân trời tăng chiều sâu 3D ở góc nhìn thấp pitch 68–72
+  // Bầu trời & sương mù chân trời tăng chiều sâu 3D ở góc nhìn thấp pitch 68-72
   if (typeof map.setSky === 'function') {
     try {
       if (styleMode === 'satellite') {
@@ -596,18 +596,20 @@ export default function MetroJourneySection() {
     }
   }, []);
 
-  // Chuyển sang góc nhìn rộng bao quát khu vực xung quanh, đường kết nối & địa danh khi dừng ga
-  const flyToStation = useCallback((stationId, duration = 1600) => {
+  // Chuyển mượt sang góc nhìn rộng bao quát khu vực xung quanh, đường kết nối & địa danh khi dừng ga
+  const flyToStation = useCallback((stationId, duration = 950) => {
     const map = mapRef.current;
     const st = STATION_NODES[stationId];
     if (!map || !st) return;
     map.stop();
     const isWide = (containerRef.current?.clientWidth || 1024) >= 820;
-    map.flyTo({
+    const targetBearing = st.camBearing ?? -30;
+    runtimeRef.current.chaseBearing = targetBearing;
+    map.easeTo({
       center: st.camCenter || st.coord,
       zoom: st.camZoom || 14.9,
       pitch: st.camPitch || 55,
-      bearing: st.camBearing ?? -30,
+      bearing: targetBearing,
       padding: isWide
         ? { top: 28, bottom: 96, left: 28, right: 355 }
         : { top: 24, bottom: 108, left: 16, right: 16 },
@@ -661,15 +663,15 @@ export default function MetroJourneySection() {
       const legLen = Math.max(400, targetDist - prevDist);
       const remaining = targetDist - rt.distanceMeters;
 
-      const baseSpeed = Math.max(320, Math.min(1250, legLen / 5.4));
-      // Vùng tiếp cận điểm trung chuyển: giảm tốc rõ rệt, bắt đầu mở rộng góc nhìn & bật sáng đường/địa danh
-      const decelZone = Math.min(720, legLen * 0.36);
+      const baseSpeed = Math.max(620, Math.min(1800, legLen / 3.4));
+      // Vùng tiếp cận điểm trung chuyển: giảm tốc mượt mà, không quá chậm, mở rộng góc nhìn & bật sáng đường/địa danh
+      const decelZone = Math.min(420, legLen * 0.26);
       const inApproach = remaining < decelZone;
       const approachRatio = inApproach ? Math.max(0, remaining / decelZone) : 1;
-      const easeFactor = inApproach ? Math.max(0.12, Math.pow(approachRatio, 1.35)) : 1;
-      const accelZone = Math.min(350, legLen * 0.16);
+      const easeFactor = inApproach ? Math.max(0.32, Math.pow(approachRatio, 1.05)) : 1;
+      const accelZone = Math.min(260, legLen * 0.12);
       const traveledInLeg = rt.distanceMeters - prevDist;
-      const startEase = traveledInLeg < accelZone ? Math.max(0.25, traveledInLeg / accelZone) : 1;
+      const startEase = traveledInLeg < accelZone ? Math.max(0.5, traveledInLeg / accelZone) : 1;
 
       // Khi vừa vào vùng tiếp cận: bật nổi bật đường giao thông & địa danh quanh ga sắp tới
       const targetStopObj = JOURNEY_ROUTES[rt.routeId].stops[targetIdx];
@@ -688,24 +690,20 @@ export default function MetroJourneySection() {
 
       const map = mapRef.current;
       if (map) {
-        // Khi đang chạy giữa tuyến: bám tàu cận cảnh (zoom 16.2, pitch 68)
-        // Khi tiếp cận điểm dừng: mở dần ra góc nhìn rộng (zoom -> 15.1, pitch -> 56) để thấy rõ khu vực xung quanh
+        // Camera ổn định: bám tàu êm theo trục ga kế tiếp, không xoay loạn theo từng khúc cua nhỏ
         const approachBlend = inApproach ? 1 - approachRatio : 0;
-        const targetZoom = 16.2 - approachBlend * 1.15;
-        const targetPitch = 68 - approachBlend * 12;
         const stTarget = targetStopObj ? STATION_NODES[targetStopObj.stationId] : null;
-        const desiredBearing =
-          inApproach && stTarget?.camBearing != null
-            ? lerpAngleDeg(sample.bearing - 20, stTarget.camBearing, approachBlend * 0.55)
-            : sample.bearing - 20;
+        const targetZoom = 15.35 - approachBlend * 0.45;
+        const targetPitch = 58 - approachBlend * 3;
+        const desiredBearing = stTarget?.camBearing ?? -30;
 
-        rt.chaseBearing = lerpAngleDeg(rt.chaseBearing, desiredBearing, Math.min(1, dt * 2.4));
+        rt.chaseBearing = lerpAngleDeg(rt.chaseBearing, desiredBearing, Math.min(1, dt * 1.1));
         const curZoom = map.getZoom();
-        const nextZoom = curZoom + (targetZoom - curZoom) * Math.min(1, dt * 2.8);
+        const nextZoom = curZoom + (targetZoom - curZoom) * Math.min(1, dt * 2.0);
         const curPitch = map.getPitch();
-        const nextPitch = curPitch + (targetPitch - curPitch) * Math.min(1, dt * 2.8);
+        const nextPitch = curPitch + (targetPitch - curPitch) * Math.min(1, dt * 2.0);
         const curCenter = map.getCenter();
-        const lerpC = Math.min(1, dt * 5.2);
+        const lerpC = Math.min(1, dt * 4.2);
         const nextLng = curCenter.lng + (sample.coord[0] - curCenter.lng) * lerpC;
         const nextLat = curCenter.lat + (sample.coord[1] - curCenter.lat) * lerpC;
 
@@ -737,7 +735,7 @@ export default function MetroJourneySection() {
         setActiveStopIndex(targetIdx);
         setProgressPct(computeEvenTimelinePct(rt.routeId, targetDist));
         updateStationHighlights(arrivedStop.stationId);
-        flyToStation(arrivedStop.stationId, 1550);
+        flyToStation(arrivedStop.stationId, 900);
         if (map) map.triggerRepaint();
         rafRef.current = null;
         return;
@@ -1230,7 +1228,7 @@ export default function MetroJourneySection() {
     const map = new maplibregl.Map({
       container: mapHostRef.current,
       style: buildSatelliteStyle(),
-      // Mở đầu từ góc nhìn vệ tinh trên cao rồi từ từ tiến gần thành phố Đà Nẵng – Hội An
+      // Mở đầu từ góc nhìn vệ tinh trên cao rồi từ từ tiến gần thành phố Đà Nẵng - Hội An
       center: OVERVIEW_CAMERA.center,
       zoom: 10.1,
       pitch: 18,
@@ -1395,7 +1393,7 @@ export default function MetroJourneySection() {
           <div className="absolute inset-0 z-30 bg-[#141212] flex flex-col items-center justify-center gap-3 text-[#EDEBDD]">
             <div className="w-9 h-9 rounded-full border-2 border-[#FBBF24]/30 border-t-[#FBBF24] animate-spin" />
             <span className="text-xs uppercase tracking-[0.2em] text-[#FBBF24]">
-              Đang tải bản đồ Vệ tinh 3D Đà Nẵng – Hội An &amp; đoàn tàu Metro...
+              Đang tải bản đồ Vệ tinh 3D Đà Nẵng - Hội An &amp; đoàn tàu Metro...
             </span>
           </div>
         )}
@@ -1408,7 +1406,7 @@ export default function MetroJourneySection() {
                 className="text-[11px] uppercase tracking-[0.14em] text-[#FBBF24]"
                 style={{ fontFamily: FONT_ACME }}
               >
-                METRO JOURNEY | ĐÀ NẴNG – HỘI AN
+                METRO JOURNEY | ĐÀ NẴNG - HỘI AN
               </div>
               <div className="text-xs sm:text-sm font-semibold text-[#EDEBDD]">
                 {mode === 'running'
@@ -1425,36 +1423,14 @@ export default function MetroJourneySection() {
                   ? `${String(activeStopIndex + 1).padStart(2, '0')}/${route.stops.length}: ${todTitle}`
                   : mode === 'finished'
                   ? 'Hoàn tất hành trình | Toàn cảnh MRT2 & LRT2'
-                  : 'Toàn cảnh hành lang MRT2 (Cam) & LRT2 (Tím)'}
+                  : 'Toàn cảnh hành lang MRT2 & LRT2'}
               </div>
             </div>
           </div>
         </div>
 
-        {/* GÓC TRÊN PHẢI: Chuyển Vệ tinh (mặc định) / Đêm 3D / Ngày 3D + Zoom + Toàn cảnh + Fullscreen */}
+        {/* GÓC TRÊN PHẢI: Zoom + Toàn cảnh + Fullscreen (chỉ dùng chế độ Vệ tinh) */}
         <div className="absolute top-3.5 right-3.5 z-20 flex items-center gap-1.5 flex-wrap justify-end">
-          <div className="flex items-center p-1 rounded-xl bg-[#1B1717]/88 backdrop-blur-md border border-[#EDEBDD]/15 shadow-lg">
-            {[
-              { id: 'satellite', label: 'Vệ tinh', icon: Satellite },
-              { id: 'night', label: 'Ban đêm', icon: Moon },
-              { id: 'day', label: 'Ban ngày', icon: Sun }
-            ].map(({ id, label, icon: Icon }) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => handleSwitchViewMode(id)}
-                className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
-                  viewMode === id
-                    ? 'bg-[#990000] text-[#EDEBDD] shadow-sm'
-                    : 'text-[#EDEBDD]/75 hover:text-[#EDEBDD] hover:bg-white/10'
-                }`}
-              >
-                <Icon className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">{label}</span>
-              </button>
-            ))}
-          </div>
-
           <div className="flex items-center p-1 rounded-xl bg-[#1B1717]/88 backdrop-blur-md border border-[#EDEBDD]/15 shadow-lg">
             <button
               type="button"
@@ -1520,7 +1496,7 @@ export default function MetroJourneySection() {
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF7A1A]">
-                    Tuyến MRT2 (Màu Cam, &gt;17 km)
+                    Tuyến MRT2
                   </span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#FBBF24] group-hover:translate-x-0.5 transition-transform" />
                 </div>
@@ -1536,7 +1512,7 @@ export default function MetroJourneySection() {
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C084FC]">
-                    LRT2 (Tím &gt;7 km) nhập MRT2 (Cam)
+                    Tuyến LRT2 → MRT2
                   </span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#FBBF24] group-hover:translate-x-0.5 transition-transform" />
                 </div>
@@ -1629,10 +1605,10 @@ export default function MetroJourneySection() {
               Kết thúc hành trình | Hội An &amp; Depot
             </div>
             <h4 className="text-base font-bold text-[#EDEBDD] leading-snug">
-              Toàn cảnh hành lang MRT2 (Cam) &amp; LRT2 (Tím)
+              Toàn cảnh hành lang MRT2 &amp; LRT2
             </h4>
             <p className="text-xs leading-relaxed text-[#EDEBDD]/85 text-justify">
-              Hành lang đường sắt đô thị Đà Nẵng – Hội An kết nối trực tiếp Sân bay quốc tế Đà Nẵng, trung tâm ven biển Mỹ Khê – Cầu Rồng với đô thị du lịch Hội An, đặt Depot gần Hội An và định hướng mở rộng kết nối về Chu Lai.
+              Hành lang đường sắt đô thị Đà Nẵng - Hội An kết nối trực tiếp Sân bay quốc tế Đà Nẵng, trung tâm ven biển Mỹ Khê - Cầu Rồng với đô thị du lịch Hội An, đặt Depot gần Hội An và định hướng mở rộng kết nối về Chu Lai.
             </p>
             <div className="grid grid-cols-2 gap-2 pt-1">
               <button
@@ -1727,7 +1703,7 @@ export default function MetroJourneySection() {
                       : 'bg-white/5 border border-transparent text-[#EDEBDD]/70 hover:text-[#EDEBDD]'
                   }`}
                 >
-                  <span>MRT2 Cam (&gt;17 km)</span>
+                  <span>MRT2</span>
                 </button>
 
                 <button
@@ -1739,7 +1715,7 @@ export default function MetroJourneySection() {
                       : 'bg-white/5 border border-transparent text-[#EDEBDD]/70 hover:text-[#EDEBDD]'
                   }`}
                 >
-                  <span>LRT2 → MRT2 (&gt;7 km)</span>
+                  <span>LRT2 → MRT2</span>
                 </button>
               </div>
 
@@ -1788,7 +1764,7 @@ export default function MetroJourneySection() {
           Lăn chuột để phóng to/thu nhỏ | Giữ chuột phải + kéo để xoay góc nhìn | Bấm vào nhà ga để xem quy hoạch TOD.
         </span>
         <span className="font-medium text-[#810100]">
-          Kế hoạch đầu tư: 2025–2030 &amp; 2031–2040 | MRT2 (&gt;17 km) &amp; LRT2 (&gt;7 km)
+          Kế hoạch đầu tư: 2025-2030 &amp; tầm nhìn 2045 | MRT2 &amp; LRT2
         </span>
       </div>
     </section>

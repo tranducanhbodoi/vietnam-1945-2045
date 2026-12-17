@@ -69,9 +69,9 @@ const STATUS_FILTERS = [
 ];
 
 const OPERATING_QUICK_LINKS = [
-  { cityId: 'ha-noi', lineId: 'hn-2a', label: 'HN • 2A Cát Linh – Hà Đông' },
-  { cityId: 'ha-noi', lineId: 'hn-3', label: 'HN • 3 Nhổn – Ga Hà Nội' },
-  { cityId: 'ho-chi-minh', lineId: 'hcm-1', label: 'TP.HCM • 1 Bến Thành – Suối Tiên' }
+  { cityId: 'ha-noi', lineId: 'hn-2a', label: 'HN • 2A Cát Linh - Hà Đông' },
+  { cityId: 'ha-noi', lineId: 'hn-3', label: 'HN • 3 Nhổn - Ga Hà Nội' },
+  { cityId: 'ho-chi-minh', lineId: 'hcm-1', label: 'TP.HCM • 1 Bến Thành - Suối Tiên' }
 ];
 
 // Icon đầu tàu sắc nét (Retina) dùng khi nhìn toàn cảnh Việt Nam (zoom < 10.6)
@@ -1330,7 +1330,7 @@ export default function VietnamMetro3D() {
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-[10px] font-bold tracking-[0.18em] uppercase mb-1">
             <TrainFront className="w-3.5 h-3.5 text-amber-300" />
-            <span>Bản đồ 3D chủ quyền Việt Nam — Mạng lưới đường sắt đô thị</span>
+            <span>Bản đồ 3D chủ quyền Việt Nam - Mạng lưới đường sắt đô thị</span>
           </div>
 
           <h4 className="font-anton text-xl sm:text-2xl md:text-3xl text-[#FAF9F5] uppercase tracking-wide leading-tight">
@@ -1862,7 +1862,7 @@ export default function VietnamMetro3D() {
                   style={{ backgroundColor: activeLine.color }}
                 />
                 <span className="text-xs font-bold text-[#FAF9F5] truncate">
-                  Đang chỉ hiện: {activeLine.code} — {activeLine.name}
+                  Đang chỉ hiện: {activeLine.code} - {activeLine.name}
                 </span>
                 <button
                   type="button"

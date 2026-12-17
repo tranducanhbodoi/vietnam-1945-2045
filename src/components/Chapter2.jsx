@@ -7,7 +7,7 @@ const stats = [
   { val:'8,02%',   label:'Tăng trưởng GDP 2025',       note:'Nửa đầu 2026 tiếp tục 8,18%' },
   { val:'> 930 tỷ $', label:'Kim ngạch xuất nhập khẩu', note:'Xuất siêu 20,03 tỷ USD' },
   { val:'529,6 tỷ $', label:'Tổng vốn FDI đăng ký',     note:'Hơn 45.400 dự án còn hiệu lực' },
-  { val:'3.345 km', label:'Đường cao tốc hoàn thành',   note:'Kết nối trục Bắc–Nam' },
+  { val:'3.345 km', label:'Đường cao tốc hoàn thành',   note:'Kết nối trục Bắc-Nam' },
   { val:'34 tỉnh',  label:'Đơn vị hành chính cấp tỉnh', note:'Chính quyền 2 cấp, phân quyền triệt để' },
   { val:'2,95%',   label:'Tỷ lệ hộ nghèo đa chiều',    note:'Bảo hiểm y tế >95,2% dân số' },
   { val:'44/139',  label:'Chỉ số Đổi mới Sáng tạo GII', note:'AI, bán dẫn, dữ liệu lớn' },

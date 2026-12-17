@@ -77,7 +77,7 @@ export default function ChapterThree() {
           className="mt-4 sm:mt-6 text-sm sm:text-lg md:text-xl text-[#1B1717]/80 max-w-3xl mx-auto italic font-normal text-justify"
           style={{ fontFamily: FONT_GOOGLE_SANS }}
         >
-          Nhân dịp kỷ niệm 96 năm Ngày thành lập Đảng (3/2/1930 – 3/2/2026), bài viết “Vững bước dưới cờ Đảng” của Tổng Bí thư, Chủ tịch nước Tô Lâm đã khẳng định kim chỉ nam dẫn lối toàn dân tộc bước vào kỷ nguyên vươn mình hùng cường.
+          Nhân dịp kỷ niệm 96 năm Ngày thành lập Đảng (3/2/1930 - 3/2/2026), bài viết “Vững bước dưới cờ Đảng” của Tổng Bí thư, Chủ tịch nước Tô Lâm đã khẳng định kim chỉ nam dẫn lối toàn dân tộc bước vào kỷ nguyên vươn mình hùng cường.
         </motion.p>
       </div>
 
@@ -112,9 +112,9 @@ export default function ChapterThree() {
                 transition={{ duration: 1.2, ease: 'easeOut' }}
                 className="bg-[#1B1717]/85 sm:bg-[#1B1717]/80 backdrop-blur-md p-5 sm:p-9 md:p-10 rounded-2xl sm:rounded-3xl border border-[#EDEBDD]/20 shadow-2xl relative"
               >
-                {/* Decorative Quote Icon */}
+                {/* Decorative Quote Icon (quay vào trong) */}
                 <div className="absolute -top-4 -left-2 sm:-top-5 sm:-left-5 w-9 h-9 sm:w-12 sm:h-12 rounded-xl bg-[#810100] border-2 border-[#EDEBDD]/40 flex items-center justify-center shadow-lg text-[#EDEBDD]">
-                  <Quote className="w-4 h-4 sm:w-6 sm:h-6 fill-current" />
+                  <Quote className="w-4 h-4 sm:w-6 sm:h-6 fill-current -scale-x-100" />
                 </div>
 
                 {/* Subtitle tag */}
@@ -155,7 +155,7 @@ export default function ChapterThree() {
                       className="text-xs sm:text-sm text-[#EDEBDD]/70 font-light mt-0.5"
                       style={{ fontFamily: FONT_GOOGLE_SANS }}
                     >
-                      Bài viết <span className="text-[#EDEBDD] font-medium">“Vững bước dưới cờ Đảng”</span> nhân dịp kỷ niệm 96 năm Ngày thành lập Đảng (3/2/1930 – 3/2/2026)
+                      Bài viết <span className="text-[#EDEBDD] font-medium">“Vững bước dưới cờ Đảng”</span> nhân dịp kỷ niệm 96 năm Ngày thành lập Đảng (3/2/1930 - 3/2/2026)
                     </p>
                   </div>
                 </div>
@@ -349,7 +349,8 @@ export default function ChapterThree() {
               className="text-xl sm:text-2xl font-bold text-[#810100] mb-4 leading-snug"
               style={{ fontFamily: FONT_GOOGLE_SANS }}
             >
-              Phát triển bao trùm, thu hẹp khoảng cách, bảo đảm không ai bị bỏ lại phía sau
+              Phát triển bao trùm, thu hẹp khoảng cách,
+              <br className="hidden sm:block" /> bảo đảm không ai bị bỏ lại phía sau
             </h4>
             <p
               className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
@@ -417,6 +418,11 @@ export default function ChapterThree() {
                   <img
                     src="/images/ts-chu-duc-tinh.jpg"
                     alt="TS. Chu Đức Tính - Nguyên Giám đốc Bảo tàng Hồ Chí Minh"
+                    loading="eager"
+                    onError={(e) => {
+                      e.currentTarget.onerror = null;
+                      e.currentTarget.src = '/image/ts-chu-duc-tinh.jpg';
+                    }}
                     className="w-full h-full object-cover object-top"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
@@ -442,12 +448,15 @@ export default function ChapterThree() {
                 </div>
 
                 {/* Quote text */}
-                <blockquote
-                  className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed sm:leading-relaxed text-[#EDEBDD] italic mb-6 text-justify"
-                  style={{ fontFamily: FONT_GOOGLE_SANS }}
-                >
-                  “Đội ngũ cán bộ phải dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung. Cộng đồng doanh nhân cần mạnh dạn đổi mới, tiên phong đầu tư để tạo ra những giá trị mới. Thế hệ trẻ nuôi dưỡng khát vọng, dám thử sức, dám cống hiến và đi đầu trong những lĩnh vực mới.”
-                </blockquote>
+                <div className="relative pl-1">
+                  <Quote className="w-6 h-6 text-amber-300/40 -scale-x-100 -ml-2 mb-2" />
+                  <blockquote
+                    className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed sm:leading-relaxed text-[#EDEBDD] italic mb-6 text-justify"
+                    style={{ fontFamily: FONT_GOOGLE_SANS }}
+                  >
+                    “Đội ngũ cán bộ phải dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung. Cộng đồng doanh nhân cần mạnh dạn đổi mới, tiên phong đầu tư để tạo ra những giá trị mới. Thế hệ trẻ nuôi dưỡng khát vọng, dám thử sức, dám cống hiến và đi đầu trong những lĩnh vực mới.”
+                  </blockquote>
+                </div>
 
                 {/* Author signature */}
                 <div className="pt-4 border-t border-[#EDEBDD]/15 flex items-center justify-between flex-wrap gap-4">
@@ -500,58 +509,60 @@ export default function ChapterThree() {
             </p>
           </motion.div>
 
-          {/* Interactive 2.1: Infographic tương tác — Con người Việt Nam trong kỷ nguyên mới */}
+          {/* Interactive 2.1: Infographic tương tác - Con người Việt Nam trong kỷ nguyên mới */}
           <NewEraHumanInfographic />
 
-          {/* 1.3. Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số: động lực mới cho phát triển đất nước */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.75 }}
-            className="max-w-4xl mx-auto space-y-4"
-          >
-            <h4
-              className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
-              style={{ fontFamily: FONT_GOOGLE_SANS }}
+          {/* 1.3. Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số + Đoạn dẫn Metro 3D */}
+          <div className="max-w-4xl mx-auto space-y-5">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false, amount: 0.2 }}
+              transition={{ duration: 0.75 }}
+              className="space-y-4"
             >
-              Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số: động lực mới cho phát triển đất nước
-            </h4>
-            <p
-              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
-              style={{ fontFamily: FONT_GOOGLE_SANS }}
-            >
-              Trong bối cảnh cạnh tranh toàn cầu ngày càng dựa nhiều vào tri thức và công nghệ, năng lực đổi mới sáng tạo đang trở thành yếu tố quan trọng quyết định sức cạnh tranh của mỗi quốc gia. Những lĩnh vực như trí tuệ nhân tạo, công nghệ bán dẫn, dữ liệu lớn và tự động hóa không chỉ mở ra những ngành kinh tế mới mà còn tác động sâu rộng đến phương thức sản xuất, quản lý và đời sống xã hội. Thực tiễn đó đòi hỏi Việt Nam phải từng bước nâng cao năng lực nghiên cứu, ứng dụng và làm chủ công nghệ, thay vì chỉ dừng lại ở việc tiếp nhận các thành tựu có sẵn.
-            </p>
-            <p
-              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
-              style={{ fontFamily: FONT_GOOGLE_SANS }}
-            >
-              Tuy nhiên, công nghệ không thể phát huy hết giá trị nếu thiếu nguồn nhân lực có trình độ và môi trường khuyến khích sáng tạo. Do đó, việc tăng cường liên kết giữa Nhà nước, doanh nghiệp, cơ sở nghiên cứu và đội ngũ trí thức có ý nghĩa quan trọng trong việc đưa các kết quả nghiên cứu vào thực tiễn, tạo ra sản phẩm và giá trị kinh tế cụ thể. Đây cũng là cơ sở để nâng cao năng suất lao động, củng cố năng lực tự chủ và tạo động lực tăng trưởng mới cho nền kinh tế.
-            </p>
-          </motion.div>
+              <h4
+                className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Khoa học, công nghệ, đổi mới sáng tạo
+                <br className="hidden sm:block" /> và chuyển đổi số: động lực mới cho phát triển đất nước
+              </h4>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Trong bối cảnh cạnh tranh toàn cầu ngày càng dựa nhiều vào tri thức và công nghệ, năng lực đổi mới sáng tạo đang trở thành yếu tố quan trọng quyết định sức cạnh tranh của mỗi quốc gia. Những lĩnh vực như trí tuệ nhân tạo, công nghệ bán dẫn, dữ liệu lớn và tự động hóa không chỉ mở ra những ngành kinh tế mới mà còn tác động sâu rộng đến phương thức sản xuất, quản lý và đời sống xã hội. Thực tiễn đó đòi hỏi Việt Nam phải từng bước nâng cao năng lực nghiên cứu, ứng dụng và làm chủ công nghệ, thay vì chỉ dừng lại ở việc tiếp nhận các thành tựu có sẵn.
+              </p>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Tuy nhiên, công nghệ không thể phát huy hết giá trị nếu thiếu nguồn nhân lực có trình độ và môi trường khuyến khích sáng tạo. Do đó, việc tăng cường liên kết giữa Nhà nước, doanh nghiệp, cơ sở nghiên cứu và đội ngũ trí thức có ý nghĩa quan trọng trong việc đưa các kết quả nghiên cứu vào thực tiễn, tạo ra sản phẩm và giá trị kinh tế cụ thể. Đây cũng là cơ sở để nâng cao năng suất lao động, củng cố năng lực tự chủ và tạo động lực tăng trưởng mới cho nền kinh tế.
+              </p>
+            </motion.div>
 
-          {/* Đoạn dẫn sang Mô hình 3D Metro Journey Đà Nẵng (MRT2 & LRT2) */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.75 }}
-            className="max-w-4xl mx-auto"
-          >
-            <p
-              className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
-              style={{ fontFamily: FONT_GOOGLE_SANS }}
+            {/* Đoạn dẫn sang Mô hình 3D Metro Journey Đà Nẵng (MRT2 & LRT2) */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false, amount: 0.2 }}
+              transition={{ duration: 0.75 }}
             >
-              Mọi đột phá về khoa học công nghệ hay hạ tầng hiện đại đều hướng tới đích đến sau cùng là nâng cao chất lượng sống và mở rộng cơ hội phát triển cho người dân. Từ tầm nhìn đó, mạng lưới đường sắt đô thị Đà Nẵng (MRT2 &amp; LRT2) với 9 điểm trung chuyển chiến lược đang mở ra không gian kết nối xanh, nhanh và bền vững cho toàn vùng. Dưới đây là mô hình trực quan 3D tái hiện cấu trúc mạng lưới và các điểm trung chuyển chiến lược của dự án.
-            </p>
-          </motion.div>
+              <p
+                className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
+                style={{ fontFamily: FONT_GOOGLE_SANS }}
+              >
+                Mọi đột phá về khoa học công nghệ hay hạ tầng hiện đại đều hướng tới đích đến sau cùng là nâng cao chất lượng sống và mở rộng cơ hội phát triển cho người dân. Tiếp nối khát vọng kiến tạo và phát triển đất nước, Đà Nẵng đang từng bước hướng tới một tầm nhìn đô thị hiện đại, xanh và bền vững. Trong định hướng đó, mạng lưới đường sắt đô thị Đà Nẵng (MRT2 &amp; LRT2) với 9 điểm trung chuyển chiến lược được kỳ vọng sẽ mở ra không gian kết nối xanh, nhanh và bền vững cho toàn vùng. Dự án dự kiến khởi công vào tháng 2/2027, triển khai theo lộ trình đầu tư giai đoạn 2025-2030 và tiếp tục mở rộng sau năm 2030, tầm nhìn 2045, từng bước hiện thực hóa tầm nhìn phát triển đô thị dài hạn. Dưới đây là mô hình trực quan 3D tái hiện cấu trúc mạng lưới và các điểm trung chuyển chiến lược của dự án.
+              </p>
+            </motion.div>
+          </div>
         </div>
 
         {/* =================================================================
             6.6. MÔ HÌNH 3D SPATIAL STORYTELLING: METRO JOURNEY ĐÀ NẴNG (MRT2 & LRT2)
            ================================================================= */}
-        <div className="max-w-7xl mx-auto mb-16 sm:mb-20">
+        <div className="max-w-7xl mx-auto mb-12 sm:mb-16">
           <Suspense
             fallback={
               <div className="my-10 h-[680px] rounded-3xl bg-[#1B1717] border-2 border-[#810100]/45 flex flex-col items-center justify-center text-[#EDEBDD]/85 gap-3">
@@ -566,7 +577,7 @@ export default function ChapterThree() {
           </Suspense>
         </div>
 
-        <div className="max-w-5xl mx-auto mb-16 sm:mb-20 space-y-12 sm:space-y-16">
+        <div className="max-w-5xl mx-auto mb-7 sm:mb-9">
           {/* 1.4. Bảo vệ, chăm sóc sức khỏe Nhân dân: Thước đo chất lượng phát triển */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -631,7 +642,7 @@ export default function ChapterThree() {
               </p>
             </div>
 
-            {/* Interactive 2.2: Sơ đồ tương tác — Ba chủ thể cùng kiến tạo tương lai đất nước */}
+            {/* Interactive 2.2: Sơ đồ tương tác - Ba chủ thể cùng kiến tạo tương lai đất nước */}
             <div className="-mx-0 sm:-mx-6 lg:-mx-12">
               <ThreePillarsFlowchart />
             </div>
@@ -642,7 +653,8 @@ export default function ChapterThree() {
                 className="text-xl sm:text-2xl font-bold text-[#810100] leading-snug"
                 style={{ fontFamily: FONT_GOOGLE_SANS }}
               >
-                Phát triển xanh, bền vững, bảo đảm môi trường sống cho các thế hệ tương lai
+                Phát triển xanh, bền vững và
+                <br className="hidden sm:block" /> bảo đảm môi trường sống cho các thế hệ tương lai
               </h4>
               <p
                 className="text-base sm:text-lg text-[#1B1717] leading-relaxed text-justify"
@@ -658,7 +670,7 @@ export default function ChapterThree() {
               </p>
             </div>
 
-            {/* Interactive 2.3: Biểu đồ so sánh tương tác Before–After (Truyền thống vs. Tăng trưởng xanh) */}
+            {/* Interactive 2.3: Biểu đồ so sánh tương tác Before-After (Truyền thống vs. Tăng trưởng xanh) */}
             <div className="-mx-0 sm:-mx-6 lg:-mx-12">
               <GreenGrowthComparison />
             </div>

@@ -84,12 +84,12 @@ export const METRO_CITIES = [
     accentColor: '#E11D48',
     totalKm: '~1.000 km',
     summary:
-      'Mạng lưới đường sắt đô thị xương sống của Thủ đô gồm 18 tuyến theo quy hoạch, kết nối trung tâm Ba Đình – Hoàn Kiếm – Đống Đa với Hà Đông, Cầu Giấy, Đông Anh, Hòa Lạc và sân bay Nội Bài.',
+      'Mạng lưới đường sắt đô thị xương sống của Thủ đô gồm 18 tuyến theo quy hoạch, kết nối trung tâm Ba Đình - Hoàn Kiếm - Đống Đa với Hà Đông, Cầu Giấy, Đông Anh, Hòa Lạc và sân bay Nội Bài.',
     lines: [
       {
         id: 'hn-2a',
         code: 'Tuyến 2A',
-        name: 'Cát Linh – Hà Đông',
+        name: 'Cát Linh - Hà Đông',
         status: 'operating',
         color: '#10B981',
         lengthKm: '13,1 km',
@@ -114,13 +114,13 @@ export const METRO_CITIES = [
       {
         id: 'hn-3',
         code: 'Tuyến 3',
-        name: 'Nhổn – Ga Hà Nội',
+        name: 'Nhổn - Ga Hà Nội',
         status: 'operating',
         color: '#059669',
         lengthKm: '12,5 km',
         stationsCount: 12,
         corridor: 'QL32 (Nhổn) → Hồ Tùng Mậu → Xuân Thủy → Cầu Giấy → Kim Mã → Cát Linh → Trần Hưng Đạo (Ga Hà Nội)',
-        note: 'Đã vận hành đoạn trên cao Nhổn – Cầu Giấy (8 ga), đang hoàn thiện đoạn đi ngầm qua Kim Mã – Văn Miếu tới Ga Hà Nội.',
+        note: 'Đã vận hành đoạn trên cao Nhổn - Cầu Giấy (8 ga), đang hoàn thiện đoạn đi ngầm qua Kim Mã - Văn Miếu tới Ga Hà Nội.',
         stations: [
           { name: 'Ga Nhổn', coord: [105.7335, 21.0537] },
           { name: 'Ga Minh Khai', coord: [105.7445, 21.0496] },
@@ -139,7 +139,7 @@ export const METRO_CITIES = [
       {
         id: 'hn-2',
         code: 'Tuyến 2',
-        name: 'Nam Thăng Long – Trần Hưng Đạo',
+        name: 'Nam Thăng Long - Trần Hưng Đạo',
         status: 'construction',
         color: '#F59E0B',
         lengthKm: '11,5 km',
@@ -162,13 +162,13 @@ export const METRO_CITIES = [
       {
         id: 'hn-1',
         code: 'Tuyến 1',
-        name: 'Ngọc Hồi – Ga Hà Nội – Yên Viên',
+        name: 'Ngọc Hồi - Ga Hà Nội - Yên Viên',
         status: 'construction',
         color: '#EA580C',
         lengthKm: '26,0 km',
         stationsCount: 16,
         corridor: 'Ngọc Hồi → Giải Phóng → Giáp Bát → Ga Hà Nội → Cầu Long Biên → Gia Lâm → Yên Viên',
-        note: 'Kết nối trực tiếp tổ hợp đầu mối Ga Ngọc Hồi (Đường sắt tốc độ cao Bắc – Nam) xuyên trung tâm qua sông Hồng.',
+        note: 'Kết nối trực tiếp tổ hợp đầu mối Ga Ngọc Hồi (Đường sắt tốc độ cao Bắc - Nam) xuyên trung tâm qua sông Hồng.',
         stations: [
           { name: 'Ga Ngọc Hồi', coord: [105.8458, 20.9235] },
           { name: 'Ga Văn Điển', coord: [105.8442, 20.9495] },
@@ -183,7 +183,7 @@ export const METRO_CITIES = [
       {
         id: 'hn-5',
         code: 'Tuyến 5',
-        name: 'Văn Cao – Ngọc Khánh – Láng – Hòa Lạc',
+        name: 'Văn Cao - Ngọc Khánh - Láng - Hòa Lạc',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '38,4 km',
@@ -192,7 +192,7 @@ export const METRO_CITIES = [
         note: 'Trục hướng tâm tốc độ cao kết nối lõi Ba Đình với siêu đô thị khoa học công nghệ Hòa Lạc.',
         stations: [
           { name: 'Ga Quần Ngựa (Văn Cao)', coord: [105.8152, 21.0372] },
-          { name: 'Ga Kim Mã – Liễu Giai', coord: [105.8138, 21.0298] },
+          { name: 'Ga Kim Mã - Liễu Giai', coord: [105.8138, 21.0298] },
           { name: 'Ga Nguyễn Chí Thanh', coord: [105.8058, 21.0205] },
           { name: 'Ga Vành đai 3 (BigC)', coord: [105.7922, 21.0068] },
           { name: 'Ga Mễ Trì', coord: [105.7745, 21.0055] },
@@ -204,7 +204,7 @@ export const METRO_CITIES = [
       {
         id: 'hn-4',
         code: 'Tuyến 4',
-        name: 'Vành đai Đông Anh – Mê Linh – Sài Đồng',
+        name: 'Vành đai Đông Anh - Mê Linh - Sài Đồng',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '54,0 km',
@@ -226,8 +226,8 @@ export const METRO_CITIES = [
   {
     id: 'bac-ninh-hung-yen',
     regionId: 'bac',
-    name: 'Vùng Thủ đô: Bắc Ninh – Hưng Yên',
-    shortName: 'Bắc Ninh – HY',
+    name: 'Vùng Thủ đô: Bắc Ninh - Hưng Yên',
+    shortName: 'Bắc Ninh - HY',
     region: 'Miền Bắc • Metro liên tỉnh Vùng Thủ đô',
     center: [106.03, 21.05],
     zoom: 10.6,
@@ -240,14 +240,14 @@ export const METRO_CITIES = [
     lines: [
       {
         id: 'bn-1',
-        code: 'Metro HN – BN',
-        name: 'Gia Lâm – Từ Sơn – TP. Bắc Ninh',
+        code: 'Metro HN - BN',
+        name: 'Gia Lâm - Từ Sơn - TP. Bắc Ninh',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '31,0 km',
         stationsCount: 15,
         corridor: 'Gia Lâm → Yên Viên → Từ Sơn → KCN Tiên Sơn → TP. Bắc Ninh',
-        note: 'Giảm tải cho QL1A và cao tốc Hà Nội – Bắc Giang, kết nối lực lượng lao động công nghệ cao.',
+        note: 'Giảm tải cho QL1A và cao tốc Hà Nội - Bắc Giang, kết nối lực lượng lao động công nghệ cao.',
         stations: [
           { name: 'Ga Yên Viên', coord: [105.9145, 21.0842] },
           { name: 'Ga Từ Sơn', coord: [105.9612, 21.1185] },
@@ -257,8 +257,8 @@ export const METRO_CITIES = [
       },
       {
         id: 'hy-1',
-        code: 'Metro HN – HY',
-        name: 'Hoàng Mai – Văn Giang – Phố Nối',
+        code: 'Metro HN - HY',
+        name: 'Hoàng Mai - Văn Giang - Phố Nối',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '34,0 km',
@@ -287,12 +287,12 @@ export const METRO_CITIES = [
     accentColor: '#0284C7',
     totalKm: '~145 km',
     summary:
-      'Trung tâm cảng biển quốc tế kết nối trục đường sắt Lào Cai – Hà Nội – Hải Phòng và mạng lưới ĐSĐT nối Thủy Nguyên, nội đô, sân bay Cát Bi và Đồ Sơn.',
+      'Trung tâm cảng biển quốc tế kết nối trục đường sắt Lào Cai - Hà Nội - Hải Phòng và mạng lưới ĐSĐT nối Thủy Nguyên, nội đô, sân bay Cát Bi và Đồ Sơn.',
     lines: [
       {
         id: 'hp-port',
-        code: 'LC–HN–HP',
-        name: 'Nam Hải Phòng – Cảng Lạch Huyện',
+        code: 'LC-HN-HP',
+        name: 'Nam Hải Phòng - Cảng Lạch Huyện',
         status: 'construction',
         color: '#F59E0B',
         lengthKm: '48 km (đoạn HP)',
@@ -309,7 +309,7 @@ export const METRO_CITIES = [
       {
         id: 'hp-u1',
         code: 'ĐSĐT 1',
-        name: 'Thủy Nguyên – Trung tâm – Sân bay Cát Bi',
+        name: 'Thủy Nguyên - Trung tâm - Sân bay Cát Bi',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '26,5 km',
@@ -327,7 +327,7 @@ export const METRO_CITIES = [
       {
         id: 'hp-u2',
         code: 'ĐSĐT 2',
-        name: 'Kiến An – Dương Kinh – Đồ Sơn',
+        name: 'Kiến An - Dương Kinh - Đồ Sơn',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '21,0 km',
@@ -345,7 +345,7 @@ export const METRO_CITIES = [
   {
     id: 'quang-ninh',
     regionId: 'bac',
-    name: 'Quảng Ninh (Hạ Long – Vân Đồn)',
+    name: 'Quảng Ninh (Hạ Long - Vân Đồn)',
     shortName: 'Quảng Ninh',
     region: 'Miền Bắc • Vùng di sản & Kinh tế biển',
     center: [107.12, 20.97],
@@ -355,12 +355,12 @@ export const METRO_CITIES = [
     accentColor: '#6366F1',
     totalKm: '~239 km',
     summary:
-      'Hành lang đường sắt ven vịnh kết nối Hạ Long – Cẩm Phả – Vân Đồn – Móng Cái cùng quy hoạch tuyến tàu điện nhẹ ven bờ Vịnh Hạ Long.',
+      'Hành lang đường sắt ven vịnh kết nối Hạ Long - Cẩm Phả - Vân Đồn - Móng Cái cùng quy hoạch tuyến tàu điện nhẹ ven bờ Vịnh Hạ Long.',
     lines: [
       {
         id: 'qn-lrt',
         code: 'LRT Vịnh Hạ Long',
-        name: 'Bãi Cháy – Hòn Gai – Cẩm Phả – Vân Đồn',
+        name: 'Bãi Cháy - Hòn Gai - Cẩm Phả - Vân Đồn',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '52,0 km',
@@ -378,12 +378,12 @@ export const METRO_CITIES = [
     ]
   },
 
-  // ==================== MIỀN TRUNG – TÂY NGUYÊN (4 CỤM) ====================
+  // ==================== MIỀN TRUNG - TÂY NGUYÊN (4 CỤM) ====================
   {
     id: 'bac-trung-bo',
     regionId: 'trung',
-    name: 'Bắc Trung Bộ: Thanh Hóa – Vinh',
-    shortName: 'Thanh Hóa – Vinh',
+    name: 'Bắc Trung Bộ: Thanh Hóa - Vinh',
+    shortName: 'Thanh Hóa - Vinh',
     region: 'Miền Trung • Cực tăng trưởng Bắc Trung Bộ',
     center: [105.75, 19.3],
     zoom: 8.6,
@@ -392,12 +392,12 @@ export const METRO_CITIES = [
     accentColor: '#EA580C',
     totalKm: '~82 km',
     summary:
-      'Định hướng tuyến LRT kết nối ga đường sắt tốc độ cao Thanh Hóa – Sầm Sơn – Nghi Sơn và trục đô thị biển TP. Vinh – Sân bay Vinh – Cửa Lò.',
+      'Định hướng tuyến LRT kết nối ga đường sắt tốc độ cao Thanh Hóa - Sầm Sơn - Nghi Sơn và trục đô thị biển TP. Vinh - Sân bay Vinh - Cửa Lò.',
     lines: [
       {
         id: 'th-lrt',
         code: 'LRT Thanh Hóa',
-        name: 'TP. Thanh Hóa – Sầm Sơn – KKT Nghi Sơn',
+        name: 'TP. Thanh Hóa - Sầm Sơn - KKT Nghi Sơn',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '58,0 km',
@@ -413,13 +413,13 @@ export const METRO_CITIES = [
       },
       {
         id: 'na-lrt',
-        code: 'LRT Vinh – Cửa Lò',
-        name: 'TP. Vinh – Sân bay Vinh – Biển Cửa Lò',
+        code: 'LRT Vinh - Cửa Lò',
+        name: 'TP. Vinh - Sân bay Vinh - Biển Cửa Lò',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '24,0 km',
         stationsCount: 12,
-        corridor: 'Ga Vinh → Đại lộ Lê Nin → Sân bay Quốc tế Vinh → Đại lộ Vinh – Cửa Lò → Bãi biển Cửa Lò',
+        corridor: 'Ga Vinh → Đại lộ Lê Nin → Sân bay Quốc tế Vinh → Đại lộ Vinh - Cửa Lò → Bãi biển Cửa Lò',
         note: 'Trục giao thông công cộng hiện đại nối không gian đô thị trung tâm Nghệ An ra biển Cửa Lò.',
         stations: [
           { name: 'Ga Vinh', coord: [105.6755, 18.6785] },
@@ -448,7 +448,7 @@ export const METRO_CITIES = [
       {
         id: 'hue-1',
         code: 'LRT 1',
-        name: 'Kinh thành Huế – An Vân Dương – Sân bay Phú Bài',
+        name: 'Kinh thành Huế - An Vân Dương - Sân bay Phú Bài',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '18,5 km',
@@ -466,13 +466,13 @@ export const METRO_CITIES = [
       {
         id: 'hue-2',
         code: 'LRT 2',
-        name: 'Trung tâm Huế – Thuận An – Lăng Cô / Chân Mây',
+        name: 'Trung tâm Huế - Thuận An - Lăng Cô / Chân Mây',
         status: 'planned',
         color: '#9333EA',
         lengthKm: '48,0 km',
         stationsCount: 15,
         corridor: 'Kinh thành → Đường Phạm Văn Đồng → Biển Thuận An → Phá Tam Giang → KKT Chân Mây',
-        note: 'Tuyến du lịch ven biển – đầm phá kết nối chuỗi di sản và kinh tế biển TP. Huế.',
+        note: 'Tuyến du lịch ven biển - đầm phá kết nối chuỗi di sản và kinh tế biển TP. Huế.',
         stations: [
           { name: 'Ga Kinh Thành', coord: [107.5785, 16.4725] },
           { name: 'Ga Biển Thuận An', coord: [107.6385, 16.5515] },
@@ -485,7 +485,7 @@ export const METRO_CITIES = [
   {
     id: 'da-nang',
     regionId: 'trung',
-    name: 'TP. Đà Nẵng (Mở rộng Hội An – Chu Lai)',
+    name: 'TP. Đà Nẵng (Mở rộng Hội An - Chu Lai)',
     shortName: 'Đà Nẵng',
     region: 'Miền Trung • Siêu đô thị trung tâm',
     center: [108.21, 16.04],
@@ -495,12 +495,12 @@ export const METRO_CITIES = [
     accentColor: '#D97706',
     totalKm: '~160 km',
     summary:
-      'Định hướng chuỗi đô thị đa cực với Metro số 1 kết nối cảng Liên Chiểu – Sân bay – Sơn Trà và tuyến LRT ven biển nối thẳng Đà Nẵng tới Đô thị cổ Hội An.',
+      'Định hướng chuỗi đô thị đa cực với Metro số 1 kết nối cảng Liên Chiểu - Sân bay - Sơn Trà và tuyến LRT ven biển nối thẳng Đà Nẵng tới Đô thị cổ Hội An.',
     lines: [
       {
         id: 'dn-m1',
         code: 'Metro 1',
-        name: 'Liên Chiểu – Sân bay – Hải Châu – Sơn Trà',
+        name: 'Liên Chiểu - Sân bay - Hải Châu - Sơn Trà',
         status: 'construction',
         color: '#F59E0B',
         lengthKm: '28,0 km',
@@ -512,13 +512,13 @@ export const METRO_CITIES = [
           { name: 'Ga Hòa Khánh', coord: [108.1515, 16.0785] },
           { name: 'Ga Sân bay Đà Nẵng', coord: [108.1995, 16.0545] },
           { name: 'Ga Cầu Rồng (Hải Châu)', coord: [108.2275, 16.0612] },
-          { name: 'Ga Mỹ Khê – Sơn Trà', coord: [108.2485, 16.0665] }
+          { name: 'Ga Mỹ Khê - Sơn Trà', coord: [108.2485, 16.0665] }
         ]
       },
       {
         id: 'dn-lrt1',
-        code: 'LRT Đà Nẵng – Hội An',
-        name: 'Trung tâm Đà Nẵng – Ngũ Hành Sơn – Hội An',
+        code: 'LRT Đà Nẵng - Hội An',
+        name: 'Trung tâm Đà Nẵng - Ngũ Hành Sơn - Hội An',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '32,5 km',
@@ -537,8 +537,8 @@ export const METRO_CITIES = [
   {
     id: 'nha-trang-da-lat',
     regionId: 'trung',
-    name: 'Nam Trung Bộ – Tây Nguyên: Nha Trang – Đà Lạt',
-    shortName: 'Nha Trang – ĐL',
+    name: 'Nam Trung Bộ - Tây Nguyên: Nha Trang - Đà Lạt',
+    shortName: 'Nha Trang - ĐL',
     region: 'Miền Trung • Trục biển & Cao nguyên',
     center: [108.92, 12.1],
     zoom: 9.2,
@@ -547,12 +547,12 @@ export const METRO_CITIES = [
     accentColor: '#0D9488',
     totalKm: '~122 km',
     summary:
-      'Kết nối đô thị biển quốc tế Nha Trang – Bãi Dài – Sân bay Cam Ranh bằng đường sắt nhẹ LRT và khôi phục tuyến đường sắt du lịch răng cưa Tháp Chàm – Đà Lạt.',
+      'Kết nối đô thị biển quốc tế Nha Trang - Bãi Dài - Sân bay Cam Ranh bằng đường sắt nhẹ LRT và khôi phục tuyến đường sắt du lịch răng cưa Tháp Chàm - Đà Lạt.',
     lines: [
       {
         id: 'nt-lrt',
         code: 'LRT Nha Trang',
-        name: 'Trung tâm Nha Trang – Bãi Dài – Sân bay Cam Ranh',
+        name: 'Trung tâm Nha Trang - Bãi Dài - Sân bay Cam Ranh',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '38,0 km',
@@ -561,15 +561,15 @@ export const METRO_CITIES = [
         note: 'Kết nối thẳng trung tâm vịnh biển Nha Trang với khu du lịch Bãi Dài và cảng hàng không quốc tế.',
         stations: [
           { name: 'Ga Nha Trang', coord: [109.1885, 12.2485] },
-          { name: 'Ga Trần Phú – Vĩnh Nguyên', coord: [109.2045, 12.2125] },
+          { name: 'Ga Trần Phú - Vĩnh Nguyên', coord: [109.2045, 12.2125] },
           { name: 'Ga Bãi Dài', coord: [109.2035, 12.0685] },
           { name: 'Ga Sân bay Cam Ranh', coord: [109.2185, 11.9985] }
         ]
       },
       {
         id: 'tc-dl',
-        code: 'Tháp Chàm – Đà Lạt',
-        name: 'Đường sắt du lịch răng cưa Tháp Chàm – Đà Lạt',
+        code: 'Tháp Chàm - Đà Lạt',
+        name: 'Đường sắt du lịch răng cưa Tháp Chàm - Đà Lạt',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '84,0 km',
@@ -587,7 +587,7 @@ export const METRO_CITIES = [
     ]
   },
 
-  // ====================== MIỀN NAM – ĐBSCL (4 CỤM) ======================
+  // ====================== MIỀN NAM - ĐBSCL (4 CỤM) ======================
   {
     id: 'ho-chi-minh',
     regionId: 'nam',
@@ -601,12 +601,12 @@ export const METRO_CITIES = [
     accentColor: '#10B981',
     totalKm: '~1.410 km',
     summary:
-      'Siêu mạng lưới đường sắt đô thị với Metro số 1 Bến Thành – Suối Tiên đã khai thác, Metro số 2 đang thi công cùng quy hoạch 18 tuyến metro & LRT gắn hàng chục khu TOD trọng điểm.',
+      'Siêu mạng lưới đường sắt đô thị với Metro số 1 Bến Thành - Suối Tiên đã khai thác, Metro số 2 đang thi công cùng quy hoạch 18 tuyến metro & LRT gắn hàng chục khu TOD trọng điểm.',
     lines: [
       {
         id: 'hcm-1',
         code: 'Metro 1',
-        name: 'Bến Thành – Suối Tiên',
+        name: 'Bến Thành - Suối Tiên',
         status: 'operating',
         color: '#10B981',
         lengthKm: '19,7 km',
@@ -633,7 +633,7 @@ export const METRO_CITIES = [
       {
         id: 'hcm-2',
         code: 'Metro 2',
-        name: 'Bến Thành – Tham Lương',
+        name: 'Bến Thành - Tham Lương',
         status: 'construction',
         color: '#F59E0B',
         lengthKm: '11,3 km',
@@ -657,13 +657,13 @@ export const METRO_CITIES = [
       {
         id: 'hcm-3a',
         code: 'Metro 3A',
-        name: 'Bến Thành – Tân Kiên',
+        name: 'Bến Thành - Tân Kiên',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '20,0 km',
         stationsCount: 17,
         corridor: 'Bến Thành → Phạm Ngũ Lão → Hùng Vương → Hồng Bàng → Kinh Dương Vương → Ga Tân Kiên',
-        note: 'Nối trung tâm Quận 1 về cửa ngõ miền Tây và kết nối trực tiếp tuyến đường sắt TP.HCM – Cần Thơ.',
+        note: 'Nối trung tâm Quận 1 về cửa ngõ miền Tây và kết nối trực tiếp tuyến đường sắt TP.HCM - Cần Thơ.',
         stations: [
           { name: 'Ga Bến Thành', coord: [106.6981, 10.772] },
           { name: 'Ga Ngã 6 Cộng Hòa', coord: [106.6822, 10.7642] },
@@ -675,13 +675,13 @@ export const METRO_CITIES = [
       {
         id: 'hcm-4',
         code: 'Metro 4',
-        name: 'Thạnh Xuân – Phú Mỹ Hưng – Hiệp Phước',
+        name: 'Thạnh Xuân - Phú Mỹ Hưng - Hiệp Phước',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '36,2 km',
         stationsCount: 32,
         corridor: 'Thạnh Xuân (Q.12) → Nguyễn Oanh (Gò Vấp) → Phan Đình Phùng → Hai Bà Trưng → Nguyễn Hữu Thọ → Hiệp Phước',
-        note: 'Trục Bắc – Nam nội đô kết nối Gò Vấp, Phú Nhuận, Quận 1, Quận 7 tới cảng Hiệp Phước.',
+        note: 'Trục Bắc - Nam nội đô kết nối Gò Vấp, Phú Nhuận, Quận 1, Quận 7 tới cảng Hiệp Phước.',
         stations: [
           { name: 'Ga Thạnh Xuân', coord: [106.6785, 10.8785] },
           { name: 'Ga Nguyễn Oanh', coord: [106.6762, 10.8315] },
@@ -694,7 +694,7 @@ export const METRO_CITIES = [
       {
         id: 'hcm-cg',
         code: 'Metro Cần Giờ',
-        name: 'Quận 7 – Đô thị biển Cần Giờ',
+        name: 'Quận 7 - Đô thị biển Cần Giờ',
         status: 'planned',
         color: '#0D9488',
         lengthKm: '48,5 km',
@@ -713,7 +713,7 @@ export const METRO_CITIES = [
   {
     id: 'dong-nam-bo',
     regionId: 'nam',
-    name: 'Đông Nam Bộ: Bình Dương – Đồng Nai – Vũng Tàu',
+    name: 'Đông Nam Bộ: Bình Dương - Đồng Nai - Vũng Tàu',
     shortName: 'Đông Nam Bộ',
     region: 'Miền Nam • Metro liên tỉnh & Sân bay Long Thành',
     center: [106.92, 10.82],
@@ -723,17 +723,17 @@ export const METRO_CITIES = [
     accentColor: '#F59E0B',
     totalKm: '~196 km',
     summary:
-      'Mạng lưới đường sắt đô thị liên tỉnh kết nối trực tiếp TP.HCM với TP. Mới Bình Dương, Biên Hòa, Cảng hàng không quốc tế Long Thành và cảng Cái Mép – Vũng Tàu.',
+      'Mạng lưới đường sắt đô thị liên tỉnh kết nối trực tiếp TP.HCM với TP. Mới Bình Dương, Biên Hòa, Cảng hàng không quốc tế Long Thành và cảng Cái Mép - Vũng Tàu.',
     lines: [
       {
         id: 'dnb-lt',
-        code: 'Thủ Thiêm – Long Thành',
-        name: 'Thủ Thiêm – Cảng HKQT Long Thành',
+        code: 'Thủ Thiêm - Long Thành',
+        name: 'Thủ Thiêm - Cảng HKQT Long Thành',
         status: 'construction',
         color: '#EA580C',
         lengthKm: '42,0 km',
         stationsCount: 20,
-        corridor: 'Ga Thủ Thiêm → Cao tốc TP.HCM – Long Thành → Nhơn Trạch → Nhà ga T1 Sân bay Long Thành',
+        corridor: 'Ga Thủ Thiêm → Cao tốc TP.HCM - Long Thành → Nhơn Trạch → Nhà ga T1 Sân bay Long Thành',
         note: 'Tuyến đường sắt đô thị tốc độ cao sân bay rút ngắn di chuyển từ trung tâm TP.HCM ra Long Thành chỉ ~25 phút.',
         stations: [
           { name: 'Ga Thủ Thiêm', coord: [106.7465, 10.7935] },
@@ -745,7 +745,7 @@ export const METRO_CITIES = [
       {
         id: 'dnb-bd',
         code: 'Metro Bình Dương',
-        name: 'Suối Tiên – Dĩ An – TP. Mới Bình Dương',
+        name: 'Suối Tiên - Dĩ An - TP. Mới Bình Dương',
         status: 'construction',
         color: '#F59E0B',
         lengthKm: '32,4 km',
@@ -761,14 +761,14 @@ export const METRO_CITIES = [
       },
       {
         id: 'dnb-vt',
-        code: 'Biên Hòa – Vũng Tàu',
-        name: 'Biên Hòa – Long Thành – Cái Mép – Vũng Tàu',
+        code: 'Biên Hòa - Vũng Tàu',
+        name: 'Biên Hòa - Long Thành - Cái Mép - Vũng Tàu',
         status: 'construction',
         color: '#D97706',
         lengthKm: '84,0 km',
         stationsCount: 12,
         corridor: 'Trảng Bom / Biên Hòa → Long Thành → Phú Mỹ (Cái Mép) → TP. Bà Rịa → TP. Vũng Tàu',
-        note: 'Hành lang kết nối trực tiếp siêu sân bay Long Thành với cụm cảng nước sâu Cái Mép – Thị Vải và đô thị biển Vũng Tàu.',
+        note: 'Hành lang kết nối trực tiếp siêu sân bay Long Thành với cụm cảng nước sâu Cái Mép - Thị Vải và đô thị biển Vũng Tàu.',
         stations: [
           { name: 'Ga Biên Hòa', coord: [106.8425, 10.9525] },
           { name: 'Ga Long Thành', coord: [107.0685, 10.7765] },
@@ -791,18 +791,18 @@ export const METRO_CITIES = [
     accentColor: '#059669',
     totalKm: '~220 km',
     summary:
-      'Đầu mối đường sắt tốc độ cao TP.HCM – Cần Thơ (175 km) kết hợp 2 tuyến LRT đô thị sông nước nối Sân bay Cần Thơ, trung tâm Ninh Kiều, Ô Môn và Cái Răng.',
+      'Đầu mối đường sắt tốc độ cao TP.HCM - Cần Thơ (175 km) kết hợp 2 tuyến LRT đô thị sông nước nối Sân bay Cần Thơ, trung tâm Ninh Kiều, Ô Môn và Cái Răng.',
     lines: [
       {
         id: 'ct-lrt1',
         code: 'LRT Cần Thơ 1',
-        name: 'Sân bay Cần Thơ – Ninh Kiều – Ga Cái Răng',
+        name: 'Sân bay Cần Thơ - Ninh Kiều - Ga Cái Răng',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '20,5 km',
         stationsCount: 14,
         corridor: 'Sân bay Quốc tế Cần Thơ → Võ Văn Kiệt → Mậu Thân → Bến Ninh Kiều → Cầu Quang Trung → Ga Cái Răng',
-        note: 'Kết nối thẳng sân bay quốc tế, trung tâm Ninh Kiều và nhà ga đầu mối tuyến đường sắt TP.HCM – Cần Thơ.',
+        note: 'Kết nối thẳng sân bay quốc tế, trung tâm Ninh Kiều và nhà ga đầu mối tuyến đường sắt TP.HCM - Cần Thơ.',
         stations: [
           { name: 'Ga Sân bay Cần Thơ', coord: [105.7125, 10.0855] },
           { name: 'Ga Bình Thủy', coord: [105.7485, 10.0625] },
@@ -814,13 +814,13 @@ export const METRO_CITIES = [
       {
         id: 'ct-lrt2',
         code: 'LRT Cần Thơ 2',
-        name: 'Ô Môn – Trà Nóc – Trung tâm Cần Thơ',
+        name: 'Ô Môn - Trà Nóc - Trung tâm Cần Thơ',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '24,0 km',
         stationsCount: 13,
         corridor: 'Quận Ô Môn → QL91 → KCN Trà Nóc → Cách Mạng Tháng 8 → Ninh Kiều',
-        note: 'Phục vụ lực lượng lao động khu công nghiệp Trà Nóc – Ô Môn dọc sông Hậu.',
+        note: 'Phục vụ lực lượng lao động khu công nghiệp Trà Nóc - Ô Môn dọc sông Hậu.',
         stations: [
           { name: 'Ga Ô Môn', coord: [105.6285, 10.1145] },
           { name: 'Ga KCN Trà Nóc', coord: [105.6985, 10.0955] },
@@ -848,7 +848,7 @@ export const METRO_CITIES = [
       {
         id: 'pq-lrt',
         code: 'LRT Phú Quốc',
-        name: 'Dương Đông – Sân bay Quốc tế – An Thới',
+        name: 'Dương Đông - Sân bay Quốc tế - An Thới',
         status: 'planned',
         color: '#0284C7',
         lengthKm: '28,0 km',
@@ -865,12 +865,12 @@ export const METRO_CITIES = [
       {
         id: 'pq-mono',
         code: 'Monorail Bắc Đảo',
-        name: 'Dương Đông – Cửa Cạn – Bãi Dài',
+        name: 'Dương Đông - Cửa Cạn - Bãi Dài',
         status: 'planned',
         color: '#7C3AED',
         lengthKm: '22,5 km',
         stationsCount: 10,
-        corridor: 'Dương Đông → Ông Lang → Cửa Cạn → Bãi Dài – Gành Dầu',
+        corridor: 'Dương Đông → Ông Lang → Cửa Cạn → Bãi Dài - Gành Dầu',
         note: 'Tuyến tàu một ray ngắm cảnh trên cao kết nối các tổ hợp du lịch sinh thái Bắc Đảo.',
         stations: [
           { name: 'Ga Dương Đông', coord: [103.9625, 10.2185] },
@@ -889,7 +889,7 @@ export const METRO_CITIES = [
 export const INTERREGIONAL_BACKBONES = [
   {
     id: 'bb-north-south',
-    name: 'Đường sắt tốc độ cao Bắc – Nam (1.541 km • 350 km/h)',
+    name: 'Đường sắt tốc độ cao Bắc - Nam (1.541 km • 350 km/h)',
     color: '#D97706',
     coords: [
       [105.8458, 20.9235], // Ngọc Hồi - Hà Nội
@@ -916,7 +916,7 @@ export const INTERREGIONAL_BACKBONES = [
   },
   {
     id: 'bb-lc-hn-hp',
-    name: 'Trục Lào Cai – Hà Nội – Hải Phòng',
+    name: 'Trục Lào Cai - Hà Nội - Hải Phòng',
     color: '#0284C7',
     coords: [
       [103.975, 22.485], // Lào Cai
@@ -930,7 +930,7 @@ export const INTERREGIONAL_BACKBONES = [
   },
   {
     id: 'bb-hp-qn',
-    name: 'Trục Hải Phòng – Hạ Long – Móng Cái',
+    name: 'Trục Hải Phòng - Hạ Long - Móng Cái',
     color: '#6366F1',
     coords: [
       [106.6915, 20.8548], // Hải Phòng
@@ -941,7 +941,7 @@ export const INTERREGIONAL_BACKBONES = [
   },
   {
     id: 'bb-hn-ls',
-    name: 'Trục Hà Nội – Bắc Ninh – Đồng Đăng (Lạng Sơn)',
+    name: 'Trục Hà Nội - Bắc Ninh - Đồng Đăng (Lạng Sơn)',
     color: '#E11D48',
     coords: [
       [105.8412, 21.0245], // Hà Nội
@@ -952,7 +952,7 @@ export const INTERREGIONAL_BACKBONES = [
   },
   {
     id: 'bb-tay-nguyen',
-    name: 'Trục Đà Nẵng – Tây Nguyên – Đông Nam Bộ',
+    name: 'Trục Đà Nẵng - Tây Nguyên - Đông Nam Bộ',
     color: '#EA580C',
     coords: [
       [108.1995, 16.0545], // Đà Nẵng
@@ -966,7 +966,7 @@ export const INTERREGIONAL_BACKBONES = [
   },
   {
     id: 'bb-dbscl',
-    name: 'Trục TP.HCM – Cần Thơ – Cà Mau (ĐBSCL)',
+    name: 'Trục TP.HCM - Cần Thơ - Cà Mau (ĐBSCL)',
     color: '#059669',
     coords: [
       [106.5885, 10.7085], // Ga Tân Kiên - TP.HCM

@@ -105,13 +105,13 @@ export default function StickyNavbar() {
             <span className="hidden md:flex items-center gap-2 text-[9.5px] font-bold tracking-[0.22em] text-[#810100]/80 uppercase leading-none mb-0.5">
               <span>Emagazine Đặc Biệt</span>
               <span className="text-[#C88A1E]/70">|</span>
-              <span>1945 – 2045</span>
+              <span>1945 - 2045</span>
             </span>
             <span className="font-anton tracking-wider text-xs sm:text-sm md:text-[15px] text-[#1B1717] group-hover:text-[#810100] transition-colors uppercase leading-tight hidden sm:inline">
               Từ Mùa Thu 1945 Đến Khát Vọng 2045
             </span>
             <span className="font-anton tracking-wider text-xs text-[#810100] uppercase leading-tight sm:hidden">
-              1945 – 2045
+              1945 - 2045
             </span>
           </div>
         </button>

@@ -741,9 +741,10 @@ export default function ThreePillarsFlowchart() {
       {/* =================================================================
           FOOTER CONCLUSION MESSAGE
          ================================================================= */}
-      <div className="px-6 sm:px-10 py-5 bg-gradient-to-r from-[#240909] via-[#340C0C] to-[#240909] border-t border-amber-300/20 text-center">
-        <p className="max-w-3xl mx-auto text-sm sm:text-base font-medium italic text-[#F7E7B8] text-center leading-relaxed">
-          Khi Nhà nước kiến tạo môi trường thuận lợi, doanh nghiệp phát huy năng lực đổi mới và Nhân dân được bảo đảm quyền làm chủ, các nguồn lực xã hội sẽ được kết nối, tạo thành sức mạnh chung cho phát triển đất nước.
+      <div className="px-4 sm:px-8 py-5 bg-gradient-to-r from-[#240909] via-[#340C0C] to-[#240909] border-t border-amber-300/20 text-center">
+        <p className="max-w-5xl mx-auto text-xs sm:text-[15px] font-medium italic text-[#F7E7B8] text-center leading-relaxed">
+          Khi Nhà nước kiến tạo môi trường thuận lợi, doanh nghiệp phát huy năng lực đổi mới và Nhân dân được bảo đảm quyền làm chủ,
+          <br className="hidden lg:block" /> các nguồn lực xã hội sẽ được kết nối, tạo thành sức mạnh chung cho phát triển đất nước.
         </p>
       </div>
     </motion.div>

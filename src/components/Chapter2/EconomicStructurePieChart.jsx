@@ -403,8 +403,9 @@ export default function EconomicStructurePieChart() {
             <Layers className="w-3.5 h-3.5" />
             CƠ CẤU KINH TẾ THEO KHU VỰC (1986 - 2024)
           </div>
-          <h3 className="font-anton text-2xl sm:text-3xl md:text-4xl uppercase tracking-wide text-[#1B1717] leading-tight">
-            Chuyển Dịch Mạnh Mẽ: Công Nghiệp Hóa & Dịch Vụ Dẫn Đầu
+          <h3 className="font-anton text-2xl sm:text-3xl md:text-4xl uppercase tracking-wide text-[#1B1717] leading-[1.22]">
+            Chuyển Dịch Mạnh Mẽ:
+            <br className="hidden sm:block" /> Công Nghiệp Hóa &amp; Dịch Vụ Dẫn Đầu
           </h3>
           <p className="text-sm text-neutral-600 mt-2 max-w-3xl leading-relaxed">
             Minh chứng dữ liệu 40 năm Đổi mới: Tỷ trọng nông nghiệp thu hẹp để nhường chỗ cho công nghiệp - xây dựng và dịch vụ bứt phá trở thành 2 trụ cột kinh tế hiện đại.

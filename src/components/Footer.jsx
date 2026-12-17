@@ -121,7 +121,7 @@ export default function Footer() {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="w-full text-left flex items-center gap-3 p-2 rounded-xl hover:bg-[#EDEBDD]/10 transition-colors group cursor-pointer"
+                  className="w-[calc(100%+1rem)] -mx-2 text-left flex items-center gap-3 px-2 py-2 rounded-xl hover:bg-[#EDEBDD]/10 transition-colors group cursor-pointer"
                 >
                   <span
                     className="w-7 h-7 rounded-lg bg-[#810100] text-[#EDEBDD] group-hover:bg-amber-300 group-hover:text-neutral-950 font-mono text-xs font-bold flex items-center justify-center shrink-0 transition-colors"

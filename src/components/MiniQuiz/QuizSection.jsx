@@ -48,7 +48,7 @@ const MCQ_QUESTIONS = [
     ],
     correct: 'C',
     explanation:
-      'Mục tiêu kỷ niệm 100 năm thành lập nước (1945–2045) là đưa Việt Nam trở thành quốc gia phát triển, có thu nhập cao theo định hướng xã hội chủ nghĩa.',
+      'Mục tiêu kỷ niệm 100 năm thành lập nước (1945-2045) là đưa Việt Nam trở thành quốc gia phát triển, có thu nhập cao theo định hướng xã hội chủ nghĩa.',
   },
   {
     id: 'q3',
@@ -622,7 +622,7 @@ export default function QuizSection() {
                         className="text-2xl sm:text-3xl font-normal text-[#810100] uppercase tracking-wide"
                         style={{ fontFamily: FONT_ANTON }}
                       >
-                        GHÉP NHỮNG MẢNH GHÉP CỦA HÀNH TRÌNH 1945–2045
+                        GHÉP NHỮNG MẢNH GHÉP CỦA HÀNH TRÌNH 1945-2045
                       </h3>
                       <p
                         className="text-base sm:text-lg text-neutral-700 mt-1 italic"
@@ -866,7 +866,7 @@ export default function QuizSection() {
                   {/* Complete Banner at bottom */}
                   <div className="mt-8 pt-4 flex items-center justify-between flex-wrap gap-3">
                     <span className="text-xs text-neutral-500 italic">
-                      Hoàn thành bài Quiz để củng cố toàn bộ bức tranh lịch sử 1945–2045.
+                      Hoàn thành bài Quiz để củng cố toàn bộ bức tranh lịch sử 1945-2045.
                     </span>
                     <button
                       onClick={handleResetAllQuiz}

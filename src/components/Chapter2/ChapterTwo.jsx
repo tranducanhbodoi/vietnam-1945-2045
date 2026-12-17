@@ -40,7 +40,7 @@ export default function ChapterTwo() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.9 }}
-          className="mb-14 sm:mb-20 text-center max-w-4xl mx-auto"
+          className="mb-14 sm:mb-20 text-center max-w-5xl mx-auto"
         >
           {/* Badge */}
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#810100]/10 border border-[#810100]/20 text-[#810100] text-xs font-bold tracking-widest uppercase mb-4">
@@ -51,20 +51,25 @@ export default function ChapterTwo() {
             Bốn thập niên Đổi mới
           </h2>
 
-          <h3 className="font-anton text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-[#810100] tracking-wide uppercase leading-tight font-normal">
-            Những chuyển biến sâu sắc và bứt phá toàn diện
+          <h3
+            className="font-anton text-3xl sm:text-5xl md:text-[56px] lg:text-[64px] text-[#810100] tracking-wide uppercase leading-[1.22] font-normal"
+            style={{ textWrap: 'normal' }}
+          >
+            <span className="sm:whitespace-nowrap">Những chuyển biến sâu sắc</span>
+            <br className="hidden sm:block" />{' '}
+            <span className="sm:whitespace-nowrap">và bứt phá toàn diện</span>
           </h3>
 
           <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-5 sm:mt-6 rounded-full" />
 
           {/* Lead introductory paragraph */}
-          <p className="mt-6 sm:mt-8 text-lg sm:text-xl md:text-2xl text-neutral-700 leading-relaxed font-normal max-w-3xl mx-auto italic">
+          <p className="mt-6 sm:mt-8 text-base sm:text-lg md:text-[21px] text-neutral-700 leading-relaxed font-normal max-w-4xl mx-auto italic text-center">
             “Nếu như trong những năm tháng gian khổ của chiến tranh, sức mạnh lòng dân được hiện thực hóa thành ý chí bảo vệ độc lập, thì trong thời bình, nguồn lực ấy tiếp tục được chuyển hóa thành sức mạnh kinh tế - xã hội.”
           </p>
         </motion.div>
 
         {/* =================================================================
-            2. BỐN THẬP KỶ ĐỔI MỚI (1986–2026)
+            2. BỐN THẬP KỶ ĐỔI MỚI (1986-2026)
            ================================================================= */}
         <div className="mb-24 sm:mb-32 max-w-6xl mx-auto">
           {/* Section Title */}
@@ -87,7 +92,7 @@ export default function ChapterTwo() {
             >
               <img
                 src="/image/infographic-bon-thap-nien-doi-moi.png"
-                alt="Bốn thập niên Đổi mới (1986–2026)"
+                alt="Bốn thập niên Đổi mới (1986-2026)"
                 className="w-full h-auto rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 border border-neutral-200/90 object-contain"
               />
             </motion.div>
@@ -96,7 +101,7 @@ export default function ChapterTwo() {
           {/* Narrative context paragraphs (Below Image) */}
           <div className="space-y-4 mb-14 max-w-4xl mx-auto text-base sm:text-lg text-neutral-700 leading-relaxed text-justify" style={{ textAlign: 'justify', textJustify: 'inter-word' }}>
             <p>
-              Hành trình bốn thập kỷ Đổi mới (1986–2026) đã tạo nên những bước tiến ngoạn mục. Vào năm 2025, tốc độ tăng trưởng GDP đạt <strong>8,02%</strong>; đà tăng này tiếp tục được duy trì ở mức <strong>8,18%</strong> trong nửa đầu năm 2026, tạo nền tảng vững chắc để hướng tới các mục tiêu tăng trưởng hai con số. Quy mô giao thương quốc tế bứt phá mạnh mẽ khi tổng kim ngạch xuất nhập khẩu năm 2025 cán mốc hơn <strong>930 tỷ USD</strong>, mang lại giá trị xuất siêu <strong>20,03 tỷ USD</strong> và ghi dấu chuỗi 10 năm liên tiếp xuất siêu. Sáu tháng đầu năm 2026, kim ngạch xuất, nhập khẩu đạt <strong>549,69 tỷ USD</strong>, tăng 27% so với cùng kỳ.
+              Hành trình bốn thập kỷ Đổi mới (1986-2026) đã tạo nên những bước tiến ngoạn mục. Vào năm 2025, tốc độ tăng trưởng GDP đạt <strong>8,02%</strong>; đà tăng này tiếp tục được duy trì ở mức <strong>8,18%</strong> trong nửa đầu năm 2026, tạo nền tảng vững chắc để hướng tới các mục tiêu tăng trưởng hai con số. Quy mô giao thương quốc tế bứt phá mạnh mẽ khi tổng kim ngạch xuất nhập khẩu năm 2025 cán mốc hơn <strong>930 tỷ USD</strong>, mang lại giá trị xuất siêu <strong>20,03 tỷ USD</strong> và ghi dấu chuỗi 10 năm liên tiếp xuất siêu. Sáu tháng đầu năm 2026, kim ngạch xuất, nhập khẩu đạt <strong>549,69 tỷ USD</strong>, tăng 27% so với cùng kỳ.
             </p>
             <p>
               Những dữ liệu kinh tế ấn tượng này phản ánh bức tranh toàn cảnh về một nền kinh tế năng động và tích cực hội nhập. Việt Nam đã trở thành điểm đến ưu tiên của dòng vốn đầu tư quốc tế. Đến cuối năm 2025, cả nước có hơn <strong>45.400 dự án FDI</strong> còn hiệu lực với tổng vốn đăng ký xấp xỉ <strong>529,6 tỷ USD</strong>. Chỉ trong nửa đầu năm 2026, dòng vốn FDI đăng ký mới đã đạt <strong>34,65 tỷ USD</strong>, tăng 61%. Đáng chú ý, cơ cấu dòng vốn đầu tư ngày càng hướng tới chất lượng cao, tập trung vào công nghệ tiên tiến, đổi mới sáng tạo và tăng cường liên kết với các doanh nghiệp nội địa.
@@ -248,12 +253,20 @@ export default function ChapterTwo() {
                     <span className="font-anton text-xs sm:text-sm text-[#810100] text-right">Xóa nhà tạm, nhà dột nát</span>
                   </div>
 
-                  <div className="flex items-center justify-between p-3.5 rounded-2xl bg-[#FAF9F5] border border-neutral-200/80">
+                  <div className="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#FAF9F5] border border-neutral-200/80">
                     <div className="flex items-center gap-2">
-                      <GraduationCap className="w-4 h-4 text-[#810100]" />
-                      <span className="text-xs font-semibold text-neutral-700">Học phí công lập (từ 2025-2026)</span>
+                      <GraduationCap className="w-4 h-4 text-[#810100] shrink-0" />
+                      <span className="text-xs font-semibold text-neutral-700 leading-snug">
+                        Học phí công lập
+                        <br />
+                        <span className="whitespace-nowrap">(từ 2025-2026)</span>
+                      </span>
                     </div>
-                    <span className="font-anton text-xs sm:text-sm text-[#810100] text-right">Miễn phí cho mầm non & phổ thông</span>
+                    <span className="font-anton text-xs sm:text-sm text-[#810100] text-right leading-snug">
+                      Miễn phí cho mầm non
+                      <br />
+                      <span className="whitespace-nowrap">&amp; phổ thông</span>
+                    </span>
                   </div>
                 </div>
               </motion.div>
@@ -456,7 +469,7 @@ export default function ChapterTwo() {
                 transition={{ duration: 0.8 }}
                 className="bg-[#810100] text-[#EDEBDD] rounded-3xl p-8 sm:p-10 md:p-12 shadow-2xl relative border border-red-500/20 overflow-hidden"
               >
-                <Quote className="w-14 h-14 text-[#EDEBDD]/20 mb-4" />
+                <Quote className="w-12 h-12 text-[#EDEBDD]/25 mb-4 -scale-x-100" />
 
                 <blockquote
                   className="font-sans text-xl sm:text-2xl md:text-[28px] lg:text-[32px] font-bold leading-snug sm:leading-relaxed tracking-normal mb-8 text-[#FAF9F5] text-justify"
@@ -516,7 +529,7 @@ export default function ChapterTwo() {
               </button>
               <img
                 src="/image/infographic-bon-thap-nien-doi-moi.png"
-                alt="Infographic Bốn thập niên Đổi mới (1986–2026)"
+                alt="Infographic Bốn thập niên Đổi mới (1986-2026)"
                 className="w-full h-auto rounded-2xl object-contain mx-auto"
               />
             </motion.div>

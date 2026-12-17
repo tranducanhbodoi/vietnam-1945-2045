@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600;1,700&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -6,7 +6,7 @@
   --font-acme: 'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif;
   --font-sans: 'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
-  --font-serif: 'Playfair Display', 'Lora', serif;
+  --font-serif: 'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
   --color-brand-cream: #EDEBDD;
   --color-brand-cream-light: #EDEBDD;
   --color-brand-red: #810100;
@@ -94,7 +94,7 @@ p {
 }
 
 .font-lora {
-  font-family: 'Lora', 'Merriweather', Georgia, serif !important;
+  font-family: var(--font-body) !important;
 }
 
 /* eMagazine Editorial Drop Cap */
@@ -236,22 +236,9 @@ p {
   text-underline-offset: 0.22em;
 }
 
-/* 8. Blockquote: dấu ngoặc kép trang trí lớn mờ phía sau */
+/* 8. Blockquote: giữ gọn gàng, không chèn dấu ngoặc giả chồng đè */
 .theme-premium blockquote {
   position: relative;
-}
-.theme-premium blockquote::before {
-  content: '\201C';
-  position: absolute;
-  top: -0.55em;
-  left: -0.12em;
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 5.5em;
-  line-height: 1;
-  font-style: normal;
-  color: #F5B82E;
-  opacity: 0.22;
-  pointer-events: none;
 }
 
 /* 9. Thẻ nội dung trắng: bóng đổ ấm hơn + nhấc nhẹ khi rê chuột */

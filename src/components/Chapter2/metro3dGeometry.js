@@ -1,11 +1,11 @@
 // =========================================================================
 // TRUE 3D METRIC GEOJSON GEOMETRY BUILDER FOR MAPLIBRE GL FILL-EXTRUSION
 // Sinh khối hình học 3D thực tế tính bằng mét trên tọa độ GPS:
-// - Cầu cạn Metro 3D nổi cao 10–17m trên mặt phố
-// - Trụ cầu bê tông 3D (0–10.5m) đỡ cầu cạn
+// - Cầu cạn Metro 3D nổi cao 10-17m trên mặt phố
+// - Trụ cầu bê tông 3D (0-10.5m) đỡ cầu cạn
 // - Nhà ga Metro 3D 3 tầng (sảnh ga, mái vòm màu tuyến, chóp định vị)
 // - Vùng bán kính TOD quanh ga (kiểu HouseZy)
-// - Đoàn tàu Metro 3D gồm 3 toa khớp nối chạy nổi trên đỉnh cầu cạn (17–31m)
+// - Đoàn tàu Metro 3D gồm 3 toa khớp nối chạy nổi trên đỉnh cầu cạn (17-31m)
 // - 12 tháp mốc 3D toàn quốc khi xem toàn cảnh Việt Nam
 // =========================================================================
 

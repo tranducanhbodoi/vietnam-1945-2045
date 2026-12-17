@@ -151,7 +151,7 @@ export default function MiniQuiz() {
                   </h3>
                   <p className="text-neutral-400 text-sm max-w-md mb-8 leading-relaxed"
                     style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}>
-                    4 câu hỏi trắc nghiệm + 1 trò chơi ghép mốc lịch sử. Kiểm tra kiến thức của bạn về hành trình Đổi mới 1945–2045!
+                    4 câu hỏi trắc nghiệm + 1 trò chơi ghép mốc lịch sử. Kiểm tra kiến thức của bạn về hành trình Đổi mới 1945-2045!
                   </p>
                   <button
                     onClick={() => setPage(1)}
@@ -260,7 +260,7 @@ export default function MiniQuiz() {
                     </span>
                     <h3 className="font-bold text-xl sm:text-2xl text-amber-100 uppercase"
                       style={{ fontFamily: 'Anton,sans-serif' }}>
-                      Ghép mảnh ghép hành trình 1945–2130
+                      Ghép mảnh ghép hành trình 1945-2130
                     </h3>
                     <p className="text-xs text-neutral-500 mt-1" style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}>
                       Nhấp chọn mốc năm → nhấp chọn sự kiện tương ứng
@@ -377,7 +377,7 @@ export default function MiniQuiz() {
                     Chúc Mừng!
                   </h3>
                   <p className="text-neutral-400 text-sm mb-7" style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}>
-                    Cảm ơn bạn đã tham gia Mini Quiz khám phá hành trình 1945–2045!
+                    Cảm ơn bạn đã tham gia Mini Quiz khám phá hành trình 1945-2045!
                   </p>
                   <div className="bg-neutral-800 border border-amber-500/30 p-6 rounded-2xl mb-7 w-40">
                     <span className="text-xs text-neutral-400 uppercase tracking-wider block mb-1"

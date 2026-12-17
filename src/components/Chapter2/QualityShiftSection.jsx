@@ -12,6 +12,7 @@ const QUALITY_SHIFT_ITEMS = [
     number: '01',
     icon: Factory,
     heading: '1. Nâng cao chất lượng và năng lực cạnh tranh của công nghiệp',
+    headingLines: ['1. Nâng cao chất lượng và', 'năng lực cạnh tranh của công nghiệp'],
     paragraphs: [
       'Trong bốn thập niên Đổi mới, công nghiệp Việt Nam đã chuyển mình từ nền sản xuất quy mô nhỏ, công nghệ còn hạn chế sang một ngành kinh tế có năng lực sản xuất và hội nhập ngày càng lớn.',
       'Đến tháng 10/2026, chỉ số sản xuất công nghiệp (IIP) tăng 12,4% so với cùng kỳ năm trước; riêng ngành chế biến, chế tạo tăng 13%. Đáng chú ý, nhóm hàng công nghiệp chế biến chiếm tới 90,7% tổng kim ngạch xuất khẩu hàng hóa trong 10 tháng, tương đương 452,74 tỷ USD. Những con số này cho thấy công nghiệp chế biến, chế tạo đang trở thành động lực quan trọng trong hoạt động sản xuất và xuất khẩu của đất nước.',
@@ -28,6 +29,7 @@ const QUALITY_SHIFT_ITEMS = [
     number: '02',
     icon: Sprout,
     heading: '2. Nâng cao chất lượng và giá trị gia tăng của nông nghiệp',
+    headingLines: ['2. Nâng cao chất lượng và', 'giá trị gia tăng của nông nghiệp'],
     paragraphs: [
       'Từ nền nông nghiệp chủ yếu dựa vào lao động thủ công và kinh nghiệm truyền thống, Việt Nam đang từng bước chuyển sang mô hình sản xuất hiện đại, ứng dụng khoa học công nghệ và hướng tới phát triển bền vững. Ngành nông nghiệp ngày càng chú trọng chất lượng nông sản, an toàn thực phẩm, khả năng truy xuất nguồn gốc và đáp ứng các tiêu chuẩn khắt khe của thị trường quốc tế. Các tiến bộ về giống cây trồng, vật nuôi, kỹ thuật canh tác, công nghệ bảo quản và chế biến đã góp phần nâng cao năng suất, giảm tổn thất sau thu hoạch và cải thiện giá trị sản phẩm.',
       'Kết quả xuất khẩu cho thấy vị thế ngày càng rõ nét của nông nghiệp Việt Nam. Trong 10 tháng năm 2026, kim ngạch xuất khẩu nông, lâm, thủy sản ước đạt 63,02 tỷ USD, tăng 8% so với cùng kỳ năm trước. Trong đó, xuất khẩu rau quả đạt 8,32 tỷ USD, tăng 17,8%; thủy sản đạt 10,44 tỷ USD, tăng 11,7%. Đây là minh chứng cho khả năng mở rộng thị trường và sức cạnh tranh của nhiều mặt hàng nông sản Việt Nam.',
@@ -53,7 +55,7 @@ const QUALITY_SHIFT_ITEMS = [
       'https://mediaen.vietnamplus.vn/images/lTBL8kV_9guisg7bR8foy64LtCIBMHqZ41EAmFCNkGUfP4i43naC-FXrBBGA-2UL/vnanet-qua.jpg.avif',
     fallbackImage: '/images/infrastructure/infra-11.jpg',
     caption:
-      'Hành khách trên 2 đường bay quốc tế mới Đà Nẵng – Manila và Đà Nẵng – Bali nhận quà khi đến Đà Nẵng.'
+      'Hành khách trên 2 đường bay quốc tế mới Đà Nẵng - Manila và Đà Nẵng - Bali nhận quà khi đến Đà Nẵng.'
   }
 ];
 
@@ -80,8 +82,8 @@ function EditorialPhotoCard({ image, fallbackImage, caption, alt }) {
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
       </div>
 
-      <figcaption className="mt-3 px-2 pb-1 flex items-start gap-2 text-xs sm:text-[13.5px] text-neutral-600 italic leading-relaxed">
-        <Camera className="w-3.5 h-3.5 text-[#810100]/70 shrink-0 mt-1" />
+      <figcaption className="mt-2.5 px-1.5 pb-1 flex items-start gap-2 text-[11.5px] sm:text-[12.5px] text-neutral-600 italic leading-snug">
+        <Camera className="w-3.5 h-3.5 text-[#810100]/70 shrink-0 mt-0.5" />
         <span className="text-left">{caption}</span>
       </figcaption>
     </figure>
@@ -141,7 +143,14 @@ export default function QualityShiftSection() {
                       Trụ cột {item.number}
                     </span>
                     <h5 className="font-anton text-xl sm:text-2xl text-[#630000] leading-snug tracking-wide">
-                      {item.heading}
+                      {item.headingLines ? (
+                        <>
+                          {item.headingLines[0]}
+                          <br className="hidden sm:block" /> {item.headingLines[1]}
+                        </>
+                      ) : (
+                        item.heading
+                      )}
                     </h5>
                   </div>
                 </div>
