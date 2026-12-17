@@ -1657,8 +1657,8 @@ export default function MetroJourneySection() {
 
         {/* DUY NHẤT 1 THANH ĐIỀU KHIỂN GỌN GÀNG Ở CẠNH DƯỚI */}
         <div className="absolute bottom-3 left-3 right-3 z-20">
-          <div className="max-w-5xl mx-auto rounded-2xl bg-[#1B1717]/90 backdrop-blur-md border border-[#EDEBDD]/15 shadow-2xl px-3.5 py-2.5 text-[#EDEBDD]">
-            <div className="relative pt-1 pb-4 px-2">
+          <div className="max-w-5xl mx-auto rounded-2xl bg-[#1B1717]/90 backdrop-blur-md border border-[#EDEBDD]/15 shadow-2xl px-4 sm:px-5 py-3 text-[#EDEBDD]">
+            <div className="relative pt-1.5 pb-3 md:pb-7 px-2.5 sm:px-3">
               <div className="relative h-1.5 rounded-full bg-white/15">
                 <div
                   className="absolute left-0 top-0 bottom-0 rounded-full transition-all duration-150"
@@ -1676,6 +1676,13 @@ export default function MetroJourneySection() {
                     route.stops.length > 1 ? (idx / (route.stops.length - 1)) * 100 : 0;
                   const isCurrent = mode === 'stopped' && activeStopIndex === idx;
                   const isPassed = leftPct <= progressPct + 0.5 && mode !== 'overview';
+                  const isFirst = idx === 0;
+                  const isLast = idx === route.stops.length - 1;
+                  const labelAlignClass = isFirst
+                    ? 'left-0 text-left'
+                    : isLast
+                    ? 'right-0 text-right'
+                    : 'left-1/2 -translate-x-1/2 text-center';
                   return (
                     <button
                       key={`${routeId}-${stop.stationId}`}
@@ -1695,10 +1702,10 @@ export default function MetroJourneySection() {
                         }`}
                       />
                       <span
-                        className={`hidden md:block absolute top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap text-[10px] transition-colors ${
+                        className={`hidden md:block absolute top-4 whitespace-nowrap text-[10px] leading-none transition-colors ${labelAlignClass} ${
                           isCurrent
                             ? 'text-[#FDE68A] font-bold'
-                            : 'text-[#EDEBDD]/70 group-hover:text-[#EDEBDD]'
+                            : 'text-[#EDEBDD]/75 group-hover:text-[#EDEBDD]'
                         }`}
                       >
                         {st.shortName}
@@ -1709,7 +1716,7 @@ export default function MetroJourneySection() {
               </div>
             </div>
 
-            <div className="flex items-center justify-between gap-2 flex-wrap pt-1 border-t border-white/10">
+            <div className="flex items-center justify-between gap-2 flex-wrap pt-2.5 border-t border-white/10">
               <div className="flex items-center gap-1.5">
                 <button
                   type="button"
