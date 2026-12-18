@@ -103,7 +103,7 @@ export default function StickyNavbar() {
           {/* Masthead Text */}
           <div className="flex flex-col">
             <span className="hidden md:flex items-center gap-2 text-[9.5px] font-bold tracking-[0.22em] text-[#810100]/80 uppercase leading-none mb-0.5">
-              <span>Emagazine Đặc Biệt</span>
+              <span>Mega Story</span>
               <span className="text-[#C88A1E]/70">|</span>
               <span>1945 - 2045</span>
             </span>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Star, ShieldCheck, Heart, ExternalLink } from 'lucide-react';
+import { ArrowUp, Star } from 'lucide-react';
 
 const FONT_ANTON = "'Anton', 'Oswald', 'Be Vietnam Pro', sans-serif";
 const FONT_HEADING = "'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif";
@@ -42,7 +42,7 @@ export default function Footer() {
                 className="text-xs font-bold uppercase tracking-[0.2em] text-[#EDEBDD]"
                 style={{ fontFamily: FONT_HEADING }}
               >
-                CHUYÊN TRANG ĐẶC BIỆT EMAGAZINE
+                CHUYÊN TRANG MEGA STORY
               </span>
               <span className="text-[#EDEBDD]/40 hidden sm:inline">|</span>
               <span className="text-xs text-[#EDEBDD]/70 font-mono">
@@ -97,7 +97,7 @@ export default function Footer() {
             </div>
 
             <p className="text-xs text-[#EDEBDD]/75 leading-relaxed mt-2 text-justify">
-              Chuyên trang Emagazine tái hiện toàn diện chặng đường 100 năm lịch sử vẻ vang của dân tộc, khẳng định vai trò cốt lõi của sức mạnh lòng dân trong công cuộc Đổi mới và hiện thực hóa khát vọng phát triển hùng cường.
+              Chuyên trang Mega Story tái hiện toàn diện chặng đường lịch sử vẻ vang của dân tộc, khẳng định vai trò cốt lõi của sức mạnh lòng dân trong công cuộc Đổi mới và hiện thực hóa khát vọng phát triển hùng cường.
             </p>
           </div>
 
@@ -165,21 +165,12 @@ export default function Footer() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5">
+              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2">
                 <span className="font-bold text-[#EDEBDD] tracking-wide" style={{ fontFamily: FONT_HEADING }}>
                   XUẤT BẢN:
                 </span>
                 <span className="text-[#EDEBDD]/75 leading-relaxed">
-                  Ban Biên tập Chuyên đề Báo chí Longform eMagazine Tương tác Đa phương tiện.
-                </span>
-              </div>
-
-              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2">
-                <span className="font-bold text-[#EDEBDD] tracking-wide" style={{ fontFamily: FONT_HEADING }}>
-                  ĐỊNH DẠNG:
-                </span>
-                <span className="text-[#EDEBDD]/75 leading-relaxed">
-                  Giao diện chuẩn Responsive 16:9, tối ưu hiển thị trên mọi thiết bị.
+                  Ban Biên tập Chuyên đề Báo chí Mega Story Đa phương tiện.
                 </span>
               </div>
             </div>
@@ -190,22 +181,10 @@ export default function Footer() {
         {/* ===================================================================
             BOTTOM BAR: COPYRIGHT & STANDARDS (Straight horizontal baseline)
            =================================================================== */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#EDEBDD]/60">
+        <div className="pt-8 border-t border-[#EDEBDD]/10 flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 text-xs text-[#EDEBDD]/60">
           <p className="text-center sm:text-left">
-            © 2026 Chuyên trang eMagazine Lịch sử &amp; Khát vọng Dân tộc. Giữ toàn quyền bản quyền nội dung.
+            © 2026 Chuyên trang Mega Story: Từ Mùa Thu 1945 đến Khát Vọng 2045.
           </p>
-
-          <div className="flex items-center gap-4 text-[#EDEBDD]/75">
-            <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
-              <span>Dữ liệu chính thống</span>
-            </span>
-            <span className="opacity-30">|</span>
-            <span className="flex items-center gap-1.5">
-              <Heart className="w-3.5 h-3.5 text-[#810100] fill-[#810100]" />
-              <span>Phục vụ Nhân dân</span>
-            </span>
-          </div>
         </div>
 
       </div>

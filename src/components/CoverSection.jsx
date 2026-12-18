@@ -51,7 +51,7 @@ export default function CoverSection() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#F7F4EB] text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4 sm:mb-6"
             >
-              Emagazine Đặc Biệt
+              Mega Story
             </motion.div>
 
             {/* Big Headline */}
@@ -59,7 +59,7 @@ export default function CoverSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 1 }}
-              className="font-anton text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#F7F4EB] tracking-wide uppercase leading-[1.1] mb-4 sm:mb-6 drop-shadow-md"
+              className="font-anton text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#F7F4EB] tracking-wide uppercase leading-[1.24] mb-4 sm:mb-6 drop-shadow-md"
             >
               TỪ MÙA THU 1945 <br />
               <span className="text-[#EDEBDD] drop-shadow-[0_2px_12px_rgba(237,235,221,0.3)]">
